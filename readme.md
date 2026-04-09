@@ -603,6 +603,222 @@ Each frame is a separate sprite sheet. To change the animated sequence:
 
 ---
 
+### Adding a Custom "Presents" Screen to the Intro
+
+You can insert a new scene — such as **"DOX GARDEN PRESENTS"** with a flashing effect — right after the "WE LOVE SOCCER" spotlight animation. The game's intro is driven by a numbered state machine (in `Routine_Macros_ISSD.asm`), so inserting a new screen means:
+
+1. Converting your GIF/image to SNES tile format
+2. Creating three binary files (tiles, tilemap, palette)
+3. Inserting two new state functions into the code
+4. Redirecting the state machine to pass through your new screen
+
+A complete, ready-to-adapt template for this is provided in:
+```
+Custom/Patches/DoxGardenPresents_IntroScreen.asm
+```
+
+#### Step 1 — Convert Your GIF to SNES Format
+
+The SNES cannot use GIF files directly. Instead, you need:
+- A **tile graphics file** (`.bin`) — the pixel art in 8×8 tile format, 4bpp
+- A **tilemap file** (`.bin`) — which tile goes in each cell on screen
+- A **palette file** (`.tpl`) — up to 16 colors per sub-palette
+
+**Recommended tool: [superfamiconv](https://github.com/Optiroc/SuperFamiconv)** (free, Windows/macOS/Linux)
+
+**Workflow:**
+
+```
+# 1. Extract a single frame from your GIF as a PNG (use ffmpeg or GIMP):
+ffmpeg -i animation.gif -frames:v 1 frame.png
+
+# 2. Reduce to max 15 colors + transparent, 256×224 px (use GIMP or Aseprite).
+#    Save as an indexed PNG with a 16-color palette.
+
+# 3. Convert to SNES tile graphics + tilemap + palette:
+superfamiconv tiles \
+  --in-image frame.png \
+  --out-tiles  Graphics/Compressed/GFX_Layer3_DoxGardenPresents.bin \
+  --out-palette Palettes/PAL_Layer3_DoxGardenPresents.tpl \
+  --mode snes --bpp 4
+
+superfamiconv map \
+  --in-image frame.png \
+  --in-tiles  Graphics/Compressed/GFX_Layer3_DoxGardenPresents.bin \
+  --in-palette Palettes/PAL_Layer3_DoxGardenPresents.tpl \
+  --out-map   Tilemaps/Compressed/TM_Layer3_DoxGardenPresents.bin \
+  --mode snes --bpp 4
+```
+
+> **For the flashing effect:** You only need **one** static image. The flash is created by palette animation — the code cycles the text color between bright, dim, and black every few frames. You do not need an animated GIF; a single PNG frame is enough.
+
+#### Step 2 — Place the Output Files
+
+Put the three generated files into:
+```
+Graphics/Compressed/GFX_Layer3_DoxGardenPresents.bin
+Tilemaps/Compressed/TM_Layer3_DoxGardenPresents.bin
+Palettes/PAL_Layer3_DoxGardenPresents.tpl
+```
+
+#### Step 3 — Modify `Routine_Macros_ISSD.asm`
+
+Four edits are required. All line numbers below are approximate — search for the label names to find the exact locations.
+
+**Edit 1 — Extend the state machine jump table** (`DATA_83E0EC`, ~line 47727)
+
+Add two new entries at the **end** of the table (after `dw CODE_83EACC`):
+```asm
+DATA_83E0EC:
+    ; ... (all original 25 entries unchanged) ...
+    dw CODE_83EACC                   ; state 24 (original last entry)
+    dw CODE_DoxGardenPresents_Init   ; state 25  <-- ADD
+    dw CODE_DoxGardenPresents_Run    ; state 26  <-- ADD
+```
+
+**Edit 2 — Redirect state 7's exit** (`CODE_83E4D0`, ~line 48184)
+
+Find `CODE_83E4D0` and change `INC.w $19A0` to jump to the new state 25:
+```asm
+; BEFORE:
+    INC.w $19A0    ; advances to original state 8
+
+; AFTER:
+    LDA.w #$0019   ; state 25 (0x19 = 25 decimal)
+    STA.w $19A0
+```
+
+**Edit 3 — Add the new state code** (insert after `CODE_83EACC`, ~line 48929)
+
+```asm
+; ─────────────────────────────────────────────────────────────────────────
+; State 25: Init "DOX GARDEN PRESENTS" screen
+; Reuses VRAM space from the now-finished spotlight scene ($4000 tiles, $5400 tilemap).
+; ─────────────────────────────────────────────────────────────────────────
+CODE_DoxGardenPresents_Init:
+    JSL.l CODE_808305                       ; fade to black / clear screen
+    JSL.l CODE_809F33                       ; reset PPU registers
+    LDX.w #DATA_DoxGarden_VRAMTable
+    JSL.l CODE_80B527                       ; upload tiles + tilemap to VRAM
+    LDA.w #$0004                            ; enable Layer 3 only
+    STA.w !RAM_ISSD_Global_MainScreenLayers
+    STZ.w !RAM_ISSD_Global_Layer3XPosLo
+    STZ.w !RAM_ISSD_Global_Layer3YPosLo
+    LDA.w #$00B4                            ; display timer (180 frames = 3 seconds)
+    STA.w $19A4
+    STZ.w $19A2                             ; reset flash phase counter
+    LDY.w #DATA_DoxGarden_PaletteScript
+    JSL.l CODE_80A34A                       ; upload initial palette
+    INC.w $19A0                             ; advance to state 26 (run)
+    RTL
+
+; ─────────────────────────────────────────────────────────────────────────
+; State 26: Run flashing palette animation, then jump to state 8 (stadium)
+; ─────────────────────────────────────────────────────────────────────────
+CODE_DoxGardenPresents_Run:
+    LDA.w $19A4
+    AND.w #$000F                            ; update palette every 16 frames
+    BNE.b .noUpdate
+
+    LDA.w $19A2                             ; advance flash phase 0→1→2→3→0
+    INC
+    AND.w #$0003
+    STA.w $19A2
+    ASL                                     ; ×2 for word table index
+    TAY
+    PHB
+    PEA.w (!RAM_ISSD_Global_PaletteMirror&$FF0000)>>8
+    PLB : PLB
+    LDA.w DATA_DoxGarden_FlashColors,y      ; load color for this phase
+    STA.w ISSD_Global_PaletteMirror[$01].LowByte  ; BG pal 0, color 1 = text
+    PLB
+    JSL.l CODE_80A310                       ; flush palette to CGRAM
+
+.noUpdate:
+    DEC.w $19A4
+    BNE.b .done
+    LDA.w #$0000
+    STA.w !RAM_ISSD_Global_MainScreenLayers ; blank screen before transition
+    LDA.w #$0008                            ; jump to original state 8 (stadium scene)
+    STA.w $19A0
+.done:
+    RTL
+
+; ─────────────────────────────────────────────────────────────────────────
+; Data for the new screen
+; ─────────────────────────────────────────────────────────────────────────
+
+; VRAM upload table (format: dw VRAM_addr : dl ROM_pointer, ends with $FF)
+DATA_DoxGarden_VRAMTable:
+    dw $0000
+    dw $4000 : dl DATA_DoxGarden_Tiles      ; tile graphics → VRAM $4000
+    dw $5400 : dl DATA_DoxGarden_Tilemap    ; tilemap data  → VRAM $5400
+    db $FF
+
+DATA_DoxGarden_Tiles:
+    incbin "Graphics/Compressed/GFX_Layer3_DoxGardenPresents.bin"
+DATA_DoxGarden_TilesEnd:
+
+DATA_DoxGarden_Tilemap:
+    incbin "Tilemaps/Compressed/TM_Layer3_DoxGardenPresents.bin"
+DATA_DoxGarden_TilemapEnd:
+
+; Flash color cycle: bright white → dim → off → dim (BGR555 format)
+; Edit the first entry to match the color of your text.
+DATA_DoxGarden_FlashColors:
+    dw $7FFF   ; phase 0 — bright (white)
+    dw $318C   ; phase 1 — dim
+    dw $0000   ; phase 2 — off (black / invisible)
+    dw $318C   ; phase 3 — dim
+
+; Palette script: loads one sub-palette (16 colors) for BG Layer 3
+DATA_DoxGarden_PaletteScript:
+    %ISSD_PalUploadScriptOp2A_BufferMultiplePalettes($01)
+        %ISSD_PalUploadOffsets($01, DATA_DoxGarden_Palette)
+    %ISSD_PalUploadScriptOp12_UnknownOpcode()
+
+; 16 BGR555 colors — color 0 must stay $0000 (transparent)
+; Set color 1 to your text color; colors 2-15 to background.
+DATA_DoxGarden_Palette:
+    dw $0000   ; color  0 — transparent (required)
+    dw $7FFF   ; color  1 — text (white; changed by flash cycle)
+    dw $0000   ; color  2 — background (black)
+    dw $0000, $0000, $0000, $0000, $0000   ; colors  3-7
+    dw $0000, $0000, $0000, $0000, $0000   ; colors  8-12
+    dw $0000, $0000, $0000                 ; colors 13-15
+```
+
+> **Tilemap note:** In the tilemap file output by `superfamiconv`, each tile entry must reference palette 0 (palette bits = `000` in the tilemap word). This matches the `DATA_DoxGarden_Palette` that is loaded into BG sub-palette 0.
+
+**Edit 4 — Register the binary files in `AssetPointersAndFiles.asm`** (optional but recommended for future extraction)
+
+Add entries near the other `IntroCutscene` lines (~line 266):
+```asm
+dl DATA_DoxGarden_Tiles,DATA_DoxGarden_TilesEnd,GFX_Layer3_DoxGardenPresents,GFX_Layer3_DoxGardenPresentsEnd
+dl DATA_DoxGarden_Tilemap,DATA_DoxGarden_TilemapEnd,TM_Layer3_DoxGardenPresents,TM_Layer3_DoxGardenPresentsEnd
+```
+
+#### Step 4 — Build and Test
+
+```
+cd International_Superstar_Soccer_Deluxe/
+Assemble_ISSD.bat
+```
+
+The "DOX GARDEN PRESENTS" screen will appear after the spotlight fades out, flash for 3 seconds (180 frames), then cut to the stadium panorama scene.
+
+#### Adjusting the Timing and Flash Speed
+
+| Variable | Location | Effect |
+|----------|----------|--------|
+| `#$00B4` (180) in Init | `CODE_DoxGardenPresents_Init` | Total screen duration in frames |
+| `#$000F` (16) in Run | `CODE_DoxGardenPresents_Run` | Frames between each flash phase change |
+| `DATA_DoxGarden_FlashColors` | new data block | Colors for each flash phase (4 phases) |
+
+For a faster flash, lower the `#$000F` mask (e.g., `#$0007` = flash every 8 frames).
+
+---
+
 ## Editing Title Screen Graphics
 
 The title screen is composed of multiple graphic layers:
