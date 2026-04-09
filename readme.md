@@ -22,20 +22,21 @@ A full disassembly of **International Superstar Soccer Deluxe** (SNES), enabling
 9. [Editing Closeup Player Appearance](#editing-closeup-player-appearance)
 10. [Editing Stadium Fan Colors](#editing-stadium-fan-colors)
 11. [Editing Stadium Banners and Graphics](#editing-stadium-banners-and-graphics)
-12. [Editing Title Screen Graphics](#editing-title-screen-graphics)
-13. [Editing Team Flags](#editing-team-flags)
-14. [Editing Team Selection Screen](#editing-team-selection-screen)
-15. [Editing Splash Screens](#editing-splash-screens)
-16. [Editing In-Game HUD and Text](#editing-in-game-hud-and-text)
-17. [Editing Font Graphics](#editing-font-graphics)
-18. [Editing Scenario Mode Data](#editing-scenario-mode-data)
-19. [Editing Game Settings and Defaults](#editing-game-settings-and-defaults)
-20. [Editing Audio (Music and Samples)](#editing-audio-music-and-samples)
-21. [Graphics Format Reference](#graphics-format-reference)
-22. [Palette Format Reference](#palette-format-reference)
-23. [File Naming Conventions](#file-naming-conventions)
-24. [Tips and Troubleshooting](#tips-and-troubleshooting)
-25. [ROM Verification](#rom-verification)
+12. [Editing the Intro Cutscene](#editing-the-intro-cutscene)
+13. [Editing Title Screen Graphics](#editing-title-screen-graphics)
+14. [Editing Team Flags](#editing-team-flags)
+15. [Editing Team Selection Screen](#editing-team-selection-screen)
+16. [Editing Splash Screens](#editing-splash-screens)
+17. [Editing In-Game HUD and Text](#editing-in-game-hud-and-text)
+18. [Editing Font Graphics](#editing-font-graphics)
+19. [Editing Scenario Mode Data](#editing-scenario-mode-data)
+20. [Editing Game Settings and Defaults](#editing-game-settings-and-defaults)
+21. [Editing Audio (Music and Samples)](#editing-audio-music-and-samples)
+22. [Graphics Format Reference](#graphics-format-reference)
+23. [Palette Format Reference](#palette-format-reference)
+24. [File Naming Conventions](#file-naming-conventions)
+25. [Tips and Troubleshooting](#tips-and-troubleshooting)
+26. [ROM Verification](#rom-verification)
 
 ---
 
@@ -499,6 +500,106 @@ Each stadium has associated palette files:
 6. **Rebuild the ROM** using `Assemble_ISSD.bat`.
 
 > **Note:** Compressed graphics (in `Graphics/Compressed/`) use the game's built-in compression. The extraction script decompresses them for you. The assembler re-compresses them during the build.
+
+---
+
+## Editing the Intro Cutscene
+
+After the Konami logo screen, the game plays a multi-scene intro cutscene before reaching the title screen. It is composed of several distinct visual scenes, each with its own graphics, tilemaps, and palettes — all stored in `Graphics/Compressed/`, `Tilemaps/Compressed/`, and `Palettes/`.
+
+### Scene 1 — Red Soccer Player Screen
+
+The first image shown after the Konami logo: a large red soccer player silhouette.
+
+| File | Description |
+|------|-------------|
+| `GFX_Layer1_IntroCutscene_RedSoccerPlayerScreen.bin` | Layer 1 tile graphics for the red player image |
+| `GFX_Layer2_IntroCutscene_Static.bin` | Static Layer 2 background tiles |
+| `TM_Layer1_IntroCutscene_RedSoccerPlayerScreen.bin` | Layer 1 tilemap |
+| `TM_Layer2_IntroCutscene_RedSoccerPlayerScreen.bin` | Layer 2 tilemap |
+| `MAP32_Layer3_IntroCutscene_LargeSoccerLetters.bin` | 32x32 large "SOCCER" letter map (Layer 3) |
+| `PAL_All_IntroCutscene_RedSoccerPlayerScreen.tpl` | Full palette for this screen |
+
+### Scene 2 — "WE LOVE SOCCER" Text and Spotlight
+
+A spotlight animation accompanies large letter text.
+
+| File | Description |
+|------|-------------|
+| `GFX_Sprite_IntroCutscene_WeLoveSoccer1.bin` | "WE LOVE SOCCER" sprite tiles (part 1) |
+| `GFX_Sprite_IntroCutscene_WeLoveSoccer2.bin` | "WE LOVE SOCCER" sprite tiles (part 2) |
+| `GFX_Layer3_IntroCutscene_Spotlight.bin` | Spotlight beam tile graphics |
+| `TM_Layer3_IntroCutscene_Spotlight.bin` | Spotlight tilemap |
+| `TM_MAP32_Layer3_IntroCutscene_LargeScrollingSoccerLetters.bin` | 32x32 scrolling letter map |
+| `TM_Layer3_IntroCutscene_FlashingSoccerLetters.bin` | Flashing "SOCCER" tilemap |
+| `PAL_Layer3_IntroCutscene_LargeSoccerLetter.tpl` | Palette for the large letters |
+| `PAL_Layer3_IntroCutscene_FlashingSoccer.tpl` | Palette for the flashing letters |
+
+### Scene 3 — World Stadium Background
+
+A wide stadium panorama shown during the intro.
+
+| File | Description |
+|------|-------------|
+| `GFX_Layer1_IntroCutscene_WorldStadiumBG.bin` | Stadium background tile graphics |
+| `TM_Layer1_IntroCutscene_WorldStadiumBG.bin` | Stadium background tilemap |
+| `PAL_Layer1_IntroCutscene_WorldStadiumBG.tpl` | Stadium background palette |
+
+### Scene 4 — "INTERNATIONAL SUPERSTAR SOCCER DELUXE" Title
+
+Scrolling and flashing large letter titles.
+
+| File | Description |
+|------|-------------|
+| `GFX_Layer3_IntroCutscene_GiantLetters.bin` | Giant letter tile graphics |
+| `GFX_Layer3_IntroCutscene_LargeLetters.bin` | Large letter tile graphics |
+| `TM_Map32_Layer3_IntroCutscene_InternationalSuperStarSoccer.bin` | 32x32 "INTERNATIONAL SUPERSTAR SOCCER" layout |
+| `MAP32_Layer3_IntroCutscene_InternationalSuperStarSoccer.bin` | Additional 32x32 letter data |
+| `TM_Layer3_IntroCutscene_DeluxeLetters.bin` | "DELUXE" letter tilemap |
+| `PAL_Layer3_IntroCutscene_SmallSuperstarLetter.tpl` | Palette for smaller superstar letters |
+| `PAL_Layer3_IntroCutscene_FlashingDeluxe.tpl` | Palette for the flashing "DELUXE" effect |
+
+### Scene 5 — Soccer Player FMV
+
+An animated sequence of a soccer player in motion (19 sprite frames overlaid on a background).
+
+| File | Description |
+|------|-------------|
+| `GFX_FGBG_IntroCutscene_SoccerPlayerFMV.bin` | FMV background tile graphics |
+| `GFX_Sprite_IntroCutscene_SoccerPlayerFMV_Frame1.bin` through `Frame19.bin` | Individual animation frames (sprites) |
+| `TM_Layer2_IntroCutscene_SoccerPlayerFMV.bin` | FMV Layer 2 tilemap |
+| `TM_Layer1_IntroCutscene_SoccerPlayerFMV.bin` | FMV Layer 1 tilemap |
+| `PAL_All_IntroCutscene_SoccerPlayerFMV.tpl` | Full palette for the FMV sequence |
+
+### How to Edit the Intro Cutscene
+
+#### Editing a background image (scenes 1, 3)
+
+1. Open the `GFX_Layer1_IntroCutscene_*.bin` file in a tile editor (YY-CHR, Tilemap Studio, etc.) using **SNES 4bpp** format.
+2. Edit the tiles. Keep the same tile count and dimensions.
+3. Save the file with its original name.
+4. Open the matching `TM_Layer1_IntroCutscene_*.bin` tilemap to check/adjust tile placement if needed.
+5. Edit `PAL_All_IntroCutscene_*.tpl` to change colors.
+6. Rebuild with `Assemble_ISSD.bat`.
+
+#### Editing the FMV animation (scene 5)
+
+Each frame is a separate sprite sheet. To change the animated sequence:
+
+1. Open each `GFX_Sprite_IntroCutscene_SoccerPlayerFMV_Frame*.bin` file in your tile editor (4bpp format).
+2. Edit the frame. All frames should use the same tile layout relative to `TM_Layer1_IntroCutscene_SoccerPlayerFMV.bin`.
+3. Edit `PAL_All_IntroCutscene_SoccerPlayerFMV.tpl` to change the player's colors.
+4. Rebuild.
+
+#### Editing text and letter graphics (scenes 2, 4)
+
+1. Open `GFX_Layer3_IntroCutscene_GiantLetters.bin` or `GFX_Layer3_IntroCutscene_LargeLetters.bin` in a tile editor.
+2. Redraw any letters or decorations as needed.
+3. If you rearrange tiles, update the corresponding `TM_*` or `MAP32_*` tilemap files.
+4. Adjust palettes in the matching `.tpl` files.
+5. Rebuild.
+
+> **Tip:** All intro cutscene files are compressed. The extraction script decompresses them automatically, and the assembler re-compresses them on build. Edit the decompressed `.bin` files only — never edit them inside the ROM directly.
 
 ---
 
