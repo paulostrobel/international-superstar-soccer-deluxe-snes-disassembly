@@ -223,3 +223,5 @@ endif
 !Define_ISSD_GameMode2ID_GameMode1B = $001B
 !Define_ISSD_GameMode2ID_GameMode1C = $001C
 !Define_ISSD_GameMode2ID_GameMode1D = $001D
+
+!Define_ISSD_GameMode1ID_DOXLogoScreen = $000A
