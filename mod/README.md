@@ -31,13 +31,13 @@ The ad boards need Python with `numpy` and `Pillow`. Edit the data files, then r
 
 Building from the clean ROM also gives a correct header checksum. The ready-made v0.5 patch leaves the checksum wrong, which emulators may warn about.
 
-## Club version: Série A and Série B 2026 (v0.8)
+## Club version: Série A and Série B 2026 (v0.9)
 
 `build_clubs.py` puts all 40 clubs of the 2026 Campeonato Brasileiro Série A and Série B into the "Futebol Brasileiro 96" hack, together with the half length, difficulty and DOX changes above. The two spare menu slots become "best of Série A" and "best of Série B".
 
     python3 mod/build_clubs.py <Futebol Brasileiro 96 ROM> -o out.sfc
 
-- `clubs.csv`: 800 players with ratings. Squads and base ratings come from [linha-de-fundo-brasileirao](https://github.com/pentecdw/linha-de-fundo-brasileirao) (Transfermarkt squads of 8 December 2026), updated in v0.8 with the transfers that Brazilian news sites had reported as done or agreed by 26 December 2026. Ratings of players signed from outside the 40 clubs are estimates. The game leaves shirt numbers above 20 blank, so every squad is numbered 1 to 20 and most numbers are not the real ones.
+- `clubs.csv`: 800 players with ratings. Squads and market values come from [linha-de-fundo-brasileirao](https://github.com/pentecdw/linha-de-fundo-brasileirao) (Transfermarkt squads of 8 December 2026), updated in v0.8 with the transfers that Brazilian news sites had reported as done or agreed by 26 December 2026. Since v0.9 the ratings combine market value with the 2026 season: games, average score, goals, shots, assists, tackles and fouls won in Série A from [caRtola](https://github.com/henriquepgomide/caRtola), first-half SofaScore figures (dribbles, passes, duels) from [scrapping-brasileirao-sofascore](https://github.com/wiUl/scrapping-brasileirao-sofascore), and heights from [football-datasets](https://github.com/salimt/football-datasets). For Série B only goals, assists and clean sheets of the leading players were available, so most of its ratings follow market value. Speed is partly an estimate from age and position. The game leaves shirt numbers above 20 blank, so every squad is numbered 1 to 20 and most numbers are not the real ones.
 - `club_formations.json`: starting formation of each club.
 - `clubs_look.py`: menu name, badge and kit colours of each club, and the colour groups that decide when the visiting side wears its away kit.
 - `clubs.py` and `clubart.py`: write all of this into the ROM.

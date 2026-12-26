@@ -1,801 +1,801 @@
 menu_slot,club,division,slot,pos,name,number,speed,accel,power,accuracy,strength,stat6,dribble,jump,stamina,full_name
-1,Cruzeiro,A,1,GK,Otavio,1,7,7,6,4,7,5,6,7,7,Otavio
-1,Cruzeiro,A,2,RB,William,2,7,6,7,5,8,6,6,8,7,William
-1,Cruzeiro,A,3,CB,J.Jesus,3,8,7,8,5,8,7,6,8,8,Jonathan Jesus
-1,Cruzeiro,A,4,CB,F.Bruno,4,8,7,8,5,8,7,6,8,8,Fabricio Bruno
-1,Cruzeiro,A,5,LB,G.Rojas,6,7,7,7,5,8,6,6,8,7,Gabriel Rojas
-1,Cruzeiro,A,6,DM,Z.Lucas,5,8,7,7,7,7,8,7,7,8,Ze Lucas
-1,Cruzeiro,A,7,CM,Gerson,8,8,8,7,8,8,9,8,8,9,Gerson
-1,Cruzeiro,A,8,RW,K.Arroyo,7,9,8,7,8,7,7,8,7,8,Keny Arroyo
-1,Cruzeiro,A,9,AM,M.Perei.,10,8,8,7,8,8,8,8,8,9,Matheus Pereira
-1,Cruzeiro,A,10,LW,Siniste.,11,9,8,7,8,7,7,8,7,8,Luis Sinisterra
-1,Cruzeiro,A,11,CF,K.Jorge,9,9,9,8,9,7,8,9,8,9,Kaio Jorge
+1,Cruzeiro,A,1,GK,Otavio,1,7,7,6,4,7,5,5,7,7,Otavio
+1,Cruzeiro,A,2,RB,William,2,7,6,7,5,7,6,6,6,7,William
+1,Cruzeiro,A,3,CB,J.Jesus,3,8,7,8,5,8,6,7,8,8,Jonathan Jesus
+1,Cruzeiro,A,4,CB,F.Bruno,4,7,6,7,5,8,6,5,8,8,Fabricio Bruno
+1,Cruzeiro,A,5,LB,G.Rojas,6,7,6,7,5,7,5,6,7,7,Gabriel Rojas
+1,Cruzeiro,A,6,DM,L.Romero,5,7,7,7,8,8,8,7,7,8,Lucas Romero
+1,Cruzeiro,A,7,CM,Gerson,8,8,8,7,7,9,9,9,8,9,Gerson
+1,Cruzeiro,A,8,RW,K.Arroyo,7,8,8,8,8,8,8,8,7,8,Keny Arroyo
+1,Cruzeiro,A,9,AM,M.Perei.,10,8,8,9,9,8,9,9,7,9,Matheus Pereira
+1,Cruzeiro,A,10,LW,Siniste.,11,8,8,7,7,6,7,7,6,7,Luis Sinisterra
+1,Cruzeiro,A,11,CF,K.Jorge,9,8,8,9,9,7,8,8,8,9,Kaio Jorge
 1,Cruzeiro,A,12,GK,L.Aragao,12,6,6,5,3,6,4,4,6,6,Leo Aragao
-1,Cruzeiro,A,13,CB,J.Marce.,13,7,6,7,4,8,6,5,7,7,Joao Marcelo
-1,Cruzeiro,A,14,LB,M.Vina,14,7,6,7,4,7,6,5,7,7,Matias Vina
-1,Cruzeiro,A,15,DM,L.Romero,15,7,7,6,7,7,8,7,7,8,Lucas Romero
-1,Cruzeiro,A,16,CM,M.Henri.,16,8,7,7,7,7,8,7,7,8,Matheus Henrique
-1,Cruzeiro,A,17,RW,G.Pec,17,8,8,7,8,6,7,8,7,8,Gabriel Pec
-1,Cruzeiro,A,18,LW,Wanders.,18,8,8,7,8,6,7,8,7,7,Wanderson
-1,Cruzeiro,A,19,LW,Wesley,19,8,8,7,8,6,7,8,7,7,Wesley
-1,Cruzeiro,A,20,CF,Rodrigu.,20,8,8,7,8,7,7,8,7,8,Luciano Rodriguez
-2,Palmeiras,A,1,GK,C.Miguel,1,7,7,6,4,7,5,6,7,7,Carlos Miguel
-2,Palmeiras,A,2,CB,Murilo,20,8,7,8,5,8,6,6,8,8,Murilo
-2,Palmeiras,A,3,CB,G.Gomez,15,8,7,8,5,8,6,6,8,8,Gustavo Gomez
-2,Palmeiras,A,4,CB,Barboza,2,8,7,8,5,8,6,6,8,8,Alexander Barboza
-2,Palmeiras,A,5,RB,A.Giay,4,8,7,8,5,8,6,6,8,8,Agustin Giay
-2,Palmeiras,A,6,CM,Evangel.,16,7,7,7,7,7,8,7,7,8,Lucas Evangelista
-2,Palmeiras,A,7,DM,Freitas,17,8,8,7,7,7,8,8,7,8,Marlon Freitas
-2,Palmeiras,A,8,LB,A.Gabri.,13,7,6,7,4,8,6,5,7,7,Arthur Gabriel
-2,Palmeiras,A,9,RW,J.Arias,11,9,9,8,9,7,8,9,8,8,Jhon Arias
-2,Palmeiras,A,10,CF,F.Lopez,7,9,9,8,9,7,8,9,8,9,Jose Manuel Lopez
-2,Palmeiras,A,11,LW,R.Sosa,19,9,8,7,8,7,7,8,7,8,Ramon Sosa
-2,Palmeiras,A,12,GK,Lomba,14,5,5,4,2,5,3,3,5,5,Marcelo Lomba
-2,Palmeiras,A,13,RB,Khellven,12,8,7,8,5,8,6,6,8,8,Khellven
-2,Palmeiras,A,14,CB,B.Fuchs,3,7,7,7,5,8,6,6,8,7,Bruno Fuchs
-2,Palmeiras,A,15,LB,Piquerez,5,8,7,8,5,8,7,6,8,8,Joaquin Piquerez
-2,Palmeiras,A,16,DM,Martinez,6,7,7,6,7,7,8,7,7,8,Emiliano Martinez
-2,Palmeiras,A,17,CM,A.Perei.,8,8,8,7,8,8,8,8,8,9,Andreas Pereira
-2,Palmeiras,A,18,AM,Mauricio,18,8,8,7,8,8,8,8,8,9,Mauricio
-2,Palmeiras,A,19,CF,V.Roque,9,9,9,8,9,7,8,9,8,9,Vitor Roque
-2,Palmeiras,A,20,SS,Paulinho,10,8,8,7,8,6,7,8,7,8,Paulinho
+1,Cruzeiro,A,13,CB,J.Marce.,13,7,6,6,6,8,5,6,8,6,Joao Marcelo
+1,Cruzeiro,A,14,RB,K.Moraes,14,7,6,7,6,6,5,6,7,6,Kaua Moraes
+1,Cruzeiro,A,15,DM,Z.Lucas,15,7,7,6,8,7,7,8,7,7,Ze Lucas
+1,Cruzeiro,A,16,CM,M.Henri.,16,7,7,6,6,6,7,7,6,8,Matheus Henrique
+1,Cruzeiro,A,17,RW,G.Pec,17,8,8,7,8,7,7,8,7,7,Gabriel Pec
+1,Cruzeiro,A,18,LW,Wesley,18,8,7,7,8,7,6,7,7,7,Wesley
+1,Cruzeiro,A,19,CF,Rodrigu.,19,8,8,6,7,7,8,7,7,7,Luciano Rodriguez
+1,Cruzeiro,A,20,CF,Villarr.,20,7,7,7,7,7,6,7,6,7,Neiser Villarreal
+2,Palmeiras,A,1,GK,C.Miguel,1,7,7,6,4,8,5,6,8,7,Carlos Miguel
+2,Palmeiras,A,2,CB,Murilo,20,8,7,8,6,8,7,6,8,8,Murilo
+2,Palmeiras,A,3,CB,G.Gomez,15,7,6,9,8,8,8,6,8,8,Gustavo Gomez
+2,Palmeiras,A,4,CB,Barboza,2,8,7,9,7,9,8,6,9,8,Alexander Barboza
+2,Palmeiras,A,5,RB,A.Giay,4,8,7,7,6,8,5,7,7,8,Agustin Giay
+2,Palmeiras,A,6,CM,Evangel.,16,7,7,6,6,7,8,7,7,7,Lucas Evangelista
+2,Palmeiras,A,7,DM,Freitas,17,7,7,7,7,7,8,6,8,9,Marlon Freitas
+2,Palmeiras,A,8,LB,A.Gabri.,13,7,6,7,5,7,5,5,7,7,Arthur Gabriel
+2,Palmeiras,A,9,RW,J.Arias,11,9,9,8,9,8,9,9,7,9,Jhon Arias
+2,Palmeiras,A,10,CF,F.Lopez,7,9,9,8,9,9,8,9,9,9,Jose Manuel Lopez
+2,Palmeiras,A,11,LW,R.Sosa,19,8,8,7,8,7,7,8,7,7,Ramon Sosa
+2,Palmeiras,A,12,GK,Lomba,14,4,5,4,2,5,3,4,5,5,Marcelo Lomba
+2,Palmeiras,A,13,RB,Khellven,12,7,6,7,4,7,6,5,7,7,Khellven
+2,Palmeiras,A,14,CB,B.Fuchs,3,7,6,7,5,7,6,5,7,7,Bruno Fuchs
+2,Palmeiras,A,15,LB,Piquerez,5,8,7,8,6,9,7,6,9,8,Joaquin Piquerez
+2,Palmeiras,A,16,DM,Martinez,6,7,7,6,6,8,7,7,8,7,Emiliano Martinez
+2,Palmeiras,A,17,CM,A.Perei.,8,8,8,8,8,7,9,8,7,9,Andreas Pereira
+2,Palmeiras,A,18,AM,Mauricio,18,8,7,8,9,7,8,7,7,9,Mauricio
+2,Palmeiras,A,19,CF,V.Roque,9,9,9,8,9,8,7,9,8,8,Vitor Roque
+2,Palmeiras,A,20,SS,Paulinho,10,8,8,7,8,7,7,8,7,7,Paulinho
 3,Botafogo,A,1,GK,Batista,1,7,7,6,4,7,5,5,7,7,Gabriel Batista
-3,Botafogo,A,2,RB,Vitinho,2,8,7,8,5,8,6,6,8,8,Vitinho
-3,Botafogo,A,3,CB,A.Chaves,3,7,7,7,5,8,6,6,8,7,Arthur Chaves
-3,Botafogo,A,4,CB,Ferrare.,4,7,7,7,5,8,6,6,8,7,Nahuel Ferraresi
-3,Botafogo,A,5,LB,A.Telles,6,7,7,8,5,8,6,6,8,8,Alex Telles
-3,Botafogo,A,6,CM,Danilo,8,9,9,8,8,8,9,9,8,9,Danilo
-3,Botafogo,A,7,DM,Huguinho,5,7,7,6,7,6,7,7,6,7,Huguinho
-3,Botafogo,A,8,CM,C.Medina,10,8,8,7,7,7,8,8,7,8,Cristian Medina
-3,Botafogo,A,9,RW,J.Santos,7,8,8,7,8,6,7,8,7,7,Junior Santos
-3,Botafogo,A,10,CF,A.Cabral,9,8,8,7,8,7,7,8,7,8,Arthur Cabral
-3,Botafogo,A,11,LW,Montoro,11,9,8,7,8,7,7,8,7,8,Alvaro Montoro
-3,Botafogo,A,12,GK,Warleson,12,6,6,5,3,6,4,5,6,6,Warleson
-3,Botafogo,A,13,CB,Kaio,13,7,6,7,4,7,6,5,7,7,Kaio
-3,Botafogo,A,14,RB,M.Ponte,14,7,6,7,4,8,6,5,7,7,Mateo Ponte
-3,Botafogo,A,15,DM,Andrade,15,7,7,6,6,6,7,7,6,7,Domingos Andrade
-3,Botafogo,A,16,DM,W.Davi,16,6,6,5,6,6,6,6,5,6,Wallace Davi
-3,Botafogo,A,17,AM,Barrera,17,7,7,6,7,6,7,7,6,7,Jordan Barrera
-3,Botafogo,A,18,LW,Martins,18,8,8,7,8,6,7,8,7,8,Matheus Martins
-3,Botafogo,A,19,RW,H.Ziyech,19,8,8,7,8,6,7,8,7,7,Hakim Ziyech
-3,Botafogo,A,20,CF,K.Barria,20,7,7,6,7,5,6,7,6,7,Kadir Barria
+3,Botafogo,A,2,RB,Vitinho,2,7,6,7,5,7,6,5,7,8,Vitinho
+3,Botafogo,A,3,CB,Ferrare.,3,7,6,7,5,8,6,6,8,7,Nahuel Ferraresi
+3,Botafogo,A,4,CB,A.Chaves,4,7,6,6,4,7,5,6,7,7,Arthur Chaves
+3,Botafogo,A,5,LB,A.Telles,6,8,7,7,7,7,6,5,8,7,Alex Telles
+3,Botafogo,A,6,CM,Danilo,8,9,8,9,9,8,9,8,8,9,Danilo
+3,Botafogo,A,7,DM,Huguinho,5,7,7,6,6,6,7,7,5,7,Huguinho
+3,Botafogo,A,8,CM,C.Medina,10,7,7,6,7,8,7,8,7,8,Cristian Medina
+3,Botafogo,A,9,RW,H.Ziyech,7,7,7,7,7,7,6,7,7,6,Hakim Ziyech
+3,Botafogo,A,10,CF,A.Cabral,9,8,8,8,9,8,6,7,9,8,Arthur Cabral
+3,Botafogo,A,11,LW,Montoro,11,8,8,6,6,7,7,8,6,7,Alvaro Montoro
+3,Botafogo,A,12,GK,Warleson,12,7,7,6,4,7,5,5,7,7,Warleson
+3,Botafogo,A,13,CB,Kaio,13,6,6,7,4,7,5,6,7,6,Kaio
+3,Botafogo,A,14,RB,M.Ponte,14,7,6,6,4,7,5,6,8,6,Mateo Ponte
+3,Botafogo,A,15,DM,Andrade,15,6,6,5,6,7,6,6,6,6,Domingos Andrade
+3,Botafogo,A,16,DM,W.Davi,16,6,6,5,6,6,6,6,6,6,Wallace Davi
+3,Botafogo,A,17,AM,Barrera,17,7,7,6,7,6,6,7,6,6,Jordan Barrera
+3,Botafogo,A,18,LW,Martins,18,8,8,7,8,7,6,8,7,7,Matheus Martins
+3,Botafogo,A,19,RW,J.Santos,19,7,7,6,6,7,5,7,7,6,Junior Santos
+3,Botafogo,A,20,CF,Danilo B,20,7,7,6,7,6,6,7,6,7,Danilo
 4,Coritiba,A,1,GK,Morisco,1,7,7,6,4,7,5,6,7,7,Pedro Morisco
-4,Coritiba,A,2,RB,Tinga,2,6,5,6,4,7,5,5,7,6,Tinga
-4,Coritiba,A,3,CB,Jacy,3,7,6,7,4,8,6,5,7,7,Jacy
-4,Coritiba,A,4,CB,T.Coser,4,7,6,7,4,7,5,5,7,7,Tiago Coser
-4,Coritiba,A,5,LB,Jonatan,6,7,6,7,4,7,5,5,7,7,Felipe Jonatan
-4,Coritiba,A,6,DM,Fonseca,5,7,7,6,7,7,7,7,6,7,Nicolas Fonseca
-4,Coritiba,A,7,CM,S.Gomez,8,7,7,6,7,6,7,7,6,7,Sebastian Gomez
-4,Coritiba,A,8,RW,L.Ronier,7,8,8,7,8,6,7,8,7,8,Lucas Ronier
-4,Coritiba,A,9,AM,Josue,10,6,6,5,6,6,7,6,6,7,Josue
-4,Coritiba,A,10,LW,B.Lopes,11,8,8,7,8,6,7,8,7,7,Breno Lopes
-4,Coritiba,A,11,CF,P.Rocha,9,8,7,7,7,6,7,7,7,7,Pedro Rocha
-4,Coritiba,A,12,GK,P.Rangel,12,6,6,5,3,6,4,4,6,6,Pedro Rangel
-4,Coritiba,A,13,CB,T.Santos,13,5,4,6,3,6,4,4,6,6,Thiago Santos
-4,Coritiba,A,14,LB,B.Melo,14,6,5,6,3,6,4,4,6,6,Bruno Melo
-4,Coritiba,A,15,DM,Tissi,15,6,6,5,6,5,6,6,5,6,Tissi
-4,Coritiba,A,16,CM,Paulista,16,6,6,5,5,5,6,6,5,6,Vini Paulista
-4,Coritiba,A,17,AM,Gustavo,17,6,6,5,6,5,6,6,5,6,Gustavo
-4,Coritiba,A,18,LW,B.Ocampo,18,7,7,6,7,5,6,7,6,6,Brian Ocampo
-4,Coritiba,A,19,CF,P.Rober.,19,7,7,6,7,5,6,7,6,7,Paulo Roberto
-4,Coritiba,A,20,CF,R.Rodri.,20,7,7,6,7,5,6,7,6,6,Rodrigo Rodrigues
-5,Bragantino,A,1,GK,Cleiton,1,7,7,6,4,7,5,5,7,7,Cleiton
-5,Bragantino,A,2,RB,Sant'An.,2,7,7,7,5,8,6,6,8,7,Agustin Sant'Anna
-5,Bragantino,A,3,CB,Marques,3,8,7,8,5,8,6,6,8,8,Gustavo Marques
-5,Bragantino,A,4,CB,A.Vinic.,4,7,7,7,5,8,6,6,8,7,Alix Vinicius
-5,Bragantino,A,5,LB,Capixaba,6,8,7,8,5,8,6,6,8,8,Juninho Capixaba
-5,Bragantino,A,6,DM,Fabinho,5,7,7,6,7,7,8,7,7,8,Fabinho
-5,Bragantino,A,7,CM,I.Sosa,8,7,7,6,7,7,8,7,7,8,Ignacio Sosa
-5,Bragantino,A,8,RW,Barbosa,7,8,8,7,8,7,7,8,7,8,Lucas Barbosa
-5,Bragantino,A,9,AM,Rodrigu.,10,8,8,7,7,7,8,8,7,8,Rodriguinho
-5,Bragantino,A,10,LW,Vinicin.,11,8,8,7,8,6,7,8,7,7,Vinicinho
-5,Bragantino,A,11,CF,I.Pitta,9,8,8,7,8,7,7,8,7,8,Isidro Pitta
-5,Bragantino,A,12,GK,T.Volpi,12,6,6,5,3,6,4,5,6,6,Tiago Volpi
-5,Bragantino,A,13,CB,Gu.Rodri,13,7,7,7,5,8,6,6,8,7,Guzman Rodriguez
-5,Bragantino,A,14,LB,Vanderl.,14,7,6,7,4,8,6,5,7,7,Vanderlan
-5,Bragantino,A,15,RB,Hurtado,15,7,6,7,4,8,6,5,7,7,Jose Andres Hurtado
-5,Bragantino,A,16,CM,Ramires,16,7,7,6,7,7,7,7,7,8,Eric Ramires
-5,Bragantino,A,17,CM,G.Neves,17,7,7,6,7,7,7,7,6,7,Gustavo Neves
-5,Bragantino,A,18,AM,Bruninho,18,6,6,5,6,6,7,6,6,7,Bruninho
-5,Bragantino,A,19,RW,Herrera,19,8,8,7,7,6,7,7,7,7,Jose Herrera
-5,Bragantino,A,20,CF,W.Yan,20,8,8,7,8,6,7,8,7,7,Wallace Yan
+4,Coritiba,A,2,RB,Tinga,2,7,6,6,4,7,5,4,8,6,Tinga
+4,Coritiba,A,3,CB,Jacy,3,9,8,7,5,8,6,6,8,8,Jacy
+4,Coritiba,A,4,CB,T.Coser,4,6,5,6,5,6,5,4,7,6,Tiago Coser
+4,Coritiba,A,5,LB,Jonatan,6,6,5,6,4,7,4,5,6,6,Felipe Jonatan
+4,Coritiba,A,6,DM,Fonseca,5,7,7,6,6,6,7,6,6,7,Nicolas Fonseca
+4,Coritiba,A,7,CM,S.Gomez,8,6,6,5,6,6,6,6,6,8,Sebastian Gomez
+4,Coritiba,A,8,RW,L.Ronier,7,8,8,8,7,7,7,9,6,8,Lucas Ronier
+4,Coritiba,A,9,AM,Josue,10,5,5,7,7,6,9,7,5,7,Josue
+4,Coritiba,A,10,LW,B.Lopes,11,9,8,6,9,7,7,8,7,8,Breno Lopes
+4,Coritiba,A,11,CF,P.Rocha,9,7,7,7,8,6,5,7,6,8,Pedro Rocha
+4,Coritiba,A,12,GK,P.Rangel,12,6,6,5,3,6,4,5,6,6,Pedro Rangel
+4,Coritiba,A,13,CB,T.Santos,13,4,4,6,3,6,4,5,5,5,Thiago Santos
+4,Coritiba,A,14,LB,B.Melo,14,5,4,5,4,7,4,4,7,6,Bruno Melo
+4,Coritiba,A,15,DM,Tissi,15,6,6,5,6,6,6,6,5,6,Tissi
+4,Coritiba,A,16,CM,Paulista,16,6,6,5,5,6,6,6,6,7,Vini Paulista
+4,Coritiba,A,17,AM,Gustavo,17,6,6,5,5,5,6,5,5,6,Gustavo
+4,Coritiba,A,18,LW,B.Ocampo,18,7,7,5,6,5,5,6,5,6,Brian Ocampo
+4,Coritiba,A,19,CF,P.Rober.,19,7,7,6,6,6,6,7,6,6,Paulo Roberto
+4,Coritiba,A,20,CF,R.Rodri.,20,7,6,5,6,7,5,6,7,6,Rodrigo Rodrigues
+5,Bragantino,A,1,GK,T.Volpi,1,6,7,6,4,7,5,5,7,7,Tiago Volpi
+5,Bragantino,A,2,RB,Sant'An.,2,7,6,8,5,7,6,6,7,7,Agustin Sant'Anna
+5,Bragantino,A,3,CB,Marques,3,7,6,8,6,8,6,6,8,8,Gustavo Marques
+5,Bragantino,A,4,CB,A.Vinic.,4,7,6,7,4,8,5,6,9,7,Alix Vinicius
+5,Bragantino,A,5,LB,Capixaba,6,8,7,8,7,9,7,6,9,9,Juninho Capixaba
+5,Bragantino,A,6,DM,Fabinho,5,7,7,5,6,7,6,6,6,7,Fabinho
+5,Bragantino,A,7,CM,G.Neves,8,7,7,6,7,6,7,7,6,7,Gustavo Neves
+5,Bragantino,A,8,RW,Barbosa,7,8,8,9,9,9,7,8,9,9,Lucas Barbosa
+5,Bragantino,A,9,AM,Rodrigu.,10,7,7,7,8,7,7,7,7,7,Rodriguinho
+5,Bragantino,A,10,LW,Vinicin.,11,7,7,6,6,7,6,8,6,6,Vinicinho
+5,Bragantino,A,11,CF,I.Pitta,9,8,7,7,7,7,7,7,8,8,Isidro Pitta
+5,Bragantino,A,12,GK,Cleiton,12,6,6,5,3,6,5,5,6,6,Cleiton
+5,Bragantino,A,13,CB,Gu.Rodri,13,7,6,7,4,7,5,5,7,6,Guzman Rodriguez
+5,Bragantino,A,14,LB,Vanderl.,14,7,6,6,4,8,5,5,8,6,Vanderlan
+5,Bragantino,A,15,CM,I.Sosa,15,7,7,5,6,7,7,8,6,7,Ignacio Sosa
+5,Bragantino,A,16,CM,Ramires,16,7,6,5,6,6,6,6,5,7,Eric Ramires
+5,Bragantino,A,17,AM,Bruninho,17,6,6,5,6,6,6,6,5,7,Bruninho
+5,Bragantino,A,18,RW,Herrera,18,7,7,7,6,6,6,7,5,7,Jose Herrera
+5,Bragantino,A,19,CF,W.Yan,19,8,8,7,8,7,8,8,7,7,Wallace Yan
+5,Bragantino,A,20,CF,Fernando,20,8,8,8,8,7,6,8,6,7,Fernando
 6,Ponte Preta,B,1,GK,J.Luiz,1,4,4,3,2,4,2,2,4,4,Jose Luiz
-6,Ponte Preta,B,2,RB,Julio,2,5,5,5,3,6,4,4,6,5,Julio
-6,Ponte Preta,B,3,CB,L.Cunha,3,6,6,6,4,7,5,5,7,6,Lucas Cunha
-6,Ponte Preta,B,4,CB,Palacios,4,6,5,6,3,7,5,4,6,6,Sergio Palacios
-6,Ponte Preta,B,5,LB,Kevyson,6,6,5,6,3,6,5,4,6,6,Kevyson
-6,Ponte Preta,B,6,DM,Murilo,5,5,5,4,5,5,6,5,5,6,Murilo
-6,Ponte Preta,B,7,DM,R.Souza,8,4,4,4,5,4,5,5,4,5,Rodrigo Souza
-6,Ponte Preta,B,8,AM,Elvis,7,5,5,4,5,5,5,5,4,5,Elvis
-6,Ponte Preta,B,9,AM,F.Ferre.,10,5,5,4,5,5,5,5,5,6,Felipe Ferreira
-6,Ponte Preta,B,10,CF,Brandao,9,6,6,5,6,5,5,6,5,6,Brandao
-6,Ponte Preta,B,11,CF,C.Thiago,11,6,6,5,5,5,5,5,5,5,Carlito Thiago
+6,Ponte Preta,B,2,RB,Julio,2,5,4,5,3,5,4,4,5,5,Julio
+6,Ponte Preta,B,3,CB,L.Cunha,3,6,5,6,4,6,5,5,6,6,Lucas Cunha
+6,Ponte Preta,B,4,CB,Palacios,4,6,5,6,4,7,5,5,8,6,Sergio Palacios
+6,Ponte Preta,B,5,LB,Kevyson,6,6,5,6,4,6,4,4,6,6,Kevyson
+6,Ponte Preta,B,6,DM,Murilo,5,5,5,4,5,5,5,5,5,6,Murilo
+6,Ponte Preta,B,7,AM,Elvis,8,4,3,4,5,4,5,5,4,4,Elvis
+6,Ponte Preta,B,8,DM,R.Souza,7,3,3,4,5,4,5,5,4,3,Rodrigo Souza
+6,Ponte Preta,B,9,AM,F.Ferre.,10,5,5,4,5,5,5,5,4,5,Felipe Ferreira
+6,Ponte Preta,B,10,CF,Brandao,9,6,6,5,6,6,5,6,6,6,Brandao
+6,Ponte Preta,B,11,CF,C.Thiago,11,5,5,4,5,5,4,5,4,5,Carlito Thiago
 6,Ponte Preta,B,12,GK,G.Viana,12,4,4,3,2,4,2,2,4,4,Guilherme Viana
-6,Ponte Preta,B,13,CB,F.Joseph,13,5,4,5,3,5,4,4,5,5,Franklin Joseph
+6,Ponte Preta,B,13,CB,F.Joseph,13,5,4,5,3,5,3,3,5,5,Franklin Joseph
 6,Ponte Preta,B,14,CB,D.Leao,14,4,3,4,2,4,3,3,4,4,Diego Leao
-6,Ponte Preta,B,15,LB,Barcelos,15,5,4,6,3,6,4,4,6,6,Danilo Barcelos
-6,Ponte Preta,B,16,RB,Caipira,16,5,4,5,3,5,4,4,5,5,Gabriel Caipira
+6,Ponte Preta,B,15,LB,Barcelos,15,4,3,5,3,6,4,4,6,4,Danilo Barcelos
+6,Ponte Preta,B,16,RB,Caipira,16,5,4,5,3,5,3,3,5,5,Gabriel Caipira
 6,Ponte Preta,B,17,DM,G.Telles,17,4,4,3,4,4,4,4,4,5,Gustavo Telles
 6,Ponte Preta,B,18,AM,D.Mora,18,4,4,3,4,4,4,4,4,5,Diogo Mora
-6,Ponte Preta,B,19,RW,J.Cafu,19,5,5,4,5,3,4,5,4,5,Jonathan Cafu
+6,Ponte Preta,B,19,RW,J.Cafu,19,4,4,4,5,4,4,5,4,4,Jonathan Cafu
 6,Ponte Preta,B,20,CF,Ribeiro,20,5,5,4,4,4,4,4,4,4,Vitor Ribeiro
-7,Gremio,A,1,GK,Weverton,1,6,6,5,3,6,4,5,6,6,Weverton
-7,Gremio,A,2,RB,D.Caito,2,7,6,7,4,7,5,5,7,7,Diego Caito
-7,Gremio,A,3,CB,Martins,3,7,7,7,5,8,6,6,8,7,Gustavo Martins
-7,Gremio,A,4,CB,Wallace,4,7,6,7,4,7,6,5,7,7,Wallace
-7,Gremio,A,5,LB,Marlon,6,7,7,7,5,8,6,6,8,7,Marlon
-7,Gremio,A,6,CM,Nardoni,8,8,8,7,7,7,8,8,7,8,Juan Nardoni
-7,Gremio,A,7,DM,Noriega,5,8,7,7,7,7,8,7,7,8,Erick Noriega
-7,Gremio,A,8,DM,Villasa.,10,7,7,6,7,7,8,7,7,8,Mathias Villasanti
-7,Gremio,A,9,RW,Tete,7,8,8,7,8,6,7,8,7,8,Tete
-7,Gremio,A,10,CF,J.Klauss,9,8,8,7,7,7,7,7,7,7,Joao Klauss
-7,Gremio,A,11,LW,F.Amuzu,11,8,8,7,8,7,7,8,7,8,Francis Amuzu
-7,Gremio,A,12,GK,G.Grando,12,6,6,5,3,6,4,5,6,6,Gabriel Grando
-7,Gremio,A,13,CB,W.Leona.,13,7,6,7,4,7,5,5,7,7,Wagner Leonardo
-7,Gremio,A,14,LB,P.Gabri.,14,7,6,7,4,7,5,5,7,7,Pedro Gabriel
-7,Gremio,A,15,DM,Barbosa,15,7,7,6,7,6,7,7,6,7,Danilo Barbosa
-7,Gremio,A,16,DM,Krovino.,16,7,7,6,7,6,7,7,6,7,Filip Krovinovic
-7,Gremio,A,17,AM,Riquelme,17,7,7,6,6,6,7,7,6,7,Riquelme
-7,Gremio,A,18,RW,Enamora.,18,8,8,7,7,6,7,7,7,7,Jose Enamorado
-7,Gremio,A,19,CF,Nascime.,19,7,7,6,7,6,6,7,6,7,Matheus Nascimento
-7,Gremio,A,20,CF,Braithw.,20,7,7,6,7,6,6,7,6,7,Martin Braithwaite
-8,Juventude,B,1,GK,Jandrei,1,6,6,4,2,6,4,4,6,6,Jandrei
-8,Juventude,B,2,RB,Nathan,2,6,6,6,4,7,5,5,7,6,Nathan
-8,Juventude,B,3,CB,M.Paulo,3,6,6,6,4,7,5,5,7,6,Marcos Paulo
-8,Juventude,B,4,CB,Messias,4,6,5,6,4,7,5,4,6,6,Messias
-8,Juventude,B,5,LB,Wadson,6,6,5,6,3,6,4,4,6,6,Wadson
-8,Juventude,B,6,DM,Mineiro,5,6,6,6,6,6,7,6,6,7,Lucas Mineiro
-8,Juventude,B,7,CM,P.Rober.,8,6,6,5,6,5,6,6,5,6,Pablo Roberto
-8,Juventude,B,8,RW,M.Castro,7,7,7,6,7,5,6,7,6,7,Manuel Castro
-8,Juventude,B,9,AM,Rai,10,7,7,6,7,6,7,7,6,7,Rai
-8,Juventude,B,10,RW,Thiagui.,11,7,7,6,7,5,6,7,6,7,Thiaguinho
-8,Juventude,B,11,CF,Safira,9,7,7,6,7,5,6,7,6,6,Alisson Safira
+7,Gremio,A,1,GK,Weverton,1,6,7,6,4,7,5,6,7,7,Weverton
+7,Gremio,A,2,RB,D.Caito,2,7,6,7,5,7,5,6,7,6,Diego Caito
+7,Gremio,A,3,CB,Wallace,3,8,7,8,7,8,7,7,8,7,Wallace
+7,Gremio,A,4,CB,Martins,4,7,7,8,7,8,8,6,8,8,Gustavo Martins
+7,Gremio,A,5,LB,Marlon,6,8,7,8,7,8,7,6,7,8,Marlon
+7,Gremio,A,6,DM,Noriega,8,7,7,6,7,8,7,7,7,8,Erick Noriega
+7,Gremio,A,7,DM,Villasa.,5,7,7,6,7,7,7,7,7,7,Mathias Villasanti
+7,Gremio,A,8,CM,Nardoni,10,7,7,6,7,6,6,7,6,7,Juan Nardoni
+7,Gremio,A,9,RW,Tete,7,8,8,7,7,7,6,8,7,7,Tete
+7,Gremio,A,10,CF,J.Klauss,9,8,7,6,7,7,6,7,6,7,Joao Klauss
+7,Gremio,A,11,LW,F.Amuzu,11,8,7,8,7,7,7,8,7,8,Francis Amuzu
+7,Gremio,A,12,GK,G.Grando,12,6,6,5,3,6,4,4,6,6,Gabriel Grando
+7,Gremio,A,13,CB,Balbuena,13,6,5,7,5,8,5,5,7,6,Fabian Balbuena
+7,Gremio,A,14,LB,P.Gabri.,14,6,5,6,4,6,5,4,7,6,Pedro Gabriel
+7,Gremio,A,15,DM,Barbosa,15,7,7,5,6,7,7,7,7,7,Danilo Barbosa
+7,Gremio,A,16,DM,Krovino.,16,6,6,6,6,6,7,6,6,6,Filip Krovinovic
+7,Gremio,A,17,CM,Mandaca,17,7,7,6,7,6,7,7,6,7,Mandaca
+7,Gremio,A,18,LW,Jaja,18,7,7,7,8,6,6,7,6,7,Jaja
+7,Gremio,A,19,RW,Enamora.,19,7,7,6,6,6,6,7,6,7,Jose Enamorado
+7,Gremio,A,20,CF,Nascime.,20,7,7,6,6,7,6,7,7,6,Matheus Nascimento
+8,Juventude,B,1,GK,Jandrei,1,6,6,5,3,6,4,5,6,6,Jandrei
+8,Juventude,B,2,RB,Nathan,2,6,5,6,4,7,5,5,7,6,Nathan
+8,Juventude,B,3,CB,M.Paulo,3,6,6,6,4,6,5,5,6,6,Marcos Paulo
+8,Juventude,B,4,CB,R.Sam,4,6,5,6,4,6,5,5,6,6,Rodrigo Sam
+8,Juventude,B,5,LB,Wadson,6,6,5,6,4,6,4,4,7,6,Wadson
+8,Juventude,B,6,DM,Mineiro,5,6,6,6,6,7,7,6,7,7,Lucas Mineiro
+8,Juventude,B,7,CM,P.Rober.,8,6,6,5,6,6,6,6,6,6,Pablo Roberto
+8,Juventude,B,8,RW,M.Castro,7,7,7,6,7,6,6,7,6,6,Manuel Castro
+8,Juventude,B,9,AM,Rai,10,7,7,7,8,7,8,7,6,7,Rai
+8,Juventude,B,10,LW,Ma.Paulo,11,7,7,6,6,6,6,6,7,6,Marcos Paulo
+8,Juventude,B,11,CF,Safira,9,7,6,6,6,7,6,7,7,6,Alisson Safira
 8,Juventude,B,12,GK,P.Rocha,12,5,5,4,2,5,3,3,5,5,Pedro Rocha
-8,Juventude,B,13,CB,Pinheiro,13,6,5,6,3,6,4,4,6,6,Gabriel Pinheiro
-8,Juventude,B,14,CB,R.Sam,14,6,5,6,3,6,4,4,6,6,Rodrigo Sam
-8,Juventude,B,15,RB,R.Ramos,15,6,5,6,3,6,4,4,6,6,Rai Ramos
-8,Juventude,B,16,DM,G.Pires,16,6,6,5,6,6,6,6,5,6,Gabriel Pires
-8,Juventude,B,17,DM,Martins,17,6,5,5,5,5,6,5,5,6,Luan Martins
-8,Juventude,B,18,RW,Christi.,18,7,7,6,6,5,6,6,6,6,Juan Christian
-8,Juventude,B,19,LW,Ma.Paulo,19,6,6,5,6,5,5,6,5,6,Marcos Paulo
-8,Juventude,B,20,CF,Amarilla,20,7,6,6,6,5,6,6,6,6,Luis Amarilla
-9,Flamengo,A,1,GK,A.Rossi,1,8,8,6,4,8,6,6,8,8,Agustin Rossi
-9,Flamengo,A,2,RB,E.Royal,2,7,7,7,5,8,6,6,8,7,Emerson Royal
-9,Flamengo,A,3,CB,L.Ortiz,3,8,7,8,5,9,7,6,8,8,Leo Ortiz
-9,Flamengo,A,4,CB,L.Perei.,4,8,7,8,5,9,7,6,8,8,Leo Pereira
-9,Flamengo,A,5,LB,A.Lucas,6,7,7,7,5,8,6,6,8,7,Ayrton Lucas
-9,Flamengo,A,6,DM,E.Araujo,5,8,8,7,8,8,8,8,7,8,Evertton Araujo
-9,Flamengo,A,7,AM,Paqueta,8,9,9,8,8,8,9,9,8,9,Lucas Paqueta
-9,Flamengo,A,8,RW,G.Plata,7,8,8,7,8,7,7,8,7,8,Gonzalo Plata
-9,Flamengo,A,9,AM,Arrascae,10,8,8,8,8,8,9,8,8,9,Giorgian de Arrascaeta
-9,Flamengo,A,10,LW,S.Lino,11,9,9,8,9,7,8,9,8,8,Samuel Lino
-9,Flamengo,A,11,CF,Pedro,9,9,9,8,9,7,8,9,8,9,Pedro
+8,Juventude,B,13,CB,Messias,13,6,5,6,4,7,5,5,7,6,Messias
+8,Juventude,B,14,CB,Pinheiro,14,6,5,6,4,6,4,4,6,6,Gabriel Pinheiro
+8,Juventude,B,15,RB,R.Ramos,15,5,4,6,4,6,4,4,6,5,Rai Ramos
+8,Juventude,B,16,DM,G.Pires,16,5,5,5,6,7,6,6,6,6,Gabriel Pires
+8,Juventude,B,17,DM,Martins,17,5,5,5,5,6,6,5,6,6,Luan Martins
+8,Juventude,B,18,RW,Thiagui.,18,7,7,6,7,6,6,7,6,6,Thiaguinho
+8,Juventude,B,19,RW,Christi.,19,6,6,6,6,6,6,6,5,6,Juan Christian
+8,Juventude,B,20,CF,Amarilla,20,6,6,6,6,6,6,6,6,6,Luis Amarilla
+9,Flamengo,A,1,GK,A.Rossi,1,7,7,6,4,7,5,6,7,7,Agustin Rossi
+9,Flamengo,A,2,RB,E.Royal,2,8,7,7,5,9,6,6,9,7,Emerson Royal
+9,Flamengo,A,3,CB,L.Ortiz,3,8,7,8,6,8,7,7,7,8,Leo Ortiz
+9,Flamengo,A,4,CB,L.Perei.,4,8,7,9,7,7,8,6,8,9,Leo Pereira
+9,Flamengo,A,5,LB,A.Lucas,6,7,6,7,5,7,5,5,8,7,Ayrton Lucas
+9,Flamengo,A,6,DM,Jorginho,5,7,7,6,8,8,9,7,7,8,Jorginho
+9,Flamengo,A,7,AM,Paqueta,8,9,9,9,9,9,8,9,8,9,Lucas Paqueta
+9,Flamengo,A,8,RW,G.Plata,7,9,8,8,8,8,8,9,7,8,Gonzalo Plata
+9,Flamengo,A,9,AM,Arrascae,10,8,7,8,9,7,9,8,7,9,Giorgian de Arrascaeta
+9,Flamengo,A,10,LW,S.Lino,11,9,9,9,9,9,9,9,8,9,Samuel Lino
+9,Flamengo,A,11,CF,Pedro,9,9,9,9,9,9,8,9,8,9,Pedro
 9,Flamengo,A,12,GK,Andrew,12,7,7,6,4,7,5,5,7,7,Andrew
-9,Flamengo,A,13,CB,Vitao,13,8,7,8,5,8,6,6,8,8,Vitao
-9,Flamengo,A,14,LB,A.Sandro,14,7,6,7,4,7,5,5,7,7,Alex Sandro
-9,Flamengo,A,15,DM,E.Pulgar,15,8,7,7,7,7,8,8,7,8,Erick Pulgar
-9,Flamengo,A,16,DM,Jorginho,16,7,7,7,7,7,8,8,7,8,Jorginho
-9,Flamengo,A,17,CM,DeLaCruz,17,8,8,7,7,7,8,8,7,8,Nicolas de la Cruz
-9,Flamengo,A,18,AM,Carrasc.,18,8,8,7,8,8,8,8,7,8,Jorge Carrascal
-9,Flamengo,A,19,RW,L.Araujo,19,8,8,7,8,7,7,8,7,8,Luiz Araujo
-9,Flamengo,A,20,CF,B.Henriq,20,7,7,6,7,6,6,7,6,7,Bruno Henrique
-10,Remo,A,1,GK,M.Rangel,1,4,4,4,2,4,2,3,4,4,Marcelo Rangel
-10,Remo,A,2,RB,J.Lucas,2,6,6,6,4,7,5,5,7,6,Joao Lucas
-10,Remo,A,3,CB,M.Felipe,3,6,5,6,3,7,5,4,6,6,Matheus Felipe
-10,Remo,A,4,CB,Empereur,4,6,5,6,3,6,5,4,6,6,Alan Empereur
-10,Remo,A,5,LB,P.Brey,6,6,6,6,4,7,5,5,7,6,Patrick Brey
-10,Remo,A,6,DM,L.Picco,8,7,7,6,7,6,7,7,6,7,Leonel Picco
-10,Remo,A,7,DM,Welison,5,7,6,6,6,6,7,7,6,7,Ze Welison
-10,Remo,A,8,DM,D.Braga,10,6,6,5,6,6,6,6,5,6,David Braga
-10,Remo,A,9,RW,Galeano,7,8,8,7,8,6,7,8,7,7,Antonio Galeano
-10,Remo,A,10,CF,Taliari,9,7,7,6,7,6,6,7,6,7,Gabriel Taliari
-10,Remo,A,11,RW,Pikachu,11,7,7,6,7,5,6,7,6,6,Yago Pikachu
+9,Flamengo,A,13,CB,Vitao,13,7,6,7,4,6,5,6,7,6,Vitao
+9,Flamengo,A,14,RB,G.Varela,14,7,6,6,4,7,7,6,6,7,Guillermo Varela
+9,Flamengo,A,15,DM,E.Pulgar,15,7,7,6,7,8,7,7,8,8,Erick Pulgar
+9,Flamengo,A,16,DM,E.Araujo,16,7,7,7,6,6,7,6,6,7,Evertton Araujo
+9,Flamengo,A,17,CM,DeLaCruz,17,7,7,6,6,7,7,7,6,7,Nicolas de la Cruz
+9,Flamengo,A,18,AM,Carrasc.,18,8,8,8,9,8,9,9,7,8,Jorge Carrascal
+9,Flamengo,A,19,RW,L.Araujo,19,8,8,6,7,7,8,7,7,7,Luiz Araujo
+9,Flamengo,A,20,CF,B.Henriq,20,6,6,6,6,7,7,7,7,6,Bruno Henrique
+10,Remo,A,1,GK,M.Rangel,1,5,6,5,3,5,3,4,5,6,Marcelo Rangel
+10,Remo,A,2,RB,Marceli.,2,6,6,8,5,7,4,5,7,7,Marcelinho
+10,Remo,A,3,CB,Empereur,3,5,5,6,4,6,4,4,6,6,Alan Empereur
+10,Remo,A,4,CB,M.Felipe,4,6,5,6,4,6,5,4,6,6,Matheus Felipe
+10,Remo,A,5,LB,P.Brey,6,6,5,6,4,6,5,5,6,6,Patrick Brey
+10,Remo,A,6,DM,L.Picco,8,7,7,6,7,7,6,6,7,8,Leonel Picco
+10,Remo,A,7,DM,Welison,5,7,6,6,6,7,6,7,6,7,Ze Welison
+10,Remo,A,8,DM,D.Braga,10,6,6,5,6,6,6,6,6,6,David Braga
+10,Remo,A,9,RW,Galeano,7,7,7,6,6,6,6,7,6,7,Antonio Galeano
+10,Remo,A,10,CF,Taliari,9,7,7,7,7,7,6,7,7,7,Gabriel Taliari
+10,Remo,A,11,RW,Pikachu,11,6,6,5,6,5,6,6,5,6,Yago Pikachu
 10,Remo,A,12,GK,Y.Vinhas,12,4,4,3,2,4,2,3,4,4,Ygor Vinhas
-10,Remo,A,13,CB,Tito,13,5,5,5,3,6,4,4,6,5,Tito
-10,Remo,A,14,RB,Marceli.,14,6,5,6,3,6,5,4,6,6,Marcelinho
-10,Remo,A,15,LB,Mayk,15,6,5,6,3,6,4,4,6,6,Mayk
-10,Remo,A,16,DM,Z.Ricar.,16,6,6,5,6,5,6,6,5,6,Ze Ricardo
+10,Remo,A,13,CB,Tito,13,5,4,5,3,5,4,4,5,5,Tito
+10,Remo,A,14,RB,J.Lucas,14,6,5,6,4,7,4,5,7,6,Joao Lucas
+10,Remo,A,15,LB,Mayk,15,6,5,5,3,6,4,4,6,6,Mayk
+10,Remo,A,16,DM,Z.Ricar.,16,6,6,5,6,6,6,7,6,7,Ze Ricardo
 10,Remo,A,17,DM,E.Ferna.,17,6,6,5,5,5,6,6,5,6,Edson Fernando
-10,Remo,A,18,RW,Tico,18,5,5,4,4,4,4,4,4,4,Tico
-10,Remo,A,19,CF,Carvalho,19,6,6,5,6,6,5,6,5,6,Italo Carvalho
-10,Remo,A,20,CF,G.Poveda,20,6,6,5,6,5,5,6,5,6,Gabriel Poveda
-11,Corinthians,A,1,GK,H.Souza,1,8,8,6,4,8,6,6,8,8,Hugo Souza
-11,Corinthians,A,2,RB,Matheuz.,2,8,7,8,5,8,6,6,8,8,Matheuzinho
-11,Corinthians,A,3,CB,Ramalho,5,6,6,7,4,7,5,5,7,7,Andre Ramalho
-11,Corinthians,A,4,CB,G.Henri.,13,6,6,7,4,7,5,5,7,7,Gustavo Henrique
-11,Corinthians,A,5,LB,Bidu,6,8,7,8,5,8,6,6,8,8,Matheus Bidu
-11,Corinthians,A,6,DM,Raniele,14,7,7,6,7,7,8,7,7,8,Raniele
-11,Corinthians,A,7,CM,Bidon,7,8,8,7,8,8,9,8,8,9,Breno Bidon
+10,Remo,A,18,RW,Tico,18,5,5,4,4,4,4,5,4,4,Tico
+10,Remo,A,19,CF,G.Poveda,19,6,6,5,5,6,4,6,6,5,Gabriel Poveda
+10,Remo,A,20,CF,Carvalho,20,6,6,5,6,6,5,6,5,6,Italo Carvalho
+11,Corinthians,A,1,GK,H.Souza,1,7,7,6,4,8,5,6,8,7,Hugo Souza
+11,Corinthians,A,2,RB,Matheuz.,2,8,7,8,6,7,7,6,7,8,Matheuzinho
+11,Corinthians,A,3,CB,Ramalho,5,6,5,7,4,7,6,6,7,6,Andre Ramalho
+11,Corinthians,A,4,CB,G.Henri.,13,6,5,8,7,8,6,5,9,7,Gustavo Henrique
+11,Corinthians,A,5,LB,Bidu,6,8,7,9,8,8,6,8,7,9,Matheus Bidu
+11,Corinthians,A,6,DM,Raniele,14,7,7,6,7,8,6,8,8,8,Raniele
+11,Corinthians,A,7,CM,Bidon,7,8,8,7,8,8,8,9,7,9,Breno Bidon
 11,Corinthians,A,8,CM,Andre,20,8,8,7,8,7,8,8,7,8,Andre
-11,Corinthians,A,9,AM,Garro,8,8,8,7,8,7,8,8,7,8,Rodrigo Garro
-11,Corinthians,A,10,CF,Alberto,9,9,9,8,9,7,8,9,8,8,Yuri Alberto
-11,Corinthians,A,11,RW,K.Cesar,19,8,8,7,8,6,7,8,7,7,Kaio Cesar
-11,Corinthians,A,12,GK,Kaue,12,6,6,5,3,6,4,4,6,6,Kaue
-11,Corinthians,A,13,CB,Paulista,3,6,6,7,4,7,5,5,7,7,Gabriel Paulista
-11,Corinthians,A,14,CB,J.Tchoca,4,7,7,7,5,8,6,6,8,7,Joao Pedro Tchoca
-11,Corinthians,A,15,LB,Hugo,15,6,6,6,4,7,5,5,7,6,Hugo
-11,Corinthians,A,16,DM,Charles,16,6,6,5,6,6,7,6,6,7,Charles
-11,Corinthians,A,17,RW,Dieguin.,17,8,8,7,8,6,7,8,7,7,Dieguinho
-11,Corinthians,A,18,CF,Memphis,10,8,8,8,8,7,7,8,8,8,Memphis Depay
-11,Corinthians,A,19,LW,Vitinho,11,7,7,6,7,5,6,7,6,7,Vitinho
-11,Corinthians,A,20,CF,G.Negao,18,8,8,7,8,6,7,8,7,7,Gui Negao
-12,Vitoria,A,1,GK,Arcanjo,1,7,7,6,4,7,5,5,7,7,Lucas Arcanjo
-12,Vitoria,A,2,RB,N.Mendes,2,7,6,7,4,7,5,5,7,7,Nathan Mendes
-12,Vitoria,A,3,CB,C.Teran,3,7,7,7,5,8,6,6,8,7,Carlos Teran
-12,Vitoria,A,4,CB,Caca,4,7,6,7,4,7,5,5,7,7,Caca
-12,Vitoria,A,5,LB,Ramon,6,7,6,7,4,7,5,5,7,7,Ramon
-12,Vitoria,A,6,DM,Baralhas,5,7,7,6,7,6,7,7,6,7,Baralhas
-12,Vitoria,A,7,AM,Matheuz.,8,7,7,6,7,7,7,7,6,7,Matheuzinho
-12,Vitoria,A,8,RW,Erick,7,8,8,7,8,6,7,8,7,7,Erick
-12,Vitoria,A,9,AM,Martinez,10,7,7,6,6,6,7,7,6,7,Emmanuel Martinez
-12,Vitoria,A,10,LW,Rene,11,8,8,7,8,6,7,8,7,7,Rene
+11,Corinthians,A,9,AM,Garro,8,8,8,9,8,7,9,9,6,9,Rodrigo Garro
+11,Corinthians,A,10,CF,Alberto,9,8,8,8,9,8,7,7,8,8,Yuri Alberto
+11,Corinthians,A,11,RW,K.Cesar,19,8,8,8,9,8,8,9,6,8,Kaio Cesar
+11,Corinthians,A,12,GK,Kaue,12,6,6,5,3,6,4,5,6,6,Kaue
+11,Corinthians,A,13,CB,Paulista,3,5,5,8,5,7,5,5,7,6,Gabriel Paulista
+11,Corinthians,A,14,CB,J.Tchoca,4,8,7,7,7,8,6,6,9,7,Joao Pedro Tchoca
+11,Corinthians,A,15,LB,Hugo,15,6,6,7,4,7,5,5,7,6,Hugo
+11,Corinthians,A,16,DM,Charles,16,6,6,5,5,7,6,6,7,6,Charles
+11,Corinthians,A,17,RW,Dieguin.,17,7,7,6,6,6,6,7,6,6,Dieguinho
+11,Corinthians,A,18,CF,Memphis,10,7,7,6,7,6,7,7,6,6,Memphis Depay
+11,Corinthians,A,19,LW,Vitinho,11,7,6,7,6,7,7,7,7,6,Vitinho
+11,Corinthians,A,20,CF,G.Negao,18,7,7,6,6,6,6,6,6,6,Gui Negao
+12,Vitoria,A,1,GK,Arcanjo,1,7,7,6,4,7,4,5,7,7,Lucas Arcanjo
+12,Vitoria,A,2,RB,N.Mendes,2,7,6,6,4,8,5,5,8,7,Nathan Mendes
+12,Vitoria,A,3,CB,C.Teran,3,7,6,8,5,7,5,5,7,6,Carlos Teran
+12,Vitoria,A,4,CB,E.Britez,4,6,5,6,5,6,6,5,5,5,Emanuel Britez
+12,Vitoria,A,5,LB,Ramon,6,7,6,7,6,7,5,5,7,7,Ramon
+12,Vitoria,A,6,DM,Baralhas,5,7,7,7,8,8,8,8,7,8,Baralhas
+12,Vitoria,A,7,CM,Z.Vitor,8,7,7,6,6,9,6,7,9,7,Ze Vitor
+12,Vitoria,A,8,RW,Erick,7,8,8,7,8,7,8,8,6,8,Erick
+12,Vitoria,A,9,AM,Matheuz.,10,7,7,7,8,7,8,8,6,8,Matheuzinho
+12,Vitoria,A,10,LW,Rene,11,8,8,8,9,8,8,9,7,8,Rene
 12,Vitoria,A,11,CF,R.Kayzer,9,7,7,6,7,5,6,7,6,7,Renato Kayzer
-12,Vitoria,A,12,GK,R.Costa,12,5,5,4,2,5,3,3,5,5,Richard Costa
-12,Vitoria,A,13,CB,Z.Marcos,13,6,6,6,4,7,5,5,7,6,Ze Marcos
-12,Vitoria,A,14,CB,E.Britez,14,6,5,7,4,7,5,5,7,7,Emanuel Britez
-12,Vitoria,A,15,CB,Ribeiro,15,6,6,6,4,7,5,5,7,6,Edu Ribeiro
-12,Vitoria,A,16,RB,Fabiano,16,7,6,7,4,7,5,5,7,7,Fabiano
-12,Vitoria,A,17,DM,R.Ismael,17,7,6,6,6,6,7,6,6,7,Ruben Ismael
-12,Vitoria,A,18,CM,Z.Vitor,18,6,6,5,6,6,6,6,6,7,Ze Vitor
-12,Vitoria,A,19,LW,D.Tarzia,19,8,8,7,7,6,7,7,7,7,Diego Tarzia
-12,Vitoria,A,20,LW,A.Pato,20,6,6,5,6,4,5,6,5,6,Anderson Pato
-13,Fluminense,A,1,GK,Fabio,1,5,5,4,2,5,3,4,5,5,Fabio
-13,Fluminense,A,2,RB,Guga,2,7,6,7,4,7,5,5,7,7,Guga
-13,Fluminense,A,3,CB,Freytes,3,7,7,7,5,8,6,6,8,7,Juan Pablo Freytes
-13,Fluminense,A,4,CB,Ignacio,4,7,7,7,5,8,6,6,8,7,Ignacio
-13,Fluminense,A,5,LB,G.Arana,6,8,7,8,5,8,6,6,8,8,Guilherme Arana
-13,Fluminense,A,6,DM,Martine.,5,8,8,7,8,8,8,8,8,9,Martinelli
-13,Fluminense,A,7,CM,Hercules,8,8,8,7,8,8,8,8,7,8,Hercules
-13,Fluminense,A,8,RW,Canobbio,7,8,8,7,8,7,7,8,7,8,Agustin Canobbio
-13,Fluminense,A,9,AM,L.Acosta,10,8,8,7,7,7,8,8,7,8,Luciano Acosta
-13,Fluminense,A,10,LW,Savarino,11,9,8,7,8,7,7,8,7,8,Jefferson Savarino
-13,Fluminense,A,11,CF,Kennedy,9,9,9,8,8,7,8,8,8,8,John Kennedy
-13,Fluminense,A,12,GK,V.Eudes,12,5,5,4,2,5,3,4,5,5,Vitor Eudes
-13,Fluminense,A,13,CB,J.Millan,13,7,7,7,5,8,6,6,8,7,Julian Millan
-13,Fluminense,A,14,LB,Rene,14,6,5,6,4,7,5,5,7,6,Rene
-13,Fluminense,A,15,DM,Otavio,15,7,6,6,6,6,7,7,6,7,Otavio
-13,Fluminense,A,16,CM,Nonato,16,7,7,6,7,6,7,7,6,7,Nonato
-13,Fluminense,A,17,RW,Riquelme,17,8,8,7,8,6,7,8,7,7,Riquelme
-13,Fluminense,A,18,RW,K.Serna,18,8,8,7,8,6,7,8,7,7,Kevin Serna
-13,Fluminense,A,19,CF,Castillo,19,8,8,7,8,6,7,8,7,8,Rodrigo Castillo
-13,Fluminense,A,20,CF,Hulk,20,8,7,7,8,6,7,8,7,7,Hulk
-14,Internacional,A,1,GK,Tadeu,1,7,7,6,4,7,5,5,7,7,Tadeu
-14,Internacional,A,2,RB,B.Gomes,2,8,7,8,5,8,6,6,8,8,Bruno Gomes
-14,Internacional,A,3,CB,V.Gabri.,3,7,7,7,5,8,6,6,8,7,Victor Gabriel
-14,Internacional,A,4,CB,Maripan,4,7,6,7,5,8,6,5,7,7,Guillermo Maripan
-14,Internacional,A,5,LB,Bernabei,6,8,7,8,5,8,6,6,8,8,Alexandro Bernabei
-14,Internacional,A,6,DM,Villagra,5,7,7,6,7,7,7,7,7,8,Rodrigo Villagra
-14,Internacional,A,7,CM,P.Paula,8,7,6,6,6,6,7,6,6,7,Paulinho Paula
-14,Internacional,A,8,RW,Eliasson,7,8,8,7,7,7,7,8,7,7,Niclas Eliasson
-14,Internacional,A,9,AM,A.Patri.,10,7,7,7,7,7,8,7,7,8,Alan Patrick
-14,Internacional,A,10,LW,Carbone.,11,8,8,7,8,6,7,8,7,8,Johan Carbonero
-14,Internacional,A,11,CF,Alerran.,9,8,8,7,7,6,7,7,7,7,Alerrandro
-14,Internacional,A,12,GK,Anthoni,12,7,7,6,4,7,5,5,7,7,Anthoni
-14,Internacional,A,13,CB,Juninho,13,6,6,7,4,7,5,5,7,7,Juninho
-14,Internacional,A,14,LB,M.Bahia,14,7,6,7,4,7,6,5,7,7,Matheus Bahia
-14,Internacional,A,15,RB,Aguirre,15,7,6,7,4,7,6,5,7,7,Braian Aguirre
+12,Vitoria,A,12,GK,R.Costa,12,4,5,4,2,4,3,3,4,5,Richard Costa
+12,Vitoria,A,13,CB,Camutan.,13,6,5,7,4,8,4,5,7,5,Camutanga
+12,Vitoria,A,14,RB,M.Silva,14,7,6,7,4,7,6,5,7,6,Mateus Silva
+12,Vitoria,A,15,RB,Fabiano,15,7,6,7,5,7,5,5,6,7,Fabiano
+12,Vitoria,A,16,LB,Jamerson,16,7,6,7,4,7,4,6,7,6,Jamerson
+12,Vitoria,A,17,DM,Goncalv.,17,6,6,5,5,7,6,6,6,7,Caique Goncalves
+12,Vitoria,A,18,DM,R.Ismael,18,6,6,5,6,6,6,6,6,6,Ruben Ismael
+12,Vitoria,A,19,AM,Martinez,19,6,6,5,6,6,7,7,5,8,Emmanuel Martinez
+12,Vitoria,A,20,LW,D.Tarzia,20,8,7,7,7,7,6,8,6,7,Diego Tarzia
+13,Fluminense,A,1,GK,Fabio,1,4,6,5,3,6,4,4,6,6,Fabio
+13,Fluminense,A,2,RB,Guga,2,7,6,7,5,7,6,5,6,7,Guga
+13,Fluminense,A,3,CB,Ignacio,3,7,6,7,6,8,6,6,8,7,Ignacio
+13,Fluminense,A,4,CB,Freytes,4,7,6,8,4,6,6,6,7,7,Juan Pablo Freytes
+13,Fluminense,A,5,LB,G.Arana,6,7,6,8,5,7,6,5,7,7,Guilherme Arana
+13,Fluminense,A,6,DM,Martine.,5,8,8,7,7,7,8,8,7,8,Martinelli
+13,Fluminense,A,7,CM,Hercules,8,8,7,8,9,7,8,7,7,8,Hercules
+13,Fluminense,A,8,RW,Canobbio,7,8,8,7,9,8,8,9,7,8,Agustin Canobbio
+13,Fluminense,A,9,AM,L.Acosta,10,8,8,8,9,7,9,9,5,8,Luciano Acosta
+13,Fluminense,A,10,LW,Savarino,11,8,8,9,9,6,8,8,6,8,Jefferson Savarino
+13,Fluminense,A,11,CF,Kennedy,9,9,9,8,9,7,7,8,7,8,John Kennedy
+13,Fluminense,A,12,GK,V.Eudes,12,6,6,4,2,6,4,4,6,6,Vitor Eudes
+13,Fluminense,A,13,CB,Rabello,13,7,6,7,4,8,6,6,8,6,Igor Rabello
+13,Fluminense,A,14,LB,Rene,14,6,5,6,4,8,6,6,7,7,Rene
+13,Fluminense,A,15,DM,Otavio,15,6,6,5,6,6,6,6,5,6,Otavio
+13,Fluminense,A,16,CM,Nonato,16,7,7,6,7,7,8,7,6,8,Nonato
+13,Fluminense,A,17,RW,Riquelme,17,8,8,6,7,7,7,7,6,7,Riquelme
+13,Fluminense,A,18,RW,K.Serna,18,8,7,6,7,7,6,8,7,8,Kevin Serna
+13,Fluminense,A,19,CF,Hulk,19,6,6,8,9,7,8,9,7,6,Hulk
+13,Fluminense,A,20,CF,Castillo,20,7,7,7,8,7,6,7,8,7,Rodrigo Castillo
+14,Internacional,A,1,GK,Tadeu,1,6,7,6,4,6,5,5,6,7,Tadeu
+14,Internacional,A,2,RB,B.Gomes,2,7,6,7,5,8,6,7,7,8,Bruno Gomes
+14,Internacional,A,3,CB,Maripan,3,6,5,7,4,7,5,5,8,6,Guillermo Maripan
+14,Internacional,A,4,CB,Juninho,4,7,6,7,6,7,5,5,7,7,Juninho
+14,Internacional,A,5,LB,Bernabei,6,8,8,9,8,7,7,8,7,9,Alexandro Bernabei
+14,Internacional,A,6,DM,Villagra,5,8,7,6,6,7,7,7,6,8,Rodrigo Villagra
+14,Internacional,A,7,CM,P.Paula,8,6,6,5,6,6,6,6,5,7,Paulinho Paula
+14,Internacional,A,8,RW,Eliasson,7,7,7,6,7,6,6,7,6,6,Niclas Eliasson
+14,Internacional,A,9,AM,A.Patri.,10,7,6,7,8,7,9,8,7,8,Alan Patrick
+14,Internacional,A,10,LW,Carbone.,11,8,8,8,8,7,7,9,6,8,Johan Carbonero
+14,Internacional,A,11,CF,Alerran.,9,7,7,6,7,6,6,7,7,7,Alerrandro
+14,Internacional,A,12,GK,Anthoni,12,6,6,5,3,6,4,5,6,6,Anthoni
+14,Internacional,A,13,CB,V.Gabri.,13,7,6,6,4,7,4,6,7,6,Victor Gabriel
+14,Internacional,A,14,LB,M.Bahia,14,7,6,7,6,7,5,6,7,7,Matheus Bahia
+14,Internacional,A,15,RB,Aguirre,15,7,6,8,6,7,6,5,7,7,Braian Aguirre
 14,Internacional,A,16,DM,Benjamin,16,4,4,3,4,4,4,4,4,5,Benjamin
-14,Internacional,A,17,LW,Vitinho,17,8,8,7,8,6,7,8,7,7,Vitinho
-14,Internacional,A,18,RW,Kayky,18,8,8,7,8,6,7,8,7,7,Kayky
-14,Internacional,A,19,CF,Sanabria,19,8,7,6,7,6,6,7,6,7,Antonio Sanabria
-14,Internacional,A,20,CF,P.Raul,20,7,7,6,7,6,6,7,6,7,Pedro Raul
-15,Santos,A,1,GK,G.Brazao,1,8,8,6,4,8,6,6,8,8,Gabriel Brazao
-15,Santos,A,2,RB,I.Vinic.,2,7,6,7,4,7,5,5,7,7,Igor Vinicius
-15,Santos,A,3,CB,Verissi.,3,8,7,8,5,8,6,6,8,8,Lucas Verissimo
-15,Santos,A,4,CB,Ananias,4,7,7,7,5,8,6,6,8,7,Joao Ananias
-15,Santos,A,5,LB,V.Lira,6,7,6,7,4,8,6,5,7,7,Vinicius Lira
-15,Santos,A,6,DM,A.Melo,5,7,7,6,7,7,8,7,7,8,Arthur Melo
-15,Santos,A,7,CM,Bontempo,8,8,8,7,8,7,8,8,7,8,Gabriel Bontempo
-15,Santos,A,8,RW,Rollhei.,7,9,8,7,8,7,7,8,7,8,Benjamin Rollheiser
-15,Santos,A,9,AM,Neymar,10,8,8,7,8,8,8,8,7,8,Neymar
-15,Santos,A,10,LW,Everton,11,8,8,7,8,7,7,8,7,8,Everton
-15,Santos,A,11,CF,Gabigol,9,8,8,7,8,6,7,8,7,7,Gabriel Barbosa
+14,Internacional,A,17,AM,Calebe,17,6,6,5,6,6,6,6,5,6,Calebe
+14,Internacional,A,18,LW,Vitinho,18,8,7,7,8,8,7,8,7,8,Vitinho
+14,Internacional,A,19,RW,Kayky,19,7,7,6,7,6,6,7,6,6,Kayky
+14,Internacional,A,20,CF,Sanabria,20,7,7,6,6,6,6,6,6,6,Antonio Sanabria
+15,Santos,A,1,GK,G.Brazao,1,6,6,6,4,7,4,5,7,6,Gabriel Brazao
+15,Santos,A,2,RB,I.Vinic.,2,7,6,6,4,7,5,6,6,7,Igor Vinicius
+15,Santos,A,3,CB,Verissi.,3,7,6,7,4,8,5,6,8,7,Lucas Verissimo
+15,Santos,A,4,CB,Ananias,4,7,6,7,4,7,5,6,7,7,Joao Ananias
+15,Santos,A,5,LB,Escobar,6,7,6,6,4,7,5,5,6,7,Gonzalo Escobar
+15,Santos,A,6,DM,A.Melo,5,7,7,6,6,7,7,8,6,7,Arthur Melo
+15,Santos,A,7,CM,Bontempo,8,7,7,6,7,8,8,8,7,8,Gabriel Bontempo
+15,Santos,A,8,RW,Rollhei.,7,8,8,7,7,6,8,8,7,7,Benjamin Rollheiser
+15,Santos,A,9,AM,Neymar,10,8,8,9,9,8,9,9,8,9,Neymar
+15,Santos,A,10,LW,Everton,11,8,8,8,8,7,7,8,7,7,Everton
+15,Santos,A,11,CF,Gabigol,9,8,8,8,9,7,8,7,7,8,Gabriel Barbosa
 15,Santos,A,12,GK,J.Paulo,12,6,6,5,3,6,4,5,6,6,Joao Paulo
-15,Santos,A,13,CB,A.Duarte,13,7,6,7,4,7,5,5,7,7,Alexis Duarte
-15,Santos,A,14,RB,Rodinei,14,7,6,7,4,7,5,5,7,7,Rodinei
-15,Santos,A,15,DM,Gustavi.,15,7,7,6,6,6,7,7,6,7,Gustavinho
-15,Santos,A,16,DM,C.Oliva,16,7,7,6,6,6,7,7,6,7,Christian Oliva
-15,Santos,A,17,AM,Migueli.,17,7,7,6,7,7,8,7,7,8,Miguelito
-15,Santos,A,18,AM,Coutinho,18,7,7,7,7,7,8,7,7,8,Philippe Coutinho
-15,Santos,A,19,LW,Barreal,19,8,8,7,8,6,7,8,7,8,Alvaro Barreal
-15,Santos,A,20,CF,Rony,20,8,8,7,8,6,7,8,7,7,Rony
+15,Santos,A,13,CB,W.Arao,13,6,5,6,5,6,5,6,5,6,Willian Arao
+15,Santos,A,14,LB,V.Lira,14,6,6,7,4,6,5,4,7,6,Vinicius Lira
+15,Santos,A,15,DM,C.Oliva,15,7,7,6,7,6,7,7,6,7,Christian Oliva
+15,Santos,A,16,DM,Gustavi.,16,7,7,6,7,6,7,7,6,7,Gustavinho
+15,Santos,A,17,AM,Coutinho,17,7,6,8,8,7,8,7,6,7,Philippe Coutinho
+15,Santos,A,18,AM,Migueli.,18,7,7,7,7,7,8,8,6,7,Miguelito
+15,Santos,A,19,LW,Barreal,19,8,8,7,7,7,7,7,6,7,Alvaro Barreal
+15,Santos,A,20,CF,Rony,20,7,7,6,6,6,6,7,6,7,Rony
 16,Sao Paulo,A,1,GK,Coronel,1,6,6,5,3,6,4,5,6,6,Carlos Coronel
-16,Sao Paulo,A,2,RB,P.Lima,2,7,6,7,4,8,6,5,7,7,Pedro Lima
-16,Sao Paulo,A,3,CB,Sabino,3,7,6,7,4,7,5,5,7,7,Sabino
-16,Sao Paulo,A,4,CB,D.Duarte,4,7,6,7,4,7,5,5,7,7,Domingos Duarte
-16,Sao Paulo,A,5,LB,E.Diaz,6,7,7,8,5,8,6,6,8,8,Enzo Diaz
-16,Sao Paulo,A,6,CM,M.Antoni,8,8,8,7,8,8,8,8,7,8,Marcos Antonio
-16,Sao Paulo,A,7,DM,P.Maia,5,7,7,6,7,7,7,7,7,8,Pablo Maia
-16,Sao Paulo,A,8,CM,Bobadil.,10,8,8,7,7,7,8,8,7,8,Damian Bobadilla
-16,Sao Paulo,A,9,RW,Artur,7,8,8,7,8,7,7,8,7,8,Artur
-16,Sao Paulo,A,10,CF,Francis.,9,8,8,7,8,6,7,8,7,7,Ryan Francisco
-16,Sao Paulo,A,11,LW,Ferreir.,11,8,8,7,8,6,7,8,7,7,Ferreirinha
-16,Sao Paulo,A,12,GK,Rafael,12,6,6,5,3,6,4,4,6,6,Rafael
-16,Sao Paulo,A,13,CB,Patrick,13,7,6,7,4,7,5,5,7,7,Patrick
-16,Sao Paulo,A,14,LB,Iago,14,7,6,7,4,8,6,5,7,7,Iago
-16,Sao Paulo,A,15,DM,Newton,15,7,7,6,7,7,7,7,6,7,Newton
-16,Sao Paulo,A,16,CM,Djhordn.,16,7,7,6,6,6,7,7,6,7,Djhordney
-16,Sao Paulo,A,17,RW,Lucas M.,17,8,8,7,8,6,7,8,7,7,Lucas Moura
-16,Sao Paulo,A,18,LW,V.Sa,18,8,8,7,8,6,7,8,7,7,Victor Sa
-16,Sao Paulo,A,19,CF,A.Silva,19,8,8,7,7,6,7,7,7,7,Andre Silva
-16,Sao Paulo,A,20,CF,Calleri,20,8,7,7,7,6,7,7,7,7,Jonathan Calleri
+16,Sao Paulo,A,2,RB,P.Lima,2,8,7,8,7,8,6,6,7,7,Pedro Lima
+16,Sao Paulo,A,3,CB,Sabino,3,7,6,7,5,7,5,6,7,7,Sabino
+16,Sao Paulo,A,4,CB,D.Duarte,4,7,6,8,5,8,5,5,8,6,Domingos Duarte
+16,Sao Paulo,A,5,LB,Iago,6,7,6,7,5,8,6,6,8,7,Iago
+16,Sao Paulo,A,6,CM,M.Antoni,8,7,7,6,7,6,8,7,5,8,Marcos Antonio
+16,Sao Paulo,A,7,DM,Newton,5,7,7,6,6,8,7,7,7,7,Newton
+16,Sao Paulo,A,8,CM,Bobadil.,10,7,7,7,7,7,8,7,7,8,Damian Bobadilla
+16,Sao Paulo,A,9,RW,Artur,7,8,8,8,8,7,8,8,6,8,Artur
+16,Sao Paulo,A,10,CF,Luciano,9,7,7,7,8,7,7,7,7,7,Luciano
+16,Sao Paulo,A,11,LW,Ferreir.,11,8,8,6,7,7,6,9,6,7,Ferreirinha
+16,Sao Paulo,A,12,GK,Rafael,12,5,6,5,3,6,4,4,6,6,Rafael
+16,Sao Paulo,A,13,CB,Arboleda,13,6,5,6,4,8,5,6,7,6,Robert Arboleda
+16,Sao Paulo,A,14,RB,L.Ramon,14,7,6,7,4,8,5,6,7,7,Lucas Ramon
+16,Sao Paulo,A,15,DM,P.Maia,15,7,7,6,6,6,6,7,6,7,Pablo Maia
+16,Sao Paulo,A,16,CM,Danielz.,16,6,6,5,6,6,7,6,5,7,Danielzinho
+16,Sao Paulo,A,17,RW,Lucas M.,17,7,6,6,7,6,7,7,6,6,Lucas Moura
+16,Sao Paulo,A,18,LW,V.Sa,18,7,7,6,6,7,7,7,6,6,Victor Sa
+16,Sao Paulo,A,19,CF,Calleri,19,7,6,7,8,7,6,7,8,7,Jonathan Calleri
+16,Sao Paulo,A,20,CF,Francis.,20,8,7,6,7,7,6,7,6,7,Ryan Francisco
 17,Athletico-PR,A,1,GK,Mycael,1,7,7,6,4,7,5,5,7,7,Mycael
-17,Athletico-PR,A,2,RB,Benavid.,2,7,7,8,5,8,6,6,8,8,Gaston Benavidez
-17,Athletico-PR,A,3,CB,A.Dias,3,8,7,8,5,8,7,6,8,8,Arthur Dias
-17,Athletico-PR,A,4,CB,Aguirre,4,7,6,7,4,7,6,5,7,7,Juan Felipe Aguirre
-17,Athletico-PR,A,5,LB,Esquivel,6,8,7,8,5,8,6,6,8,8,Lucas Esquivel
-17,Athletico-PR,A,6,CM,J.Cruz,5,8,8,7,7,7,8,8,7,8,Joao Cruz
-17,Athletico-PR,A,7,CM,Portilla,8,7,7,6,7,7,8,7,7,8,Juan Portilla
-17,Athletico-PR,A,8,RW,K.Vargas,7,8,8,7,8,6,7,8,7,7,Kerwin Vargas
-17,Athletico-PR,A,9,AM,Dudu,10,8,7,7,7,7,8,7,7,8,Dudu
-17,Athletico-PR,A,10,AM,Zapelli,11,7,7,6,7,7,8,7,7,8,Bruno Zapelli
-17,Athletico-PR,A,11,CF,Viveros,9,9,9,8,9,7,8,9,8,8,Kevin Viveros
+17,Athletico-PR,A,2,RB,Benavid.,2,7,6,7,5,7,7,6,7,8,Gaston Benavidez
+17,Athletico-PR,A,3,CB,A.Dias,3,8,8,7,5,7,5,7,6,8,Arthur Dias
+17,Athletico-PR,A,4,CB,Aguirre,4,7,6,7,5,7,5,5,7,7,Juan Felipe Aguirre
+17,Athletico-PR,A,5,LB,Esquivel,6,8,7,8,6,9,7,7,8,8,Lucas Esquivel
+17,Athletico-PR,A,6,CM,J.Cruz,8,7,7,8,8,6,9,7,6,8,Joao Cruz
+17,Athletico-PR,A,7,DM,Gustavo,5,5,5,6,7,7,7,7,7,6,Luiz Gustavo
+17,Athletico-PR,A,8,CM,Jadson,10,6,6,5,6,6,6,7,5,7,Jadson
+17,Athletico-PR,A,9,RW,K.Vargas,7,8,8,7,9,7,8,8,7,7,Kerwin Vargas
+17,Athletico-PR,A,10,CF,Viveros,9,9,9,9,9,8,8,9,8,9,Kevin Viveros
+17,Athletico-PR,A,11,LW,Mendoza,11,7,7,6,7,6,6,6,5,7,Stiven Mendoza
 17,Athletico-PR,A,12,GK,M.Soares,12,4,4,3,2,4,2,2,4,4,Matheus Soares
-17,Athletico-PR,A,13,CB,Leo,13,7,6,7,4,7,5,5,7,7,Leo
-17,Athletico-PR,A,14,LB,L.Derik,14,7,6,7,4,7,6,5,7,7,Leo Derik
-17,Athletico-PR,A,15,RB,G.Junior,15,7,6,7,4,7,5,5,7,7,Gilberto Junior
-17,Athletico-PR,A,16,CM,Jadson,16,7,7,6,7,6,7,7,6,7,Jadson
-17,Athletico-PR,A,17,CM,Felipin.,17,6,6,5,6,6,7,6,6,7,Felipinho
-17,Athletico-PR,A,18,AM,Chiqueti,18,7,7,6,7,6,7,7,6,7,Chiqueti
-17,Athletico-PR,A,19,RW,Leozinho,19,8,8,7,8,6,7,8,7,7,Leozinho
-17,Athletico-PR,A,20,CF,Rivaldo,20,8,7,6,7,6,6,7,6,7,Jorge Rivaldo
+17,Athletico-PR,A,13,CB,Leo,13,7,6,6,4,6,5,5,6,6,Leo
+17,Athletico-PR,A,14,LB,L.Derik,14,7,6,6,4,6,5,5,5,6,Leo Derik
+17,Athletico-PR,A,15,CM,Portilla,15,7,7,5,6,7,6,7,7,7,Juan Portilla
+17,Athletico-PR,A,16,CM,Felipin.,16,6,6,5,6,7,6,6,6,6,Felipinho
+17,Athletico-PR,A,17,AM,Dudu,17,7,7,5,6,6,7,7,6,7,Dudu
+17,Athletico-PR,A,18,AM,Zapelli,18,7,7,6,6,6,7,6,7,7,Bruno Zapelli
+17,Athletico-PR,A,19,RW,Leozinho,19,8,8,7,8,7,7,7,7,7,Leozinho
+17,Athletico-PR,A,20,CF,Rivaldo,20,7,7,6,7,6,6,7,6,6,Jorge Rivaldo
 18,Goias,B,1,GK,E.Olive.,1,4,4,3,2,4,2,3,4,4,Ezequiel Oliveira
-18,Goias,B,2,RB,R.Soares,2,6,6,7,4,7,5,5,7,7,Rodrigo Soares
-18,Goias,B,3,CB,Luisao,3,6,5,6,3,7,5,4,6,6,Luisao
-18,Goias,B,4,CB,L.Felipe,4,6,5,6,3,6,4,4,6,6,Luiz Felipe
-18,Goias,B,5,LB,Moraes,6,6,5,6,3,6,4,4,6,6,Moraes
-18,Goias,B,6,DM,L.Rodri.,5,7,7,6,7,6,7,7,6,7,Lucas Rodrigues
-18,Goias,B,7,DM,Machado,8,6,6,6,6,6,7,6,6,7,Filipe Machado
-18,Goias,B,8,RW,Pedrinho,7,7,7,6,6,5,6,6,6,6,Pedrinho
-18,Goias,B,9,AM,L.Lima,10,6,6,5,6,5,6,6,5,6,Lucas Lima
-18,Goias,B,10,LW,Kadu,11,7,7,6,7,5,6,7,6,6,Kadu
-18,Goias,B,11,CF,Cadu,9,7,7,6,7,5,6,7,6,6,Cadu
+18,Goias,B,2,RB,R.Soares,2,6,5,6,4,6,5,5,6,6,Rodrigo Soares
+18,Goias,B,3,CB,Luisao,3,6,5,6,4,7,5,5,7,6,Luisao
+18,Goias,B,4,CB,L.Felipe,4,5,4,6,4,6,4,4,6,5,Luiz Felipe
+18,Goias,B,5,LB,Moraes,6,6,5,6,4,5,4,4,5,6,Moraes
+18,Goias,B,6,DM,L.Rodri.,5,7,7,6,7,7,7,7,6,7,Lucas Rodrigues
+18,Goias,B,7,DM,Machado,8,6,6,6,6,6,7,6,5,7,Filipe Machado
+18,Goias,B,8,RW,Pedrinho,7,6,6,6,6,6,6,6,6,6,Pedrinho
+18,Goias,B,9,AM,L.Lima,10,5,5,5,6,6,7,6,5,5,Lucas Lima
+18,Goias,B,10,LW,Kadu,11,7,7,7,8,6,6,7,6,6,Kadu
+18,Goias,B,11,CF,Cadu,9,7,6,6,6,6,6,6,7,6,Cadu
 18,Goias,B,12,GK,Victorio,12,4,4,3,2,4,2,2,4,4,Murillo Victorio
-18,Goias,B,13,CB,F.Alemao,13,6,5,6,3,6,4,4,6,6,Fabio Alemao
-18,Goias,B,14,RB,M.Vinic.,14,6,5,6,3,6,4,4,6,6,Marcos Vinicius
-18,Goias,B,15,LB,I.Carius,15,5,5,6,3,6,4,4,6,6,Igor Carius
-18,Goias,B,16,DM,Baldoria,16,6,6,5,6,5,6,6,5,6,Baldoria
-18,Goias,B,17,DM,Juninho,17,4,4,4,5,4,5,5,4,5,Juninho
-18,Goias,B,18,AM,J.Lucas,18,5,5,4,5,5,6,5,5,6,Jean Lucas
-18,Goias,B,19,RW,J.Carlos,19,7,6,5,6,5,5,6,5,6,Jean Carlos
+18,Goias,B,13,CB,F.Alemao,13,6,5,6,4,5,4,4,5,6,Fabio Alemao
+18,Goias,B,14,RB,M.Vinic.,14,6,5,6,4,6,4,4,6,6,Marcos Vinicius
+18,Goias,B,15,LB,I.Carius,15,5,4,5,3,6,4,4,6,5,Igor Carius
+18,Goias,B,16,DM,Baldoria,16,6,6,5,6,6,6,6,5,6,Baldoria
+18,Goias,B,17,DM,Juninho,17,3,3,4,5,4,5,5,3,3,Juninho
+18,Goias,B,18,AM,J.Lucas,18,5,5,4,5,5,5,5,4,5,Jean Lucas
+18,Goias,B,19,RW,J.Carlos,19,6,6,5,6,5,5,6,5,6,Jean Carlos
 18,Goias,B,20,LW,E.Garcia,20,6,6,5,6,5,5,6,5,6,Esli Garcia
-19,Criciuma,B,1,GK,Airton,1,6,6,5,3,6,4,4,6,6,Airton
-19,Criciuma,B,2,RB,W.Lepo,2,6,6,6,4,7,5,5,7,6,Willean Lepo
-19,Criciuma,B,3,CB,Romulo,3,6,5,6,3,6,4,4,6,6,Romulo
-19,Criciuma,B,4,CB,Carvalho,4,6,5,6,3,6,4,4,6,6,Ruan Carvalho
-19,Criciuma,B,5,LB,Teixeira,6,6,5,6,4,6,4,4,6,6,Douglas Teixeira
-19,Criciuma,B,6,DM,P.Vitor,8,6,6,5,6,6,7,6,6,7,Paulo Vitor
-19,Criciuma,B,7,DM,Ronald,5,6,6,5,6,6,6,6,6,7,Ronald
-19,Criciuma,B,8,CM,G.Lobo,10,6,6,5,6,5,6,6,5,6,Guilherme Lobo
-19,Criciuma,B,9,RW,J.Robert,7,7,7,6,7,5,6,7,6,7,Jhonata Robert
-19,Criciuma,B,10,CF,Marques,9,7,7,6,7,5,6,7,6,6,Renato Marques
-19,Criciuma,B,11,LW,Goncalv.,11,7,6,6,6,5,6,6,6,6,Diego Goncalves
+19,Criciuma,B,1,GK,Airton,1,5,6,5,3,5,4,4,5,6,Airton
+19,Criciuma,B,2,RB,W.Lepo,2,6,5,6,4,7,5,5,7,6,Willean Lepo
+19,Criciuma,B,3,CB,Romulo,3,6,5,6,4,5,4,4,5,6,Romulo
+19,Criciuma,B,4,CB,Carvalho,4,6,5,6,4,6,4,4,6,6,Ruan Carvalho
+19,Criciuma,B,5,LB,H.Alves,6,5,5,5,3,5,4,4,4,5,Hiago Alves
+19,Criciuma,B,6,DM,P.Vitor,8,6,6,5,6,7,6,6,6,7,Paulo Vitor
+19,Criciuma,B,7,DM,Ronald,5,6,6,5,6,5,6,6,5,7,Ronald
+19,Criciuma,B,8,CM,G.Lobo,10,6,6,5,6,6,6,6,5,6,Guilherme Lobo
+19,Criciuma,B,9,RW,J.Robert,7,7,7,6,7,6,6,7,6,7,Jhonata Robert
+19,Criciuma,B,10,CF,Marques,9,7,7,6,6,6,5,6,6,5,Renato Marques
+19,Criciuma,B,11,LW,Goncalv.,11,6,6,6,6,6,6,6,6,6,Diego Goncalves
 19,Criciuma,B,12,GK,Alisson,12,5,5,4,2,5,3,4,5,5,Alisson
-19,Criciuma,B,13,CB,B.Alves,13,5,4,6,3,6,4,4,6,6,Bruno Alves
-19,Criciuma,B,14,RB,Everton,14,6,5,6,3,6,4,4,6,6,Everton
-19,Criciuma,B,15,RB,Marcinho,15,6,5,6,3,6,4,4,6,6,Marcinho
-19,Criciuma,B,16,DM,Eduardo,16,6,6,5,5,5,6,6,5,6,Eduardo
-19,Criciuma,B,17,DM,J.Irmer,17,6,5,5,5,5,6,6,5,6,Jean Irmer
-19,Criciuma,B,18,RW,Romarin.,18,7,7,6,7,5,6,7,6,6,Romarinho
-19,Criciuma,B,19,RW,J.Carlos,19,6,6,5,6,5,5,6,5,6,Joao Carlos
-19,Criciuma,B,20,CF,Caue,20,7,7,6,7,5,6,7,6,6,Caue
-20,Bahia,A,1,GK,Herrera,1,6,6,6,4,6,4,5,6,6,Guido Herrera
-20,Bahia,A,2,RB,R.Gomez,2,7,6,7,4,7,5,5,7,7,Roman Gomez
-20,Bahia,A,3,CB,Kanu,3,7,6,7,4,7,6,5,7,7,Kanu
-20,Bahia,A,4,CB,D.Duarte,4,7,6,7,4,7,5,5,7,7,David Duarte
-20,Bahia,A,5,LB,Juba,6,8,7,8,5,9,7,6,8,8,Luciano Juba
-20,Bahia,A,6,CM,J.Lucas,8,8,8,7,8,8,8,8,7,8,Jean Lucas
-20,Bahia,A,7,DM,Acevedo,5,8,8,7,8,7,8,8,7,8,Nicolas Acevedo
-20,Bahia,A,8,CM,Nestor,10,8,8,7,7,7,8,8,7,8,Rodrigo Nestor
-20,Bahia,A,9,LW,E.Pulga,7,9,9,8,8,7,8,8,8,8,Erick Pulga
-20,Bahia,A,10,CF,A.Veliz,9,8,8,7,8,6,7,8,7,8,Alejo Veliz
-20,Bahia,A,11,LW,R.Pablo,11,8,8,7,8,6,7,8,7,8,Ruan Pablo
-20,Bahia,A,12,GK,Ronaldo,12,6,6,5,3,6,4,5,6,6,Ronaldo
-20,Bahia,A,13,CB,M.Moreno,13,6,6,6,4,7,5,5,7,6,Marco Moreno
-20,Bahia,A,14,LB,Guilher.,14,6,5,6,3,6,4,4,6,6,Ze Guilherme
-20,Bahia,A,15,DM,C.Alexa.,15,8,8,7,7,7,8,8,7,8,Caio Alexandre
-20,Bahia,A,16,DM,Erick,16,8,7,7,7,7,8,7,7,8,Erick
-20,Bahia,A,17,RW,M.Araujo,17,8,8,7,8,6,7,8,7,7,Michel Araujo
-20,Bahia,A,18,RW,Furquim,18,8,7,6,7,6,6,7,6,7,Kaue Furquim
-20,Bahia,A,19,LW,Sanabria,19,7,7,6,7,6,6,7,6,7,Mateo Sanabria
-20,Bahia,A,20,CF,Dell,20,8,8,7,7,6,7,7,7,7,Dell
+19,Criciuma,B,13,CB,B.Alves,13,4,3,5,3,5,4,4,5,4,Bruno Alves
+19,Criciuma,B,14,RB,Everton,14,6,5,6,3,6,4,5,6,6,Everton
+19,Criciuma,B,15,RB,Marcinho,15,6,5,6,4,6,4,4,6,6,Marcinho
+19,Criciuma,B,16,DM,Eduardo,16,6,6,5,6,5,6,6,5,6,Eduardo
+19,Criciuma,B,17,DM,J.Irmer,17,5,5,5,5,6,6,6,6,6,Jean Irmer
+19,Criciuma,B,18,RW,Romarin.,18,6,6,6,6,5,6,6,5,6,Romarinho
+19,Criciuma,B,19,RW,J.Carlos,19,6,6,5,6,5,5,6,4,6,Joao Carlos
+19,Criciuma,B,20,CF,Caue,20,7,6,6,6,6,6,6,6,6,Caue
+20,Bahia,A,1,GK,Ronaldo,1,7,7,6,4,7,5,6,7,7,Ronaldo
+20,Bahia,A,2,RB,R.Gomez,2,7,6,6,4,7,4,6,7,7,Roman Gomez
+20,Bahia,A,3,CB,D.Duarte,3,7,6,8,6,9,6,5,9,8,David Duarte
+20,Bahia,A,4,CB,Kanu,4,6,5,6,5,6,5,5,6,6,Kanu
+20,Bahia,A,5,LB,Juba,6,8,7,9,9,7,8,6,8,9,Luciano Juba
+20,Bahia,A,6,CM,J.Lucas,8,8,8,7,8,7,8,8,7,9,Jean Lucas
+20,Bahia,A,7,DM,Acevedo,5,8,7,7,7,8,7,8,7,9,Nicolas Acevedo
+20,Bahia,A,8,CM,Nestor,10,8,8,8,8,7,9,8,7,8,Rodrigo Nestor
+20,Bahia,A,9,RW,M.Araujo,7,7,7,6,6,7,6,7,6,6,Michel Araujo
+20,Bahia,A,10,CF,A.Veliz,9,8,8,8,8,8,7,8,8,7,Alejo Veliz
+20,Bahia,A,11,LW,E.Pulga,11,8,8,7,8,7,7,8,6,8,Erick Pulga
+20,Bahia,A,12,GK,Herrera,12,6,6,6,4,6,4,5,6,6,Guido Herrera
+20,Bahia,A,13,CB,M.Victor,13,6,6,6,5,6,6,5,6,6,Marcos Victor
+20,Bahia,A,14,LB,Guilher.,14,6,5,5,3,6,4,4,6,5,Ze Guilherme
+20,Bahia,A,15,DM,Erick,15,7,7,6,8,7,7,8,6,8,Erick
+20,Bahia,A,16,DM,C.Alexa.,16,7,7,5,6,6,7,6,5,7,Caio Alexandre
+20,Bahia,A,17,LW,R.Pablo,17,8,7,6,6,7,6,7,6,6,Ruan Pablo
+20,Bahia,A,18,RW,Furquim,18,7,7,6,6,6,6,7,6,6,Kaue Furquim
+20,Bahia,A,19,LW,Sanabria,19,7,7,6,7,6,6,7,6,6,Mateo Sanabria
+20,Bahia,A,20,CF,Dell,20,7,7,6,6,7,6,7,6,6,Dell
 21,Sport,B,1,GK,T.Couto,1,6,6,5,3,6,4,4,6,6,Thiago Couto
-21,Sport,B,2,RB,A.Pucci,2,6,6,6,4,7,5,5,7,6,Augusto Pucci
-21,Sport,B,3,CB,Beneven.,3,6,6,6,4,7,5,5,7,6,Marcelo Benevenuto
-21,Sport,B,4,CB,M.Ajul,4,6,6,6,4,7,5,5,7,6,Marcelo Ajul
-21,Sport,B,5,LB,Felipin.,6,6,6,6,4,7,5,5,7,6,Felipinho
-21,Sport,B,6,DM,P.Paula,5,7,7,6,6,6,7,7,6,7,Patrick de Paula
-21,Sport,B,7,CM,F.Sobral,8,7,7,6,6,6,7,7,6,7,Fernando Sobral
-21,Sport,B,8,RW,Barletta,7,8,8,7,7,6,7,7,7,7,Chrystian Barletta
+21,Sport,B,2,RB,A.Pucci,2,6,5,6,4,6,5,5,6,6,Augusto Pucci
+21,Sport,B,3,CB,Beneven.,3,6,5,6,4,6,5,5,5,6,Marcelo Benevenuto
+21,Sport,B,4,CB,M.Ajul,4,6,5,6,4,6,5,5,6,6,Marcelo Ajul
+21,Sport,B,5,LB,Felipin.,6,6,5,6,4,6,5,5,6,6,Felipinho
+21,Sport,B,6,DM,P.Paula,5,7,6,6,6,6,7,7,6,7,Patrick de Paula
+21,Sport,B,7,CM,F.Sobral,8,6,6,6,7,6,7,7,6,7,Fernando Sobral
+21,Sport,B,8,RW,Barletta,7,8,7,7,9,7,6,7,7,7,Chrystian Barletta
 21,Sport,B,9,AM,Andrade,10,6,6,5,6,6,6,6,6,7,Kervin Andrade
-21,Sport,B,10,LW,Hernand.,11,7,7,6,7,5,6,7,6,7,Diego Hernandez
-21,Sport,B,11,CF,N.Pessoa,9,6,6,6,6,5,5,6,6,6,Neto Pessoa
+21,Sport,B,10,LW,Hernand.,11,7,7,6,7,6,6,7,6,7,Diego Hernandez
+21,Sport,B,11,CF,N.Pessoa,9,6,6,5,6,6,5,6,6,5,Neto Pessoa
 21,Sport,B,12,GK,Brenno,12,5,5,4,2,5,3,4,5,5,Brenno
-21,Sport,B,13,CB,Habraao,13,6,5,6,3,7,5,4,6,6,Habraao
-21,Sport,B,14,CB,Almeida,14,6,5,6,3,6,5,4,6,6,Kayky Almeida
-21,Sport,B,15,CB,R.Thyere,15,6,5,6,3,6,4,4,6,6,Rafael Thyere
-21,Sport,B,16,DM,W.Olive.,16,6,6,5,6,5,6,6,5,6,Willian Oliveira
-21,Sport,B,17,DM,Rhikman,17,6,6,5,5,5,6,6,5,6,Murilo Rhikman
-21,Sport,B,18,CM,F.Mathe.,18,6,6,5,5,5,6,6,5,6,Fabio Matheus
-21,Sport,B,19,RW,J.Alano,19,7,7,6,6,6,6,6,6,6,Juan Alano
-21,Sport,B,20,LW,Marlon,20,6,6,5,6,4,5,6,5,6,Marlon
-22,Vasco,A,1,GK,L.Jardim,1,7,7,6,4,7,5,6,7,7,Leo Jardim
-22,Vasco,A,2,RB,P.Henri.,2,8,7,8,5,8,6,6,8,8,Paulo Henrique
-22,Vasco,A,3,CB,R.Renan,3,8,7,8,5,8,7,6,8,8,Robert Renan
-22,Vasco,A,4,CB,G.Perei.,4,8,7,8,5,8,6,6,8,8,Gabriel Pereira
-22,Vasco,A,5,LB,Cuiabano,6,8,7,8,5,8,7,6,8,8,Cuiabano
-22,Vasco,A,6,DM,S.Sosa,5,8,8,7,7,7,8,8,7,8,Santiago Sosa
-22,Vasco,A,7,DM,C.Barros,8,8,8,7,7,7,8,8,7,8,Cauan Barros
-22,Vasco,A,8,RW,Moreira,7,8,8,7,8,6,7,8,7,8,Nuno Moreira
-22,Vasco,A,9,AM,Lescano,10,8,8,7,7,7,8,8,7,8,Alan Lescano
-22,Vasco,A,10,LW,A.Gomez,11,9,9,8,9,7,8,9,8,8,Andres Gomez
-22,Vasco,A,11,CF,C.Vinic.,9,8,8,7,8,7,7,8,7,8,Carlos Vinicius
+21,Sport,B,13,CB,Habraao,13,6,5,6,4,6,5,5,6,6,Habraao
+21,Sport,B,14,CB,Almeida,14,6,5,6,4,6,4,4,6,6,Kayky Almeida
+21,Sport,B,15,CB,R.Thyere,15,5,4,6,4,6,4,4,6,5,Rafael Thyere
+21,Sport,B,16,DM,W.Olive.,16,5,5,5,6,6,6,6,5,6,Willian Oliveira
+21,Sport,B,17,DM,Rhikman,17,6,6,5,6,5,6,6,5,6,Murilo Rhikman
+21,Sport,B,18,CM,F.Mathe.,18,6,6,5,6,6,6,6,6,6,Fabio Matheus
+21,Sport,B,19,RW,J.Alano,19,7,7,6,6,6,6,6,5,6,Juan Alano
+21,Sport,B,20,LW,Marlon,20,6,6,5,6,5,5,6,5,6,Marlon
+22,Vasco,A,1,GK,L.Jardim,1,6,6,6,4,6,4,5,6,6,Leo Jardim
+22,Vasco,A,2,RB,P.Henri.,2,7,7,7,4,7,6,7,7,7,Paulo Henrique
+22,Vasco,A,3,CB,G.Perei.,3,8,7,8,7,8,6,6,8,7,Gabriel Pereira
+22,Vasco,A,4,CB,R.Renan,4,7,7,7,5,7,7,6,7,8,Robert Renan
+22,Vasco,A,5,LB,Cuiabano,6,8,8,9,7,9,8,8,9,8,Cuiabano
+22,Vasco,A,6,DM,S.Sosa,5,8,7,7,7,8,7,7,7,8,Santiago Sosa
+22,Vasco,A,7,DM,C.Barros,8,7,7,7,8,9,7,8,8,8,Cauan Barros
+22,Vasco,A,8,RW,Moreira,7,7,7,6,6,6,8,7,6,7,Nuno Moreira
+22,Vasco,A,9,AM,Lescano,10,8,8,7,9,8,8,8,7,8,Alan Lescano
+22,Vasco,A,10,LW,A.Gomez,11,9,9,9,8,7,8,9,7,9,Andres Gomez
+22,Vasco,A,11,CF,Colidio,9,8,8,8,9,8,8,8,7,7,Facundo Colidio
 22,Vasco,A,12,GK,Pablo,12,4,4,3,2,4,2,2,4,4,Pablo
-22,Vasco,A,13,CB,Freitas,13,7,7,7,5,8,6,6,8,7,Lucas Freitas
-22,Vasco,A,14,LB,L.Piton,14,8,7,8,5,8,6,6,8,8,Lucas Piton
-22,Vasco,A,15,DM,T.Mendes,15,7,7,6,7,6,7,7,6,7,Thiago Mendes
-22,Vasco,A,16,CM,R.Rique,16,7,7,6,7,7,7,7,7,8,Ramon Rique
-22,Vasco,A,17,LW,Mosquera,17,8,8,7,8,6,7,8,7,7,Henry Mosquera
-22,Vasco,A,18,RW,Hinestr.,18,8,8,7,8,6,7,8,7,7,Marino Hinestroza
-22,Vasco,A,19,CF,Colidio,19,8,8,7,8,6,7,8,7,8,Facundo Colidio
-22,Vasco,A,20,CF,B.Duarte,20,8,8,7,8,6,7,8,7,7,Bruno Duarte
-23,Atletico-MG,A,1,GK,G.Delfim,1,7,7,6,4,7,5,5,7,7,Gabriel Delfim
-23,Atletico-MG,A,2,RB,G.Menino,2,8,7,8,5,8,6,6,8,8,Gabriel Menino
-23,Atletico-MG,A,3,CB,Lyanco,3,7,7,7,5,8,6,6,8,7,Lyanco
-23,Atletico-MG,A,4,CB,Ruan,4,7,7,7,5,8,6,6,8,7,Ruan
-23,Atletico-MG,A,5,LB,R.Lodi,6,8,7,8,5,8,6,6,8,8,Renan Lodi
-23,Atletico-MG,A,6,CM,Fred,8,8,8,7,8,7,8,8,7,8,Fred
-23,Atletico-MG,A,7,DM,Alexsan.,5,7,7,6,7,7,8,7,7,8,Alexsander
-23,Atletico-MG,A,8,CM,V.Hugo,10,8,8,7,7,7,8,8,7,8,Victor Hugo
-23,Atletico-MG,A,9,RW,A.Minda,7,8,8,7,8,6,7,8,7,8,Alan Minda
-23,Atletico-MG,A,10,CF,Cassier.,9,8,8,7,8,7,7,8,7,8,Mateo Cassierra
-23,Atletico-MG,A,11,LW,T.Cuello,11,8,8,7,8,7,7,8,7,8,Tomas Cuello
-23,Atletico-MG,A,12,GK,Everson,12,6,6,5,3,6,4,5,6,6,Everson
-23,Atletico-MG,A,13,CB,L.Duarte,13,7,6,7,4,7,6,5,7,7,Leo Duarte
-23,Atletico-MG,A,14,RB,Natanael,14,7,7,7,5,8,6,6,8,7,Natanael
-23,Atletico-MG,A,15,RB,Preciado,15,7,7,7,5,8,6,6,8,7,Angelo Preciado
-23,Atletico-MG,A,16,DM,Castano,16,7,7,6,7,7,8,7,7,8,Kevin Castano
-23,Atletico-MG,A,17,CM,A.Franco,17,7,7,6,7,7,8,7,7,8,Alan Franco
-23,Atletico-MG,A,18,AM,G.Scarpa,18,8,7,7,7,7,8,8,7,8,Gustavo Scarpa
-23,Atletico-MG,A,19,AM,Reinier,19,7,7,6,7,7,7,7,7,8,Reinier
-23,Atletico-MG,A,20,CF,T.Borbas,20,8,8,7,8,6,7,8,7,7,Thiago Borbas
-24,Mirassol,A,1,GK,Walter,1,5,5,4,2,5,3,4,5,5,Walter
-24,Mirassol,A,2,RB,Formiga,2,7,7,7,5,8,6,6,8,7,Igor Formiga
-24,Mirassol,A,3,CB,Machado,3,7,6,7,4,7,6,5,7,7,Willian Machado
-24,Mirassol,A,4,CB,J.Victor,4,7,6,7,4,7,5,5,7,7,Joao Victor
-24,Mirassol,A,5,LB,Reinaldo,6,6,5,7,4,7,5,5,7,7,Reinaldo
-24,Mirassol,A,6,CM,Denilson,8,7,7,6,7,6,7,7,6,7,Denilson
-24,Mirassol,A,7,DM,Walliss.,5,6,6,5,6,6,7,6,6,7,Wallisson
-24,Mirassol,A,8,CM,A.Filho,10,7,7,6,6,6,7,7,6,7,Aldo Filho
-24,Mirassol,A,9,RW,Negueba,7,8,8,7,7,6,7,7,7,7,Negueba
-24,Mirassol,A,10,CF,Carioca,9,7,7,6,7,6,6,7,6,7,Edson Carioca
-24,Mirassol,A,11,LW,Alesson,11,8,8,7,7,6,7,7,7,7,Alesson
-24,Mirassol,A,12,GK,Thomaze.,12,4,4,3,2,4,2,2,4,4,Thomazella
-24,Mirassol,A,13,CB,L.Olive.,13,7,6,7,4,7,5,5,7,7,Lucas Oliveira
-24,Mirassol,A,14,CB,Gabriel,14,6,5,6,3,7,5,4,6,6,Gabriel
-24,Mirassol,A,15,LB,Nicolas,15,6,6,6,4,7,5,5,7,6,Nicolas
-24,Mirassol,A,16,RB,D.Borges,16,6,5,6,3,6,5,4,6,6,Daniel Borges
-24,Mirassol,A,17,DM,Cazonat.,17,6,6,5,6,5,6,6,5,6,Gustavo Cazonatti
-24,Mirassol,A,18,AM,Shaylon,18,7,6,6,6,6,7,6,6,7,Shaylon
-24,Mirassol,A,19,RW,G.Silva,19,7,7,6,7,5,6,7,6,7,Gustavo Silva
-24,Mirassol,A,20,CF,Z.Rober.,20,7,6,6,6,5,6,6,6,6,Ze Roberto
-25,Chapecoense,A,1,GK,Anderson,1,5,5,4,2,5,3,4,5,5,Anderson
-25,Chapecoense,A,2,RB,Dudu,2,6,6,6,4,7,5,5,7,6,Dudu
-25,Chapecoense,A,3,CB,Doma,3,7,6,7,4,7,5,5,7,7,Doma
-25,Chapecoense,A,4,CB,Caetano,4,6,5,6,3,7,5,4,6,6,Victor Caetano
-25,Chapecoense,A,5,LB,Pacheco,6,6,5,6,3,6,5,4,6,6,Bruno Pacheco
-25,Chapecoense,A,6,DM,Carvalh.,5,7,7,6,7,6,7,7,6,7,Carvalheira
-25,Chapecoense,A,7,CM,Y.Felipe,8,7,7,6,6,6,7,7,6,7,Yago Felipe
-25,Chapecoense,A,8,DM,Camilo,7,7,7,6,7,6,7,7,6,7,Camilo
-25,Chapecoense,A,9,AM,R.Santos,10,6,6,5,6,6,7,6,6,7,Robert Santos
-25,Chapecoense,A,10,CF,T.Eduar.,9,7,7,6,7,5,6,7,6,7,Tulio Eduardo
-25,Chapecoense,A,11,CF,F.Rossi,11,7,7,6,7,5,6,7,6,7,Franco Rossi
-25,Chapecoense,A,12,GK,Aurelio,12,5,5,4,2,5,3,4,5,5,Matheus Aurelio
-25,Chapecoense,A,13,CB,K.Faria,13,6,5,6,3,6,4,4,6,6,Kauan Faria
-25,Chapecoense,A,14,RB,Heitor,14,6,5,6,3,6,4,4,6,6,Heitor
-25,Chapecoense,A,15,DM,Z.Ricar.,15,6,6,5,6,6,6,6,6,7,Ze Ricardo
-25,Chapecoense,A,16,DM,Camargo,16,6,6,5,6,6,6,6,5,6,Nathan Camargo
-25,Chapecoense,A,17,LW,Borrero,17,7,7,6,7,5,6,7,6,6,Dylan Borrero
-25,Chapecoense,A,18,RW,Marcinho,18,7,7,6,7,5,6,7,6,6,Marcinho
-25,Chapecoense,A,19,LW,M.Garcez,19,7,7,6,7,5,6,7,6,6,Mauricio Garcez
-25,Chapecoense,A,20,CF,Bolasie,20,6,6,6,6,5,5,6,6,6,Yannick Bolasie
+22,Vasco,A,13,CB,Freitas,13,7,6,7,6,7,6,6,7,7,Lucas Freitas
+22,Vasco,A,14,RB,Rodrigu.,14,7,6,8,6,8,7,5,8,7,Jose Luis Rodriguez
+22,Vasco,A,15,DM,T.Mendes,15,7,7,7,9,7,8,9,6,8,Thiago Mendes
+22,Vasco,A,16,CM,R.Rique,16,7,7,6,7,7,8,7,6,7,Ramon Rique
+22,Vasco,A,17,LW,Mosquera,17,8,8,7,7,7,9,9,6,8,Henry Mosquera
+22,Vasco,A,18,RW,Hinestr.,18,8,7,6,6,7,6,8,6,6,Marino Hinestroza
+22,Vasco,A,19,CF,C.Vinic.,19,8,7,7,9,8,6,7,8,8,Carlos Vinicius
+22,Vasco,A,20,CF,B.Duarte,20,8,8,7,8,7,7,7,7,7,Bruno Duarte
+23,Atletico-MG,A,1,GK,G.Delfim,1,6,6,6,4,7,4,5,7,6,Gabriel Delfim
+23,Atletico-MG,A,2,RB,G.Menino,2,7,7,9,6,8,6,6,8,7,Gabriel Menino
+23,Atletico-MG,A,3,CB,Lyanco,3,7,7,8,5,7,6,7,7,7,Lyanco
+23,Atletico-MG,A,4,CB,Ruan,4,7,6,7,6,7,5,6,7,7,Ruan
+23,Atletico-MG,A,5,LB,R.Lodi,6,8,7,9,6,7,7,7,7,8,Renan Lodi
+23,Atletico-MG,A,6,CM,Fred,8,7,7,7,7,7,8,8,6,7,Fred
+23,Atletico-MG,A,7,DM,Alexsan.,5,7,7,6,7,7,7,8,6,7,Alexsander
+23,Atletico-MG,A,8,CM,V.Hugo,10,8,8,7,8,8,7,9,8,8,Victor Hugo
+23,Atletico-MG,A,9,RW,A.Minda,7,8,8,6,7,6,8,8,6,7,Alan Minda
+23,Atletico-MG,A,10,CF,T.Borbas,9,8,8,7,8,8,7,8,8,7,Thiago Borbas
+23,Atletico-MG,A,11,LW,T.Cuello,11,8,8,8,8,7,7,9,7,8,Tomas Cuello
+23,Atletico-MG,A,12,GK,Everson,12,6,6,6,4,7,4,5,7,6,Everson
+23,Atletico-MG,A,13,CB,L.Duarte,13,7,6,8,5,6,5,5,6,7,Leo Duarte
+23,Atletico-MG,A,14,RB,Preciado,14,7,6,7,4,7,6,6,7,6,Angelo Preciado
+23,Atletico-MG,A,15,RB,Natanael,15,7,6,7,5,7,5,6,6,7,Natanael
+23,Atletico-MG,A,16,DM,Castano,16,7,7,6,6,7,7,7,6,7,Kevin Castano
+23,Atletico-MG,A,17,CM,A.Franco,17,7,6,5,6,7,7,6,6,8,Alan Franco
+23,Atletico-MG,A,18,AM,G.Scarpa,18,7,7,7,7,7,7,7,7,7,Gustavo Scarpa
+23,Atletico-MG,A,19,AM,Reinier,19,7,7,7,8,7,8,7,7,7,Reinier
+23,Atletico-MG,A,20,CF,Cassier.,20,7,7,6,7,7,7,6,8,7,Mateo Cassierra
+24,Mirassol,A,1,GK,Walter,1,5,6,5,3,6,4,4,5,6,Walter
+24,Mirassol,A,2,RB,Formiga,2,7,7,8,6,8,7,6,8,8,Igor Formiga
+24,Mirassol,A,3,CB,Machado,3,7,6,7,5,8,7,6,7,8,Willian Machado
+24,Mirassol,A,4,CB,J.Victor,4,7,6,6,5,7,6,5,7,8,Joao Victor
+24,Mirassol,A,5,LB,Reinaldo,6,5,4,8,5,6,7,5,6,6,Reinaldo
+24,Mirassol,A,6,CM,Denilson,8,7,7,6,6,7,7,7,6,7,Denilson
+24,Mirassol,A,7,DM,Walliss.,5,6,6,5,5,7,6,6,6,7,Wallisson
+24,Mirassol,A,8,CM,A.Filho,10,7,6,6,6,6,7,6,6,7,Aldo Filho
+24,Mirassol,A,9,RW,Negueba,7,8,8,7,7,7,7,8,6,7,Negueba
+24,Mirassol,A,10,CF,Carioca,9,7,7,6,7,6,5,7,6,6,Edson Carioca
+24,Mirassol,A,11,LW,Alesson,11,8,7,7,6,7,7,8,5,8,Alesson
+24,Mirassol,A,12,GK,Thomaze.,12,3,4,3,2,4,2,2,4,4,Thomazella
+24,Mirassol,A,13,CB,L.Olive.,13,7,6,7,5,6,5,5,6,6,Lucas Oliveira
+24,Mirassol,A,14,CB,Gabriel,14,6,5,6,4,6,5,5,6,6,Gabriel
+24,Mirassol,A,15,RB,D.Borges,15,6,5,7,4,7,4,5,6,5,Daniel Borges
+24,Mirassol,A,16,LB,Nicolas,16,6,5,6,4,7,5,5,7,6,Nicolas
+24,Mirassol,A,17,DM,Cazonat.,17,6,6,5,5,6,6,6,5,6,Gustavo Cazonatti
+24,Mirassol,A,18,AM,Shaylon,18,6,6,5,6,5,7,6,6,7,Shaylon
+24,Mirassol,A,19,RW,G.Silva,19,7,7,6,7,6,6,7,5,6,Gustavo Silva
+24,Mirassol,A,20,CF,Z.Rober.,20,6,6,5,6,6,6,6,6,5,Ze Roberto
+25,Chapecoense,A,1,GK,Anderson,1,6,6,5,3,6,4,4,6,6,Anderson
+25,Chapecoense,A,2,RB,Heitor,2,6,5,7,4,6,5,5,6,6,Heitor
+25,Chapecoense,A,3,CB,Doma,3,6,6,6,4,7,5,5,7,6,Doma
+25,Chapecoense,A,4,CB,K.Faria,4,6,5,6,5,7,5,4,7,6,Kauan Faria
+25,Chapecoense,A,5,LB,Pacheco,6,6,5,6,4,7,5,6,7,6,Bruno Pacheco
+25,Chapecoense,A,6,DM,Camilo,5,7,7,6,7,7,7,7,6,8,Camilo
+25,Chapecoense,A,7,CM,Y.Felipe,8,7,7,6,7,7,7,7,6,7,Yago Felipe
+25,Chapecoense,A,8,DM,Carvalh.,7,7,6,6,7,6,7,6,6,7,Carvalheira
+25,Chapecoense,A,9,AM,G.Augus.,10,5,5,6,7,7,8,7,7,6,Giovanni Augusto
+25,Chapecoense,A,10,CF,T.Eduar.,9,7,7,7,7,6,6,7,6,6,Tulio Eduardo
+25,Chapecoense,A,11,CF,F.Rossi,11,7,7,6,6,6,6,7,6,6,Franco Rossi
+25,Chapecoense,A,12,GK,Aurelio,12,6,6,4,2,5,4,4,5,6,Matheus Aurelio
+25,Chapecoense,A,13,CB,Caetano,13,6,6,5,3,6,3,6,6,6,Victor Caetano
+25,Chapecoense,A,14,RB,Dudu,14,6,5,6,4,6,5,5,6,6,Dudu
+25,Chapecoense,A,15,DM,Z.Ricar.,15,6,6,5,6,6,6,6,5,7,Ze Ricardo
+25,Chapecoense,A,16,DM,Camargo,16,6,6,5,6,5,6,6,5,6,Nathan Camargo
+25,Chapecoense,A,17,AM,R.Santos,17,6,6,5,6,6,6,6,6,6,Robert Santos
+25,Chapecoense,A,18,LW,M.Garcez,18,7,7,6,7,7,6,7,7,6,Mauricio Garcez
+25,Chapecoense,A,19,RW,Marcinho,19,7,7,6,6,6,6,7,6,6,Marcinho
+25,Chapecoense,A,20,CF,Bolasie,20,5,4,5,6,6,5,6,7,5,Yannick Bolasie
 26,Ceara,B,1,GK,L.Polli,1,5,5,4,2,5,3,4,5,5,Luan Polli
-26,Ceara,B,2,RB,R.Ferre.,2,6,5,6,3,6,5,4,6,6,Rodrigo Ferreira
+26,Ceara,B,2,RB,R.Ferre.,2,6,5,6,4,6,4,4,6,6,Rodrigo Ferreira
 26,Ceara,B,3,CB,K.Rocha,3,6,5,6,4,6,5,5,6,6,Kaique Rocha
-26,Ceara,B,4,CB,Miranda,4,6,5,6,3,7,5,4,6,6,Matheus Miranda
-26,Ceara,B,5,LB,Marlon,6,6,5,6,3,6,4,4,6,6,Marlon
-26,Ceara,B,6,DM,Zanocelo,5,7,7,6,6,6,7,7,6,7,Zanocelo
-26,Ceara,B,7,AM,Melk,8,7,7,6,7,6,7,7,6,7,Melk
+26,Ceara,B,4,CB,Miranda,4,6,5,6,4,5,5,5,5,6,Matheus Miranda
+26,Ceara,B,5,LB,Marlon,6,6,5,6,4,7,4,5,6,6,Marlon
+26,Ceara,B,6,DM,Zanocelo,5,7,6,6,6,7,7,7,7,7,Zanocelo
+26,Ceara,B,7,AM,Melk,8,7,7,7,8,7,8,7,6,7,Melk
 26,Ceara,B,8,DM,J.Gabri.,7,6,6,5,6,6,6,6,5,6,Joao Gabriel
-26,Ceara,B,9,AM,M.Araujo,10,7,6,6,6,6,7,6,6,7,Matheus Araujo
-26,Ceara,B,10,CF,Mineiro,9,7,7,6,7,5,6,7,6,6,Saulo Mineiro
-26,Ceara,B,11,CF,Carlinh.,11,7,7,6,7,5,6,7,6,6,Carlinhos
+26,Ceara,B,9,AM,M.Araujo,10,6,6,6,6,6,7,6,6,7,Matheus Araujo
+26,Ceara,B,10,CF,Mineiro,9,7,7,6,6,6,6,6,6,6,Saulo Mineiro
+26,Ceara,B,11,CF,Carlinh.,11,7,7,6,6,6,6,6,6,6,Carlinhos
 26,Ceara,B,12,GK,I.Bohn,12,5,5,4,2,5,3,4,5,5,Igor Bohn
-26,Ceara,B,13,CB,Thaliss.,13,6,5,6,3,6,4,4,6,6,Thalisson
-26,Ceara,B,14,LB,Sanchez,14,6,5,6,3,6,4,4,6,6,Sanchez
-26,Ceara,B,15,RB,Lodovico,15,6,5,6,3,6,4,4,6,6,Enzo Lodovico
-26,Ceara,B,16,CM,G.Pavani,16,6,6,5,5,5,6,6,5,6,Giovanni Pavani
+26,Ceara,B,13,CB,Thaliss.,13,6,5,6,4,6,4,4,6,6,Thalisson
+26,Ceara,B,14,LB,Sanchez,14,5,5,6,4,6,4,4,6,5,Sanchez
+26,Ceara,B,15,RB,Lodovico,15,6,5,6,4,6,4,4,6,6,Enzo Lodovico
+26,Ceara,B,16,CM,G.Pavani,16,6,6,5,6,5,6,6,5,6,Giovanni Pavani
 26,Ceara,B,17,CM,Marques,17,5,5,5,5,5,6,5,5,6,Lucas Marques
 26,Ceara,B,18,LW,N.Ferre.,18,6,6,5,6,5,5,6,5,6,Nicolas Ferreira
 26,Ceara,B,19,RW,Berto,19,6,6,5,6,5,5,6,5,6,Berto
-26,Ceara,B,20,CF,N.Careca,20,6,6,5,6,4,5,6,5,5,Nicolas Careca
-27,Fortaleza,B,1,GK,J.Ricar.,1,6,6,5,3,6,4,4,6,6,Joao Ricardo
-27,Fortaleza,B,2,RB,Mailton,2,7,6,7,4,7,6,5,7,7,Mailton
-27,Fortaleza,B,3,CB,L.Gazal,3,7,6,7,4,7,5,5,7,7,Lucas Gazal
-27,Fortaleza,B,4,CB,Cardona,4,7,6,7,4,7,5,5,7,7,Tomas Cardona
-27,Fortaleza,B,5,LB,Fuentes,6,7,6,7,4,7,5,5,7,7,Gabriel Fuentes
-27,Fortaleza,B,6,DM,Ryan,8,7,7,6,7,6,7,7,6,7,Ryan
-27,Fortaleza,B,7,DM,Ronald,5,7,7,6,7,6,7,7,6,7,Ronald
+26,Ceara,B,20,CF,N.Careca,20,6,6,5,5,6,5,6,6,5,Nicolas Careca
+27,Fortaleza,B,1,GK,J.Ricar.,1,5,6,5,3,5,4,4,5,6,Joao Ricardo
+27,Fortaleza,B,2,RB,Mailton,2,7,6,8,7,7,7,6,6,7,Mailton
+27,Fortaleza,B,3,CB,L.Gazal,3,6,6,6,4,7,5,5,7,6,Lucas Gazal
+27,Fortaleza,B,4,CB,Cardona,4,6,5,6,4,6,5,5,6,6,Tomas Cardona
+27,Fortaleza,B,5,LB,Fuentes,6,7,6,7,5,7,5,5,7,7,Gabriel Fuentes
+27,Fortaleza,B,6,DM,Ryan,8,7,7,6,7,6,7,7,5,7,Ryan
+27,Fortaleza,B,7,DM,Ronald,5,7,7,6,7,7,7,7,7,7,Ronald
 27,Fortaleza,B,8,CM,Pierre,10,6,6,5,6,6,6,6,6,7,Pierre
-27,Fortaleza,B,9,RW,P.Henri.,7,7,7,6,7,5,6,7,6,6,Pedro Henrique
-27,Fortaleza,B,10,CF,Miritel.,9,8,7,6,7,6,6,7,6,7,Juan Miritello
-27,Fortaleza,B,11,LW,L.Ferna.,11,8,7,6,7,6,6,7,6,7,Luiz Fernando
-27,Fortaleza,B,12,GK,Magrao,12,5,5,4,2,5,3,4,5,5,Magrao
-27,Fortaleza,B,13,CB,Freitas,13,6,5,6,3,7,5,4,6,6,Luan Freitas
-27,Fortaleza,B,14,LB,K.Henri.,14,6,6,6,4,7,5,5,7,6,Kaio Henrique
-27,Fortaleza,B,15,LB,M.Mucuri,15,6,5,6,3,7,5,4,6,6,Mauricio Mucuri
+27,Fortaleza,B,9,RW,P.Henri.,7,5,5,6,6,6,6,6,6,5,Pedro Henrique
+27,Fortaleza,B,10,CF,Miritel.,9,7,7,7,8,7,7,7,6,7,Juan Miritello
+27,Fortaleza,B,11,LW,L.Ferna.,11,7,7,6,7,7,6,7,6,7,Luiz Fernando
+27,Fortaleza,B,12,GK,Magrao,12,5,5,4,2,5,3,4,6,5,Magrao
+27,Fortaleza,B,13,CB,Freitas,13,6,5,6,4,6,5,5,6,6,Luan Freitas
+27,Fortaleza,B,14,LB,K.Henri.,14,6,5,6,4,6,5,5,6,6,Kaio Henrique
+27,Fortaleza,B,15,LB,M.Mucuri,15,6,5,6,4,6,5,5,6,6,Mauricio Mucuri
 27,Fortaleza,B,16,DM,R.Santos,16,6,6,5,6,6,6,6,6,7,Rodrigo Santos
-27,Fortaleza,B,17,DM,L.Sasha,17,5,5,5,5,5,6,5,5,6,Lucas Sasha
-27,Fortaleza,B,18,AM,L.Prior,18,6,6,5,6,6,6,6,6,7,Lucca Prior
-27,Fortaleza,B,19,AM,Crispim,19,6,6,5,6,6,7,6,6,7,Lucas Crispim
-27,Fortaleza,B,20,CF,N.Fogaca,20,7,7,6,7,5,6,7,6,7,Nathan Fogaca
-28,Vila Nova,B,1,GK,H.Leite,1,6,6,5,3,6,4,4,6,6,Helton Leite
-28,Vila Nova,B,2,RB,Ribeiro,2,6,5,6,4,6,4,4,6,6,Eduardo Ribeiro
-28,Vila Nova,B,3,CB,D.Mendes,3,6,5,6,3,7,5,4,6,6,Douglas Mendes
-28,Vila Nova,B,4,CB,Martins,4,6,5,6,4,7,5,4,6,6,Cesar Martins
-28,Vila Nova,B,5,LB,Higor,6,6,6,6,4,7,5,5,7,6,Higor
-28,Vila Nova,B,6,CM,Lourenco,8,7,7,6,7,6,7,7,6,7,Lourenco
-28,Vila Nova,B,7,DM,J.Vieira,5,6,6,5,6,6,7,6,6,7,Joao Vieira
-28,Vila Nova,B,8,DM,Meritao,10,6,6,6,6,6,7,6,6,7,Higor Meritao
-28,Vila Nova,B,9,RW,Fabinho,7,7,7,6,7,5,6,7,6,6,Fabinho
-28,Vila Nova,B,10,CF,A.Luis,9,7,7,6,7,5,6,7,6,7,Andre Luis
-28,Vila Nova,B,11,LW,Ryan,11,7,7,6,7,5,6,7,6,6,Ryan
+27,Fortaleza,B,17,DM,L.Sasha,17,4,4,5,5,5,6,5,5,5,Lucas Sasha
+27,Fortaleza,B,18,AM,L.Prior,18,6,6,5,6,6,6,6,5,7,Lucca Prior
+27,Fortaleza,B,19,AM,Crispim,19,6,6,5,6,6,6,6,6,6,Lucas Crispim
+27,Fortaleza,B,20,CF,N.Fogaca,20,7,7,6,7,6,6,7,6,6,Nathan Fogaca
+28,Vila Nova,B,1,GK,H.Leite,1,5,6,5,3,6,4,4,6,6,Helton Leite
+28,Vila Nova,B,2,RB,Ribeiro,2,5,5,5,3,6,4,4,6,5,Eduardo Ribeiro
+28,Vila Nova,B,3,CB,D.Mendes,3,6,5,6,4,6,5,5,7,6,Douglas Mendes
+28,Vila Nova,B,4,CB,Martins,4,5,5,6,4,7,5,5,7,5,Cesar Martins
+28,Vila Nova,B,5,LB,Higor,6,6,5,6,4,6,5,5,6,6,Higor
+28,Vila Nova,B,6,CM,Lourenco,8,7,7,6,7,6,7,7,5,7,Lourenco
+28,Vila Nova,B,7,DM,J.Vieira,5,6,6,6,6,6,7,6,5,7,Joao Vieira
+28,Vila Nova,B,8,DM,Meritao,10,6,6,5,6,7,6,6,7,6,Higor Meritao
+28,Vila Nova,B,9,RW,Galdino,7,7,7,6,6,6,6,6,6,6,Everton Galdino
+28,Vila Nova,B,10,CF,A.Luis,9,6,6,5,6,6,5,6,7,5,Andre Luis
+28,Vila Nova,B,11,LW,Ryan,11,7,7,6,6,6,6,7,6,6,Ryan
 28,Vila Nova,B,12,GK,G.Atila,12,6,6,5,3,6,4,4,6,6,Gabriel Atila
-28,Vila Nova,B,13,CB,L.Rodri.,13,6,5,6,4,6,4,4,6,6,Lucas Rodrigues
-28,Vila Nova,B,14,LB,Formiga,14,6,5,6,3,6,4,4,6,6,Willian Formiga
-28,Vila Nova,B,15,DM,Dudu,15,6,6,5,6,6,7,6,6,7,Dudu
+28,Vila Nova,B,13,CB,L.Rodri.,13,5,5,5,3,6,4,4,6,5,Lucas Rodrigues
+28,Vila Nova,B,14,LB,Formiga,14,5,4,5,3,6,4,4,7,5,Willian Formiga
+28,Vila Nova,B,15,DM,Dudu,15,6,6,5,6,6,6,6,6,7,Dudu
 28,Vila Nova,B,16,DM,Maranhao,16,6,6,5,6,6,6,6,6,7,Willian Maranhao
-28,Vila Nova,B,17,AM,M.Gabri.,17,5,5,5,5,5,6,5,5,6,Marquinhos Gabriel
-28,Vila Nova,B,18,RW,Galdino,18,7,7,6,7,5,6,7,6,6,Everton Galdino
-28,Vila Nova,B,19,CF,Dellato.,19,7,6,6,6,5,6,6,6,6,Dellatorre
-28,Vila Nova,B,20,CF,Kaka,20,6,6,5,6,5,5,6,5,6,Kaka
+28,Vila Nova,B,17,CM,Cristia.,17,6,6,5,6,5,6,6,5,6,Cristiano
+28,Vila Nova,B,18,AM,M.Gabri.,18,5,4,5,6,5,8,6,5,5,Marquinhos Gabriel
+28,Vila Nova,B,19,RW,Fabinho,19,7,7,5,6,6,6,6,6,6,Fabinho
+28,Vila Nova,B,20,CF,Dellato.,20,6,5,6,6,6,6,6,6,5,Dellatorre
 29,Novorizontino,B,1,GK,Jordi,1,5,5,4,2,5,3,4,5,5,Jordi
-29,Novorizontino,B,2,RB,Hereda,2,6,6,6,4,7,5,5,7,6,Hereda
-29,Novorizontino,B,3,CB,Ribeiro,3,6,6,6,4,7,5,5,7,6,Lucas Ribeiro
-29,Novorizontino,B,4,CB,G.Bahia,4,6,5,6,3,6,4,4,6,6,Gabriel Bahia
-29,Novorizontino,B,5,LB,M.Hermes,6,7,6,7,4,7,5,5,7,7,Marcelo Hermes
-29,Novorizontino,B,6,DM,N.Moura,5,7,7,6,7,6,7,7,6,7,Neto Moura
-29,Novorizontino,B,7,CM,Bianqui,8,6,6,5,6,6,7,6,6,7,Matheus Bianqui
-29,Novorizontino,B,8,RW,Reidiney,7,7,7,6,7,5,6,7,6,6,Reidiney
-29,Novorizontino,B,9,AM,Eduardo,10,6,6,6,7,6,7,7,6,7,Eduardo
-29,Novorizontino,B,10,AM,Romulo,11,7,7,6,7,7,7,7,7,8,Romulo
-29,Novorizontino,B,11,CF,Perotti,9,7,7,6,7,6,6,7,6,7,Perotti
+29,Novorizontino,B,2,RB,Hereda,2,6,5,6,4,6,5,5,6,6,Hereda
+29,Novorizontino,B,3,CB,Ribeiro,3,6,5,6,4,7,5,5,7,6,Lucas Ribeiro
+29,Novorizontino,B,4,CB,G.Bahia,4,6,5,6,4,6,4,4,6,6,Gabriel Bahia
+29,Novorizontino,B,5,LB,M.Hermes,6,6,6,7,5,7,5,5,7,6,Marcelo Hermes
+29,Novorizontino,B,6,DM,N.Moura,5,6,6,6,6,7,6,6,6,7,Neto Moura
+29,Novorizontino,B,7,CM,Bianqui,8,6,6,6,7,7,7,6,7,7,Matheus Bianqui
+29,Novorizontino,B,8,RW,C.Eduar.,7,7,7,5,6,5,5,7,5,6,Carlos Eduardo
+29,Novorizontino,B,9,AM,Romulo,10,8,7,7,9,7,9,8,7,8,Romulo
+29,Novorizontino,B,10,AM,Eduardo,11,5,5,6,8,7,6,6,7,6,Eduardo
+29,Novorizontino,B,11,CF,Perotti,9,8,7,7,9,7,6,7,7,7,Perotti
 29,Novorizontino,B,12,GK,Cesar,12,5,5,4,2,5,3,4,5,5,Cesar
-29,Novorizontino,B,13,CB,J.Maciel,13,6,5,6,4,6,4,4,6,6,Jefferson Maciel
-29,Novorizontino,B,14,RB,Madson,14,6,5,6,3,6,4,4,6,6,Madson
-29,Novorizontino,B,15,DM,L.Naldi,15,6,6,5,6,6,7,6,6,7,Leo Naldi
-29,Novorizontino,B,16,DM,L.Oyama,16,6,6,5,6,6,6,6,6,7,Luis Oyama
-29,Novorizontino,B,17,CM,D.Galo,17,6,6,5,6,5,6,6,5,6,Diego Galo
-29,Novorizontino,B,18,AM,Juninho,18,7,7,6,6,6,7,7,6,7,Juninho
-29,Novorizontino,B,19,RW,C.Eduar.,19,7,7,6,7,5,6,7,6,6,Carlos Eduardo
-29,Novorizontino,B,20,CF,Jardiel,20,7,6,5,6,5,5,6,5,6,Jardiel
-30,Atletico-GO,B,1,GK,P.Vitor,1,5,5,4,2,5,3,4,5,5,Paulo Vitor
-30,Atletico-GO,B,2,RB,Elias,2,6,5,6,3,6,5,4,6,6,Elias
-30,Atletico-GO,B,3,CB,Nata,3,6,6,6,4,7,5,5,7,6,Nata
-30,Atletico-GO,B,4,CB,Barreto,4,6,5,6,3,6,4,4,6,6,Junior Barreto
-30,Atletico-GO,B,5,LB,Yuri,6,6,5,6,3,6,4,4,6,6,Yuri
-30,Atletico-GO,B,6,DM,Netinho,5,6,6,5,5,5,6,6,5,6,Netinho
-30,Atletico-GO,B,7,DM,Freitas,8,6,6,5,5,5,6,6,5,6,Henrique Freitas
-30,Atletico-GO,B,8,CM,B.Matias,7,6,6,5,6,5,6,6,5,6,Bruno Matias
-30,Atletico-GO,B,9,AM,Matheus.,10,6,6,5,6,6,6,6,6,7,Matheusinho
-30,Atletico-GO,B,10,CF,Coutinho,9,7,7,6,7,6,6,7,6,7,Gustavo Coutinho
-30,Atletico-GO,B,11,CF,J.Pedro,11,7,7,6,7,5,6,7,6,6,Joao Pedro
-30,Atletico-GO,B,12,GK,P.Henri.,12,4,4,3,2,4,2,2,4,4,Paulo Henrique
+29,Novorizontino,B,13,CB,E.Brock,13,4,3,5,3,5,4,4,5,4,Eduardo Brock
+29,Novorizontino,B,14,RB,Madson,14,5,4,6,4,6,4,4,6,5,Madson
+29,Novorizontino,B,15,DM,L.Naldi,15,6,6,5,6,6,6,6,6,7,Leo Naldi
+29,Novorizontino,B,16,DM,L.Oyama,16,6,6,5,6,5,6,6,5,7,Luis Oyama
+29,Novorizontino,B,17,CM,D.Galo,17,6,6,5,6,6,6,6,5,6,Diego Galo
+29,Novorizontino,B,18,AM,Juninho,18,7,7,6,7,6,8,7,6,7,Juninho
+29,Novorizontino,B,19,RW,Reidiney,19,7,6,6,6,6,6,6,6,6,Reidiney
+29,Novorizontino,B,20,CF,Jardiel,20,6,6,5,6,6,5,6,6,6,Jardiel
+30,Atletico-GO,B,1,GK,P.Vitor,1,5,6,4,2,6,4,4,6,6,Paulo Vitor
+30,Atletico-GO,B,2,RB,Elias,2,6,5,6,4,6,4,5,7,6,Elias
+30,Atletico-GO,B,3,CB,Nata,3,6,5,6,4,6,5,5,5,6,Nata
+30,Atletico-GO,B,4,CB,Barreto,4,6,5,6,4,6,4,4,6,6,Junior Barreto
+30,Atletico-GO,B,5,LB,Yuri,6,5,5,5,3,5,4,4,5,5,Yuri
+30,Atletico-GO,B,6,DM,Netinho,5,6,6,5,6,5,6,6,5,6,Netinho
+30,Atletico-GO,B,7,DM,Freitas,8,6,6,5,6,5,6,6,5,6,Henrique Freitas
+30,Atletico-GO,B,8,CM,B.Matias,7,6,6,5,6,5,6,6,4,6,Bruno Matias
+30,Atletico-GO,B,9,AM,Matheus.,10,6,6,5,6,5,6,6,4,7,Matheusinho
+30,Atletico-GO,B,10,CF,Coutinho,9,8,7,7,9,7,6,7,7,7,Gustavo Coutinho
+30,Atletico-GO,B,11,CF,J.Pedro,11,7,7,6,6,6,6,6,6,6,Joao Pedro
+30,Atletico-GO,B,12,GK,P.Henri.,12,4,4,3,2,3,2,2,3,4,Paulo Henrique
 30,Atletico-GO,B,13,CB,Maistro,13,4,3,4,2,4,3,3,4,4,Joao Maistro
 30,Atletico-GO,B,14,CB,Ramires,14,4,3,4,2,4,3,3,4,4,Lucas Ramires
-30,Atletico-GO,B,15,RB,Warley,15,5,5,5,3,6,4,4,6,5,Warley
-30,Atletico-GO,B,16,LB,G.Daniel,16,4,4,4,2,5,3,3,5,4,Gustavo Daniel
-30,Atletico-GO,B,17,DM,Geovane,17,5,5,4,5,5,5,5,4,5,Geovane
-30,Atletico-GO,B,18,AM,Guilher.,18,5,5,5,5,5,6,6,5,6,Guilherme
-30,Atletico-GO,B,19,LW,G.Maia,19,7,6,5,6,5,5,6,5,6,Gustavo Maia
-30,Atletico-GO,B,20,RW,Tocanti.,20,6,5,4,5,4,4,5,4,5,Leo Tocantins
+30,Atletico-GO,B,15,RB,Warley,15,5,4,5,3,5,4,4,5,5,Warley
+30,Atletico-GO,B,16,LB,G.Daniel,16,4,3,4,2,4,3,3,4,4,Gustavo Daniel
+30,Atletico-GO,B,17,DM,Geovane,17,3,3,4,5,5,5,5,5,4,Geovane
+30,Atletico-GO,B,18,AM,Guilher.,18,4,4,5,5,5,6,6,4,5,Guilherme
+30,Atletico-GO,B,19,LW,G.Maia,19,6,6,5,6,5,5,6,4,6,Gustavo Maia
+30,Atletico-GO,B,20,RW,Tocanti.,20,5,5,4,5,4,4,5,4,5,Leo Tocantins
 31,CRB,B,1,GK,Caetano,1,5,5,4,2,5,3,4,5,5,Vitor Caetano
-31,CRB,B,2,RB,L.Maia,2,6,5,6,4,6,4,4,6,6,Leo Maia
-31,CRB,B,3,CB,Henri,3,6,6,6,4,7,5,5,7,6,Henri
-31,CRB,B,4,CB,Darliss.,4,6,5,6,3,6,4,4,6,6,Darlisson
-31,CRB,B,5,LB,Riquelme,6,6,5,6,3,7,5,4,6,6,Riquelme
-31,CRB,B,6,CM,Geovane,8,6,6,5,5,5,6,6,5,6,Geovane
+31,CRB,B,2,RB,L.Maia,2,5,4,5,3,5,4,4,5,5,Leo Maia
+31,CRB,B,3,CB,Henri,3,6,5,6,4,7,5,5,7,6,Henri
+31,CRB,B,4,CB,Darliss.,4,5,5,5,3,6,4,4,6,5,Darlisson
+31,CRB,B,5,LB,Riquelme,6,6,5,6,4,6,5,5,6,6,Riquelme
+31,CRB,B,6,CM,Geovane,8,6,6,5,6,5,6,6,5,6,Geovane
 31,CRB,B,7,DM,P.Lucca,5,6,6,5,6,6,6,6,6,7,Patrick de Lucca
-31,CRB,B,8,CM,P.Castro,10,5,5,5,5,5,6,5,5,6,Pedro Castro
-31,CRB,B,9,RW,Belmonte,7,7,7,6,7,5,6,7,6,6,Dada Belmonte
-31,CRB,B,10,CF,Mikael,9,7,7,6,7,5,6,7,6,7,Mikael
-31,CRB,B,11,RW,D.Baggio,11,7,6,6,6,5,6,6,6,6,Douglas Baggio
-31,CRB,B,12,GK,F.Henri.,12,4,4,3,2,4,2,2,4,4,Fabio Henrique
-31,CRB,B,13,CB,Bressan,13,5,5,6,3,6,4,4,6,6,Bressan
-31,CRB,B,14,LB,L.Lovat,14,6,5,6,3,6,5,4,6,6,Lucas Lovat
-31,CRB,B,15,LB,R.Lopes,15,6,5,6,3,6,4,4,6,6,Rai Lopes
-31,CRB,B,16,DM,Kallyel,16,6,6,5,5,5,6,6,5,6,Lucas Kallyel
-31,CRB,B,17,DM,Breno,17,6,5,5,5,5,6,6,5,6,Breno
-31,CRB,B,18,LW,G.Pato,18,6,6,5,6,4,5,6,5,6,Guilherme Pato
-31,CRB,B,19,RW,Rodrigu.,19,6,6,5,6,4,5,6,5,5,Rodriguinho
-31,CRB,B,20,CF,Phellype,20,7,6,6,6,5,6,6,6,6,Luiz Phellype
-32,Sao Bernardo,B,1,GK,A.Alves,1,5,5,4,2,5,3,4,5,5,Alex Alves
-32,Sao Bernardo,B,2,RB,Batista,2,6,5,6,3,6,4,4,6,6,Diogo Batista
-32,Sao Bernardo,B,3,CB,Jemerson,3,6,5,6,4,7,5,4,6,6,Jemerson
-32,Sao Bernardo,B,4,CB,Augusto,4,6,5,6,3,6,4,4,6,6,Augusto
-32,Sao Bernardo,B,5,LB,Para,6,6,5,6,3,6,4,4,6,6,Para
+31,CRB,B,8,CM,P.Castro,10,5,5,5,5,5,6,5,5,5,Pedro Castro
+31,CRB,B,9,RW,Belmonte,7,7,7,6,6,6,7,6,5,6,Dada Belmonte
+31,CRB,B,10,CF,Mikael,9,8,7,8,9,7,7,7,7,7,Mikael
+31,CRB,B,11,LW,C.Mathe.,11,6,6,6,6,6,6,6,6,6,Caio Matheus
+31,CRB,B,12,GK,F.Henri.,12,4,4,3,2,5,2,2,5,4,Fabio Henrique
+31,CRB,B,13,CB,Bressan,13,5,4,5,3,5,4,4,5,5,Bressan
+31,CRB,B,14,LB,L.Lovat,14,6,5,6,4,7,4,4,7,6,Lucas Lovat
+31,CRB,B,15,LB,R.Lopes,15,6,5,6,4,6,4,4,7,6,Rai Lopes
+31,CRB,B,16,DM,Kallyel,16,6,5,5,5,5,6,6,4,6,Lucas Kallyel
+31,CRB,B,17,DM,Luizao,17,5,5,5,5,6,6,5,5,6,Luizao
+31,CRB,B,18,RW,D.Baggio,18,6,6,6,6,5,6,6,5,6,Douglas Baggio
+31,CRB,B,19,LW,G.Pato,19,6,6,5,6,4,5,6,4,5,Guilherme Pato
+31,CRB,B,20,CF,Phellype,20,6,6,6,6,6,6,6,6,5,Luiz Phellype
+32,Sao Bernardo,B,1,GK,A.Alves,1,4,5,4,2,5,3,4,5,5,Alex Alves
+32,Sao Bernardo,B,2,RB,Batista,2,6,5,6,4,5,4,4,5,6,Diogo Batista
+32,Sao Bernardo,B,3,CB,Jemerson,3,5,4,6,4,6,5,5,6,5,Jemerson
+32,Sao Bernardo,B,4,CB,Augusto,4,6,5,6,4,6,4,4,6,6,Augusto
+32,Sao Bernardo,B,5,LB,Para,6,5,5,6,4,5,4,4,5,5,Para
 32,Sao Bernardo,B,6,DM,Romisson,5,6,6,5,6,6,6,6,6,7,Romisson
 32,Sao Bernardo,B,7,DM,Andrade,8,6,6,5,6,5,6,6,5,6,Rodrigo Andrade
-32,Sao Bernardo,B,8,RW,F.Daniel,7,7,7,6,7,5,6,7,6,6,Fabricio Daniel
-32,Sao Bernardo,B,9,AM,Hyoran,10,6,6,5,6,6,6,6,5,6,Hyoran
+32,Sao Bernardo,B,8,RW,F.Daniel,7,7,6,6,6,6,6,6,6,6,Fabricio Daniel
+32,Sao Bernardo,B,9,AM,Hyoran,10,5,5,5,6,6,6,6,5,6,Hyoran
 32,Sao Bernardo,B,10,LW,A.Manga,11,7,7,6,6,6,6,6,6,6,Alef Manga
-32,Sao Bernardo,B,11,LW,D.Davi,9,6,6,5,6,4,5,6,5,6,Daniel Davi
-32,Sao Bernardo,B,12,GK,J.Olive.,12,4,4,3,2,4,2,2,4,4,Junior Oliveira
-32,Sao Bernardo,B,13,CB,Luizao,13,6,5,6,3,6,4,4,6,6,Luizao
-32,Sao Bernardo,B,14,CB,H.Maciel,14,5,4,5,2,5,4,3,5,5,Helder Maciel
-32,Sao Bernardo,B,15,RB,Sanches,15,5,4,5,3,6,4,3,5,5,Hugo Sanches
-32,Sao Bernardo,B,16,DM,L.Lima,16,6,6,5,5,5,6,6,5,6,Lucas Lima
-32,Sao Bernardo,B,17,DM,Foguinho,17,5,5,5,5,5,6,6,5,6,Foguinho
-32,Sao Bernardo,B,18,RW,F.Garcia,18,5,5,5,5,4,5,5,5,5,Felipe Garcia
-32,Sao Bernardo,B,19,LW,Echapora,19,6,5,4,5,4,4,5,4,5,Echapora
+32,Sao Bernardo,B,11,LW,D.Davi,9,6,6,5,6,5,5,6,5,6,Daniel Davi
+32,Sao Bernardo,B,12,GK,J.Olive.,12,3,4,3,2,4,2,2,4,4,Junior Oliveira
+32,Sao Bernardo,B,13,CB,Luizao,13,6,5,6,4,6,4,4,6,6,Luizao
+32,Sao Bernardo,B,14,CB,H.Maciel,14,4,3,5,3,5,4,4,5,4,Helder Maciel
+32,Sao Bernardo,B,15,RB,Sanches,15,5,4,5,3,5,4,4,5,5,Hugo Sanches
+32,Sao Bernardo,B,16,DM,L.Lima,16,6,6,5,6,6,6,6,5,6,Lucas Lima
+32,Sao Bernardo,B,17,DM,Foguinho,17,5,5,5,5,5,6,6,5,5,Foguinho
+32,Sao Bernardo,B,18,RW,F.Garcia,18,4,4,4,5,5,4,5,5,4,Felipe Garcia
+32,Sao Bernardo,B,19,LW,Echapora,19,5,5,4,5,4,4,5,4,5,Echapora
 32,Sao Bernardo,B,20,CF,M.Goias,20,5,5,4,4,4,4,4,4,4,Matheus Goias
 33,Operario,B,1,GK,E.Curzel,1,4,4,4,2,4,2,3,4,4,Elias Curzel
-33,Operario,B,2,RB,M.Doka,2,6,5,6,3,6,5,4,6,6,Mikael Doka
-33,Operario,B,3,CB,J.Cuenu,3,6,5,6,3,6,4,4,6,6,Jose Cuenu
-33,Operario,B,4,CB,W.Klaus,4,6,5,6,3,6,4,4,6,6,William Klaus
-33,Operario,B,5,LB,Felicia.,6,6,5,6,3,6,4,4,6,6,Gabriel Feliciano
+33,Operario,B,2,RB,M.Doka,2,6,5,6,4,6,4,4,6,6,Mikael Doka
+33,Operario,B,3,CB,J.Cuenu,3,5,5,6,4,6,4,4,6,5,Jose Cuenu
+33,Operario,B,4,CB,W.Klaus,4,5,4,6,4,6,4,4,6,5,William Klaus
+33,Operario,B,5,LB,Felicia.,6,6,5,6,4,7,4,4,7,6,Gabriel Feliciano
 33,Operario,B,6,DM,Trindade,5,6,6,5,6,5,6,6,5,6,Matheus Trindade
-33,Operario,B,7,AM,Boschil.,8,7,7,6,7,6,7,7,6,7,Gabriel Boschilia
-33,Operario,B,8,RW,A.Torres,7,7,6,5,6,5,5,6,5,6,Angel Torres
-33,Operario,B,9,AM,V.Diniz,10,6,6,5,6,6,7,6,6,7,Vinicius Diniz
-33,Operario,B,10,LW,Maxwell,11,7,7,6,7,5,6,7,6,6,Maxwell
-33,Operario,B,11,CF,Pablo,9,7,6,6,6,5,6,6,6,6,Pablo
+33,Operario,B,7,AM,Boschil.,8,7,7,7,9,6,7,7,6,7,Gabriel Boschilia
+33,Operario,B,8,RW,A.Torres,7,6,6,5,6,6,5,6,5,6,Angel Torres
+33,Operario,B,9,AM,V.Diniz,10,6,6,6,7,7,7,6,7,7,Vinicius Diniz
+33,Operario,B,10,LW,Maxwell,11,6,6,6,6,6,6,6,6,6,Maxwell
+33,Operario,B,11,CF,Pablo,9,6,5,6,6,6,6,6,6,5,Pablo
 33,Operario,B,12,GK,Talles,12,4,4,3,2,4,2,3,4,4,Talles
-33,Operario,B,13,CB,Joseph,13,5,5,6,3,6,4,4,6,6,Joseph
-33,Operario,B,14,RB,Maguinho,14,4,3,5,2,5,3,3,5,5,Maguinho
-33,Operario,B,15,DM,Raynan,15,6,5,5,5,5,6,6,5,6,Raynan
-33,Operario,B,16,CM,Zuluaga,16,6,6,5,6,6,6,6,5,6,Juan Zuluaga
-33,Operario,B,17,AM,Gege,17,5,5,5,5,5,6,5,5,6,Gege
-33,Operario,B,18,LW,Clinton,18,6,6,5,6,5,5,6,5,6,Clinton
-33,Operario,B,19,CF,R.Rodri.,19,7,6,5,6,5,5,6,5,6,Rodrigo Rodrigues
-33,Operario,B,20,CF,Mingotti,20,6,6,5,6,5,5,6,5,6,Vinicius Mingotti
+33,Operario,B,13,CB,Joseph,13,5,4,5,3,5,4,4,5,5,Joseph
+33,Operario,B,14,RB,Maguinho,14,3,3,4,2,4,3,3,4,4,Maguinho
+33,Operario,B,15,DM,Marlon,15,4,4,4,5,5,5,5,4,4,Marlon
+33,Operario,B,16,CM,Zuluaga,16,5,5,5,6,6,6,6,5,6,Juan Zuluaga
+33,Operario,B,17,AM,Gege,17,5,5,5,5,5,6,5,4,5,Gege
+33,Operario,B,18,AM,B.Perei.,18,5,5,4,5,5,5,5,5,6,Brenno Pereira
+33,Operario,B,19,CF,R.Rodri.,19,6,6,5,6,6,5,6,5,6,Rodrigo Rodrigues
+33,Operario,B,20,CF,Mingotti,20,6,6,5,6,6,5,6,6,6,Vinicius Mingotti
 34,Botafogo-SP,B,1,GK,V.Souza,1,4,4,4,2,4,2,3,4,4,Victor Souza
-34,Botafogo-SP,B,2,RB,Pedrinho,2,6,5,6,3,6,5,4,6,6,Pedrinho
-34,Botafogo-SP,B,3,CB,Alvarino,3,6,5,6,3,6,5,4,6,6,Alexis Alvarino
-34,Botafogo-SP,B,4,CB,Vilar,4,6,5,6,3,6,4,4,6,6,Vilar
-34,Botafogo-SP,B,5,LB,Reverson,6,6,5,6,3,6,4,4,6,6,Reverson
+34,Botafogo-SP,B,2,RB,Pedrinho,2,6,5,6,4,6,4,4,6,6,Pedrinho
+34,Botafogo-SP,B,3,CB,Alvarino,3,6,5,6,4,6,4,4,6,6,Alexis Alvarino
+34,Botafogo-SP,B,4,CB,Vilar,4,6,5,6,4,6,4,4,6,6,Vilar
+34,Botafogo-SP,B,5,LB,Reverson,6,6,5,6,4,6,4,4,5,6,Reverson
 34,Botafogo-SP,B,6,DM,M.Sales,5,6,6,5,6,6,6,6,5,6,Matheus Sales
-34,Botafogo-SP,B,7,CM,Morelli,8,7,7,6,6,6,7,7,6,7,Everton Morelli
+34,Botafogo-SP,B,7,CM,Morelli,8,7,7,6,8,7,7,7,7,7,Everton Morelli
 34,Botafogo-SP,B,8,RW,B.Jose,7,6,6,5,6,5,5,6,5,6,Bruno Jose
-34,Botafogo-SP,B,9,AM,R.Gava,10,6,6,5,6,6,6,6,5,6,Rafael Gava
-34,Botafogo-SP,B,10,LW,W.Santos,11,6,6,5,6,4,5,6,5,6,Wesley Santos
-34,Botafogo-SP,B,11,CF,Derek,9,7,6,5,6,5,5,6,5,6,Derek
+34,Botafogo-SP,B,9,AM,R.Gava,10,5,5,5,6,6,8,6,6,6,Rafael Gava
+34,Botafogo-SP,B,10,LW,W.Santos,11,6,6,5,6,5,5,6,5,6,Wesley Santos
+34,Botafogo-SP,B,11,CF,Hygor,9,6,6,6,8,6,6,6,6,5,Hygor
 34,Botafogo-SP,B,12,GK,Jordan,12,4,4,3,2,4,2,3,4,4,Jordan
-34,Botafogo-SP,B,13,CB,Wallace,13,6,5,6,3,6,4,4,6,6,Wallace
-34,Botafogo-SP,B,14,CB,Heron,14,6,5,6,3,6,4,4,6,6,Heron
-34,Botafogo-SP,B,15,RB,Inocenc.,15,6,5,6,3,6,4,4,6,6,Gabriel Inocencio
-34,Botafogo-SP,B,16,DM,Barreto,16,6,6,5,5,5,6,6,5,6,Gustavo Barreto
-34,Botafogo-SP,B,17,CM,Y.Felipe,17,5,5,4,5,5,6,5,5,6,Yuri Felipe
-34,Botafogo-SP,B,18,LW,Z.Hugo,18,6,6,5,6,4,5,6,5,6,Ze Hugo
-34,Botafogo-SP,B,19,RW,Jadson,19,6,6,5,6,4,5,6,5,5,Jadson
-34,Botafogo-SP,B,20,CF,Hygor,20,6,6,5,6,4,5,6,5,5,Hygor
+34,Botafogo-SP,B,13,CB,Wallace,13,5,5,6,4,6,4,4,7,5,Wallace
+34,Botafogo-SP,B,14,CB,Heron,14,6,5,6,4,6,4,4,6,6,Heron
+34,Botafogo-SP,B,15,RB,Inocenc.,15,5,4,6,4,6,4,4,5,5,Gabriel Inocencio
+34,Botafogo-SP,B,16,DM,Barreto,16,6,5,5,5,6,6,6,5,6,Gustavo Barreto
+34,Botafogo-SP,B,17,CM,Y.Felipe,17,5,5,4,5,5,5,5,5,6,Yuri Felipe
+34,Botafogo-SP,B,18,LW,Z.Hugo,18,6,6,5,6,5,5,6,5,6,Ze Hugo
+34,Botafogo-SP,B,19,RW,Jadson,19,6,6,5,5,5,5,6,5,5,Jadson
+34,Botafogo-SP,B,20,CF,Derek,20,6,6,5,6,6,5,6,6,6,Derek
 35,Athletic,B,1,GK,Glauco,1,4,4,4,2,4,2,3,4,4,Glauco
-35,Athletic,B,2,RB,D.Pele,2,6,5,6,3,6,4,4,6,6,Douglas Pele
-35,Athletic,B,3,CB,L.Belezi,3,7,6,7,4,7,5,5,7,7,Lucas Belezi
-35,Athletic,B,4,CB,Jhonath.,4,6,5,6,3,6,4,4,6,6,Jhonathan
-35,Athletic,B,5,LB,Enzo,6,6,5,6,3,6,4,4,6,6,Enzo
-35,Athletic,B,6,CM,K.Rodri.,8,7,6,6,6,6,7,6,6,7,Kauan Rodrigues
-35,Athletic,B,7,DM,Negrucci,5,7,6,6,6,6,7,6,6,7,Felipe Negrucci
-35,Athletic,B,8,CM,Jota,10,6,6,5,6,5,6,6,5,6,Jota
-35,Athletic,B,9,RW,Yarlen,7,7,7,6,7,5,6,7,6,6,Yarlen
-35,Athletic,B,10,CF,Tavares,9,7,7,6,7,5,6,7,6,6,Ronaldo Tavares
-35,Athletic,B,11,LW,D.Vera,11,7,7,6,6,5,6,6,6,6,Dixon Vera
-35,Athletic,B,12,GK,Batista,12,4,4,3,2,4,2,2,4,4,Tony Batista
-35,Athletic,B,13,CB,Sampaio,13,6,5,6,3,6,4,4,6,6,Philipe Sampaio
-35,Athletic,B,14,CB,F.Vieira,14,5,5,5,3,6,4,4,6,5,Felipe Vieira
-35,Athletic,B,15,CM,Cabezas,15,6,6,5,5,5,6,6,5,6,Gian Cabezas
-35,Athletic,B,16,CM,Y.Santos,16,6,6,5,5,5,6,6,5,6,Yago Santos
-35,Athletic,B,17,AM,Gustavi.,17,6,6,5,5,5,6,6,5,6,Gustavinho
-35,Athletic,B,18,AM,Assis,18,6,6,5,5,5,6,6,5,6,Assis
-35,Athletic,B,19,RW,Max,19,6,6,5,6,5,5,6,5,6,Max
-35,Athletic,B,20,CF,W.Aponza,20,6,6,5,6,4,5,6,5,6,Wilinton Aponza
-36,Cuiaba,B,1,GK,M.Carne,1,5,5,4,2,5,3,3,5,5,Marcelo Carne
-36,Cuiaba,B,2,RB,Claudin.,2,7,6,7,4,7,5,5,7,7,Claudinho
-36,Cuiaba,B,3,CB,J.Basso,3,6,6,6,4,7,5,5,7,6,Joao Basso
-36,Cuiaba,B,4,CB,V.Mendes,4,6,5,6,3,6,4,4,6,6,Vitor Mendes
-36,Cuiaba,B,5,LB,Lorenzo,6,7,6,7,4,7,5,5,7,7,Lorenzo
-36,Cuiaba,B,6,DM,C.Costa,5,6,6,5,6,6,6,6,6,7,Calebe Costa
+35,Athletic,B,2,RB,D.Pele,2,5,5,5,3,6,4,4,6,5,Douglas Pele
+35,Athletic,B,3,CB,L.Belezi,3,7,6,7,5,7,5,5,7,7,Lucas Belezi
+35,Athletic,B,4,CB,Jhonath.,4,6,5,6,4,6,4,4,6,6,Jhonathan
+35,Athletic,B,5,LB,Enzo,6,6,5,6,4,6,4,4,6,6,Enzo
+35,Athletic,B,6,CM,K.Rodri.,8,6,6,6,6,6,7,6,5,7,Kauan Rodrigues
+35,Athletic,B,7,DM,Negrucci,5,6,6,6,6,6,7,6,6,7,Felipe Negrucci
+35,Athletic,B,8,CM,Jota,10,6,6,5,6,6,6,6,5,6,Jota
+35,Athletic,B,9,RW,Yarlen,7,7,6,6,6,6,6,6,6,6,Yarlen
+35,Athletic,B,10,CF,Tavares,9,7,7,6,6,7,6,6,7,6,Ronaldo Tavares
+35,Athletic,B,11,LW,D.Vera,11,6,6,6,6,6,6,6,6,6,Dixon Vera
+35,Athletic,B,12,GK,Batista,12,3,4,3,2,4,2,2,4,4,Tony Batista
+35,Athletic,B,13,CB,Sampaio,13,5,4,6,4,6,4,4,6,5,Philipe Sampaio
+35,Athletic,B,14,CB,F.Vieira,14,5,4,5,3,5,4,4,5,5,Felipe Vieira
+35,Athletic,B,15,CM,Cabezas,15,6,5,5,5,5,6,6,5,6,Gian Cabezas
+35,Athletic,B,16,CM,Y.Santos,16,6,5,5,5,6,6,6,5,6,Yago Santos
+35,Athletic,B,17,AM,Gustavi.,17,6,5,5,5,5,6,6,4,6,Gustavinho
+35,Athletic,B,18,AM,Assis,18,6,5,5,5,5,6,6,5,6,Assis
+35,Athletic,B,19,RW,Max,19,6,6,5,6,6,5,6,6,6,Max
+35,Athletic,B,20,CF,W.Aponza,20,6,6,5,6,6,5,6,7,6,Wilinton Aponza
+36,Cuiaba,B,1,GK,M.Carne,1,4,5,4,2,5,3,3,5,5,Marcelo Carne
+36,Cuiaba,B,2,RB,Claudin.,2,7,6,7,5,7,5,5,7,7,Claudinho
+36,Cuiaba,B,3,CB,J.Basso,3,6,5,6,4,6,5,5,6,6,Joao Basso
+36,Cuiaba,B,4,CB,V.Mendes,4,6,5,6,4,6,4,4,6,6,Vitor Mendes
+36,Cuiaba,B,5,LB,Lorenzo,6,6,6,6,4,7,5,5,7,6,Lorenzo
+36,Cuiaba,B,6,DM,C.Costa,5,6,6,5,6,7,6,6,7,7,Calebe Costa
 36,Cuiaba,B,7,DM,Sandry,8,6,6,5,6,6,6,6,5,6,Sandry
-36,Cuiaba,B,8,LW,Cristty.,7,7,7,6,7,5,6,7,6,6,Kauan Cristtyan
-36,Cuiaba,B,9,AM,D.Miguel,10,6,6,5,6,6,6,6,5,6,David Miguel
+36,Cuiaba,B,8,LW,Cristty.,7,7,7,6,7,6,6,6,6,6,Kauan Cristtyan
+36,Cuiaba,B,9,AM,D.Miguel,10,6,6,5,6,6,6,6,6,6,David Miguel
 36,Cuiaba,B,10,LW,Eliel,11,6,6,5,6,5,5,6,5,6,Eliel
-36,Cuiaba,B,11,CF,Peixoto,9,7,6,5,6,5,5,6,5,6,Vinicius Peixoto
+36,Cuiaba,B,11,CF,Peixoto,9,6,6,5,6,6,5,6,5,6,Vinicius Peixoto
 36,Cuiaba,B,12,GK,L.Daniel,12,5,5,4,2,5,3,3,5,5,Luiz Daniel
-36,Cuiaba,B,13,CB,Vitao,13,6,5,6,3,6,4,4,6,6,Vitao
-36,Cuiaba,B,14,LB,Mancha,14,6,5,6,3,6,4,4,6,6,Mancha
-36,Cuiaba,B,15,LB,M.Henri.,15,6,5,6,3,6,4,4,6,6,Marcelo Henrique
-36,Cuiaba,B,16,RB,Railan,16,6,5,6,3,6,4,4,6,6,Railan
-36,Cuiaba,B,17,LB,Eric,17,5,5,5,3,6,4,4,6,5,Eric
-36,Cuiaba,B,18,DM,Weverson,18,5,5,4,5,5,6,5,5,6,Weverson
-36,Cuiaba,B,19,DM,L.Otavio,19,5,5,4,5,5,6,5,5,6,Luiz Otavio
-36,Cuiaba,B,20,CF,N.Cruz,20,6,6,5,5,4,5,5,5,5,Nathan Cruz
-37,Nautico,B,1,GK,Braganca,1,5,5,4,2,5,3,3,5,5,Renan Braganca
-37,Nautico,B,2,RB,Zeca,2,6,5,6,3,6,5,4,6,6,Zeca
-37,Nautico,B,3,CB,M.Silva,3,5,5,6,3,6,4,4,6,6,Mateus Silva
-37,Nautico,B,4,CB,J.Victor,4,5,4,5,3,5,4,4,5,5,Joao Victor
-37,Nautico,B,5,LB,Fernand.,6,5,4,6,3,6,4,4,6,6,Igor Fernandes
-37,Nautico,B,6,DM,Samuel,5,6,6,5,5,5,6,6,5,6,Samuel
-37,Nautico,B,7,DM,Wenders.,8,6,6,5,5,5,6,6,5,6,Wenderson
-37,Nautico,B,8,RW,B.Borasi,7,6,6,5,6,4,5,6,5,6,Benjamin Borasi
-37,Nautico,B,9,AM,J.Carlos,10,6,6,5,6,6,6,6,5,6,Jean Carlos
-37,Nautico,B,10,LW,Vinicius,11,6,6,5,6,5,5,6,5,6,Vinicius
-37,Nautico,B,11,CF,Maranhao,9,7,6,5,6,5,5,6,5,6,Kaua Maranhao
-37,Nautico,B,12,GK,Muriel,12,4,4,3,2,4,2,3,4,4,Muriel
-37,Nautico,B,13,CB,Y.Souto,13,5,4,5,3,5,4,4,5,5,Yan Souto
-37,Nautico,B,14,RB,Ribeiro,14,5,5,6,3,6,4,4,6,6,Matheus Ribeiro
-37,Nautico,B,15,DM,A.Lima,15,5,5,4,5,5,6,5,5,6,Andre Lima
+36,Cuiaba,B,13,CB,Vitao,13,6,5,6,4,6,4,4,6,6,Vitao
+36,Cuiaba,B,14,LB,Mancha,14,6,5,6,4,6,4,4,6,6,Mancha
+36,Cuiaba,B,15,LB,M.Henri.,15,6,5,6,4,6,4,4,6,6,Marcelo Henrique
+36,Cuiaba,B,16,RB,Railan,16,6,5,6,4,6,4,4,7,6,Railan
+36,Cuiaba,B,17,LB,Eric,17,5,4,5,3,5,4,4,5,5,Eric
+36,Cuiaba,B,18,DM,Weverson,18,5,5,4,5,6,5,5,6,6,Weverson
+36,Cuiaba,B,19,DM,L.Otavio,19,5,5,4,5,5,5,5,4,6,Luiz Otavio
+36,Cuiaba,B,20,CF,N.Cruz,20,6,5,4,5,5,4,5,4,5,Nathan Cruz
+37,Nautico,B,1,GK,Braganca,1,4,4,4,2,4,2,3,4,4,Renan Braganca
+37,Nautico,B,2,RB,Zeca,2,5,5,6,4,5,4,4,5,6,Zeca
+37,Nautico,B,3,CB,Y.Souto,3,6,5,6,4,6,4,4,6,6,Yan Souto
+37,Nautico,B,4,CB,M.Silva,4,5,4,5,3,6,4,4,6,5,Mateus Silva
+37,Nautico,B,5,LB,Fernand.,6,4,4,5,3,6,4,4,6,5,Igor Fernandes
+37,Nautico,B,6,DM,Samuel,5,6,6,5,6,6,6,6,6,6,Samuel
+37,Nautico,B,7,DM,Wenders.,8,6,5,5,5,5,6,6,5,6,Wenderson
+37,Nautico,B,8,RW,B.Borasi,7,6,6,5,6,5,5,6,4,5,Benjamin Borasi
+37,Nautico,B,9,AM,J.Carlos,10,5,5,5,6,6,6,6,5,6,Jean Carlos
+37,Nautico,B,10,LW,Vinicius,11,6,6,6,7,6,6,6,6,5,Vinicius
+37,Nautico,B,11,CF,Maranhao,9,6,6,5,6,6,5,6,6,6,Kaua Maranhao
+37,Nautico,B,12,GK,Muriel,12,3,4,3,2,4,2,3,4,4,Muriel
+37,Nautico,B,13,CB,Wanders.,13,5,4,5,3,5,4,4,5,5,Wanderson
+37,Nautico,B,14,RB,Ribeiro,14,5,4,5,3,6,4,4,6,5,Matheus Ribeiro
+37,Nautico,B,15,DM,A.Lima,15,5,5,4,5,5,5,5,5,6,Andre Lima
 37,Nautico,B,16,DM,Enzo,16,5,5,4,5,5,5,5,4,5,Enzo
-37,Nautico,B,17,LW,Paulinho,17,6,6,5,5,5,5,6,5,5,Paulinho
-37,Nautico,B,18,RW,Ronald,18,6,6,5,5,5,5,6,5,5,Ronald
-37,Nautico,B,19,CF,C.Dantas,19,6,6,5,6,5,5,6,5,6,Caio Dantas
-37,Nautico,B,20,CF,L.Claud.,20,6,6,5,6,4,5,6,5,6,Luiz Claudio
-38,Avai,B,1,GK,Otavio,1,5,5,4,2,5,3,3,5,5,Otavio
-38,Avai,B,2,RB,Wallison,2,6,5,6,3,6,4,4,6,6,Wallison
-38,Avai,B,3,CB,Reynaldo,3,5,5,5,3,6,4,4,6,5,Reynaldo
-38,Avai,B,4,CB,I.Santos,4,5,4,5,3,5,4,4,5,5,Iago Santos
-38,Avai,B,5,LB,Quaresma,6,6,5,6,3,6,4,4,6,6,Quaresma
-38,Avai,B,6,DM,Hudson,5,5,5,4,5,5,5,5,5,6,Hudson
-38,Avai,B,7,CM,Wenders.,8,6,6,5,6,5,6,6,5,6,Wenderson
-38,Avai,B,8,LW,L.Chu,7,7,7,6,7,5,6,7,6,6,Leo Chu
-38,Avai,B,9,AM,D.Penha,10,6,6,5,6,6,6,6,5,6,Daniel Penha
-38,Avai,B,10,LW,Andrade,11,6,6,5,6,4,5,6,5,6,Victor Andrade
-38,Avai,B,11,CF,F.Vizeu,9,6,6,5,6,4,5,6,5,6,Felipe Vizeu
-38,Avai,B,12,GK,T.Rodri.,12,4,4,3,2,4,2,3,4,4,Thiago Rodrigues
-38,Avai,B,13,CB,G.Aquino,13,5,5,5,3,6,4,4,6,5,Guilherme Aquino
-38,Avai,B,14,RB,G.Souza,14,5,4,5,3,5,4,4,5,5,Gabriel Souza
-38,Avai,B,15,CM,R.Piage,15,6,5,5,5,5,6,5,5,6,Romildo Del Piage
-38,Avai,B,16,CM,Hyan,16,5,5,4,5,5,6,5,5,6,Hyan
-38,Avai,B,17,AM,L.Henri.,17,6,5,5,5,5,6,5,5,6,Luiz Henrique
-38,Avai,B,18,AM,Denner,18,5,5,4,5,5,5,5,5,6,Denner
-38,Avai,B,19,LW,Gaspar,19,6,6,5,6,4,5,6,5,5,Gaspar
-38,Avai,B,20,CF,Gamalho,20,6,5,5,6,4,5,6,5,5,Leo Gamalho
-39,Londrina,B,1,GK,Kozlins.,1,5,5,4,2,5,3,3,5,5,Mauricio Kozlinski
-39,Londrina,B,2,RB,Dhomini.,2,6,5,6,3,6,4,4,6,6,Andre Dhominique
-39,Londrina,B,3,CB,Lacerda,3,6,5,6,3,6,4,4,6,6,Gabriel Lacerda
-39,Londrina,B,4,CB,Caio,4,5,5,5,3,6,4,4,6,5,Caio
-39,Londrina,B,5,LB,Kevyn,6,6,5,6,3,6,4,4,6,6,Kevyn
-39,Londrina,B,6,DM,Tavares,5,6,6,5,5,5,6,6,5,6,Joao Tavares
+37,Nautico,B,17,RW,Ronald,17,6,6,5,6,5,5,6,5,5,Ronald
+37,Nautico,B,18,SS,L.Rian,18,6,5,5,5,5,5,5,5,5,Lucas Rian
+37,Nautico,B,19,CF,C.Dantas,19,6,5,5,6,5,5,6,5,5,Caio Dantas
+37,Nautico,B,20,CF,L.Claud.,20,6,6,5,6,5,5,6,5,6,Luiz Claudio
+38,Avai,B,1,GK,Otavio,1,4,5,4,2,4,3,3,4,5,Otavio
+38,Avai,B,2,RB,Wallison,2,6,5,6,4,6,4,4,6,6,Wallison
+38,Avai,B,3,CB,Reynaldo,3,5,4,5,3,5,4,4,5,5,Reynaldo
+38,Avai,B,4,CB,G.Aquino,4,5,4,5,3,6,4,4,7,5,Guilherme Aquino
+38,Avai,B,5,LB,Quaresma,6,6,5,6,4,6,4,4,6,6,Quaresma
+38,Avai,B,6,CM,Wenders.,5,6,6,5,6,5,6,6,5,6,Wenderson
+38,Avai,B,7,CM,R.Piage,8,5,5,5,5,6,6,5,5,6,Romildo Del Piage
+38,Avai,B,8,LW,L.Chu,7,7,6,6,6,6,6,6,6,6,Leo Chu
+38,Avai,B,9,AM,D.Penha,10,6,6,6,7,5,6,6,5,7,Daniel Penha
+38,Avai,B,10,LW,Andrade,11,6,6,5,6,5,5,6,5,5,Victor Andrade
+38,Avai,B,11,CF,F.Vizeu,9,6,6,5,6,6,5,6,6,5,Felipe Vizeu
+38,Avai,B,12,GK,T.Rodri.,12,3,4,3,2,4,2,3,4,4,Thiago Rodrigues
+38,Avai,B,13,CB,I.Santos,13,5,4,5,3,5,4,4,5,5,Iago Santos
+38,Avai,B,14,LB,William,14,5,4,5,3,5,4,4,5,5,William
+38,Avai,B,15,DM,Hudson,15,5,5,4,5,5,5,5,4,5,Hudson
+38,Avai,B,16,CM,Hyan,16,5,5,4,5,5,5,5,5,6,Hyan
+38,Avai,B,17,AM,L.Henri.,17,5,5,5,5,5,6,5,5,6,Luiz Henrique
+38,Avai,B,18,LW,Gaspar,18,6,6,5,5,5,5,6,5,5,Gaspar
+38,Avai,B,19,RW,V.Barata,19,6,5,5,5,5,5,5,5,5,Vinicius Barata
+38,Avai,B,20,CF,Gamalho,20,4,3,5,5,6,5,6,6,4,Leo Gamalho
+39,Londrina,B,1,GK,Kozlins.,1,4,5,4,2,5,3,3,5,5,Mauricio Kozlinski
+39,Londrina,B,2,RB,Dhomini.,2,6,5,6,4,6,4,4,6,6,Andre Dhominique
+39,Londrina,B,3,CB,Lacerda,3,5,5,5,3,6,4,4,6,5,Gabriel Lacerda
+39,Londrina,B,4,CB,Caio,4,5,4,5,3,6,4,4,6,5,Caio
+39,Londrina,B,5,LB,Kevyn,6,5,5,5,3,6,4,4,6,5,Kevyn
+39,Londrina,B,6,DM,Tavares,5,6,6,5,6,6,6,6,6,6,Joao Tavares
 39,Londrina,B,7,CM,J.Vitor,8,6,6,5,6,6,6,6,6,7,Joao Vitor
 39,Londrina,B,8,RW,V.Mota,7,6,6,5,6,5,5,6,5,6,Vitinho Mota
 39,Londrina,B,9,AM,Thalis,10,6,6,5,6,6,6,6,5,6,Thalis
-39,Londrina,B,10,RW,P.Dyego,11,6,6,5,6,4,5,6,5,6,Pablo Dyego
-39,Londrina,B,11,CF,Gilberto,9,6,6,5,6,4,5,6,5,6,Gilberto
+39,Londrina,B,10,RW,P.Dyego,11,6,5,5,6,5,5,6,5,5,Pablo Dyego
+39,Londrina,B,11,CF,Gilberto,9,4,4,5,6,5,5,6,5,4,Gilberto
 39,Londrina,B,12,GK,Ribeiro,12,4,4,3,2,4,2,2,4,4,Luan Ribeiro
-39,Londrina,B,13,CB,Wallace,13,4,3,4,2,4,3,3,4,4,Wallace
-39,Londrina,B,14,RB,K.Leona.,14,6,5,6,3,6,4,4,6,6,Kaue Leonardo
-39,Londrina,B,15,RB,Weverton,15,6,5,6,3,6,4,4,6,6,Weverton
-39,Londrina,B,16,DM,Chumbin.,16,5,5,4,5,5,6,5,5,6,Chumbinho
-39,Londrina,B,17,CM,G.Meurer,17,6,6,5,5,5,6,6,5,6,Geovane Meurer
-39,Londrina,B,18,AM,Romarin.,18,5,5,4,5,5,5,5,5,6,Romarinho
-39,Londrina,B,19,SS,W.Bigode,19,6,5,5,6,4,5,6,5,5,Willian Bigode
+39,Londrina,B,13,CB,Wallace,13,2,2,4,2,4,3,3,4,3,Wallace
+39,Londrina,B,14,RB,K.Leona.,14,6,5,6,4,6,4,4,6,6,Kaue Leonardo
+39,Londrina,B,15,RB,Weverton,15,5,5,5,3,6,4,4,6,5,Weverton
+39,Londrina,B,16,DM,Chumbin.,16,5,5,4,5,6,5,5,6,6,Chumbinho
+39,Londrina,B,17,CM,G.Meurer,17,6,5,5,5,5,6,6,4,6,Geovane Meurer
+39,Londrina,B,18,AM,Romarin.,18,5,5,4,5,5,5,5,4,5,Romarinho
+39,Londrina,B,19,SS,W.Bigode,19,4,3,5,5,5,5,6,4,4,Willian Bigode
 39,Londrina,B,20,CF,Andrade,20,5,5,4,4,4,4,4,4,4,Joao Andrade
-40,America-MG,B,1,GK,Marcao,1,5,5,4,2,5,3,3,5,5,Marcao
+40,America-MG,B,1,GK,Marcao,1,4,4,4,2,4,2,3,4,4,Marcao
 40,America-MG,B,2,RB,V.Ricar.,2,5,4,5,3,5,4,4,5,5,Vitor Ricardo
-40,America-MG,B,3,CB,Barcelos,3,6,5,6,3,6,4,4,6,6,Rafa Barcelos
-40,America-MG,B,4,CB,Zulu,4,5,4,5,3,5,4,4,5,5,Zulu
-40,America-MG,B,5,LB,Ostchega,6,6,5,6,3,6,4,4,6,6,Tobias Ostchega
-40,America-MG,B,6,DM,V.Soares,5,6,6,5,5,5,6,6,5,6,Val Soares
-40,America-MG,B,7,CM,P.Favela,8,5,5,4,5,5,5,5,5,6,Pedro Favela
-40,America-MG,B,8,CM,Goncalv.,7,5,5,4,5,4,5,5,4,5,Otavio Goncalves
-40,America-MG,B,9,AM,Y.Rolim,10,5,5,4,5,5,5,5,5,6,Yann Rolim
-40,America-MG,B,10,CF,Mastria.,9,7,7,6,7,5,6,7,6,7,Gonzalo Mastriani
-40,America-MG,B,11,CF,Lucca,11,7,7,6,6,5,6,6,6,6,Lucca
-40,America-MG,B,12,GK,Cassio,12,4,4,3,2,4,2,2,4,4,Cassio
-40,America-MG,B,13,CB,Carlao,13,5,4,5,3,5,4,4,5,5,Carlao
-40,America-MG,B,14,CB,B.Bispo,14,5,4,5,3,5,4,4,5,5,Bruno Bispo
-40,America-MG,B,15,CB,Manoel,15,5,4,5,2,5,4,3,5,5,Manoel
+40,America-MG,B,3,CB,Barcelos,3,5,5,5,3,5,4,4,5,5,Rafa Barcelos
+40,America-MG,B,4,CB,Manoel,4,4,3,5,3,4,4,4,4,4,Manoel
+40,America-MG,B,5,LB,Ostchega,6,5,5,5,3,5,4,4,5,5,Tobias Ostchega
+40,America-MG,B,6,DM,V.Soares,5,6,5,5,5,5,6,6,5,6,Val Soares
+40,America-MG,B,7,CM,Goncalv.,8,5,5,4,5,5,5,5,4,5,Otavio Goncalves
+40,America-MG,B,8,CM,P.Favela,7,5,5,4,5,5,5,5,4,5,Pedro Favela
+40,America-MG,B,9,AM,Y.Rolim,10,5,5,4,5,5,5,5,4,5,Yann Rolim
+40,America-MG,B,10,CF,Mastria.,9,6,6,6,7,6,6,7,6,6,Gonzalo Mastriani
+40,America-MG,B,11,CF,Lucca,11,6,6,6,6,6,6,6,6,6,Lucca
+40,America-MG,B,12,GK,Cassio,12,4,4,3,2,4,2,2,3,4,Cassio
+40,America-MG,B,13,CB,Zulu,13,5,4,5,3,5,4,4,5,5,Zulu
+40,America-MG,B,14,CB,Carlao,14,5,4,5,3,5,4,4,5,5,Carlao
+40,America-MG,B,15,CB,B.Bispo,15,5,4,5,3,5,4,4,5,5,Bruno Bispo
 40,America-MG,B,16,RB,S.Alves,16,4,3,4,2,4,3,3,4,4,Samuel Alves
 40,America-MG,B,17,CM,Domingos,17,4,4,3,4,4,4,4,4,5,Gabriel Domingos
-40,America-MG,B,18,LW,P.Victor,18,6,6,5,6,4,5,6,5,6,Paulo Victor
-40,America-MG,B,19,RW,Dentinho,19,6,6,5,5,5,5,6,5,5,Dentinho
+40,America-MG,B,18,LW,P.Victor,18,6,6,5,6,5,5,6,5,5,Paulo Victor
+40,America-MG,B,19,RW,Dentinho,19,6,5,4,5,5,4,5,4,5,Dentinho
 40,America-MG,B,20,CF,M.Macola,20,5,5,4,4,4,4,4,4,4,Marcelo Macola
