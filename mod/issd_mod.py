@@ -150,6 +150,12 @@ def crowd_flag(rom):
         if rom[pc(a):pc(a)+4] != bytes.fromhex(old): raise SystemExit(f"crowd_flag: unexpected code at ${a:06X}")
         rom[pc(a):pc(a)+4] = b"\x22" + f[new].to_bytes(3, "little")
 
+def ad_boards(rom):
+    """Repaint every advertising board with DOX (code in boards/, needs numpy and Pillow)."""
+    sys.path.insert(0, str(H/"boards"))
+    import boards
+    return boards.apply(rom)
+
 def ips(a, b, force=()):
     out, i = bytearray(b"PATCH"), 0
     a = bytearray(a)
@@ -169,6 +175,7 @@ def build(base):
     squads(rom, g["stat_bonus"]); halves(rom, g["half_minutes"]); ai_level(rom, g.get("ai_level_boost", 0)); touched = kits(rom)
     if g.get("dox_intro"): dox_intro(rom)
     if g.get("crowd_flag"): crowd_flag(rom)
+    if g.get("ad_boards"): touched = set(touched) | ad_boards(rom)
     c = (CHECKSUM + sum(rom) - sum(base)) & 0xFFFF             # keep the header checksum right
     rom[0x7FDC:0x7FE0] = (c ^ 0xFFFF).to_bytes(2, "little") + c.to_bytes(2, "little")
     return bytes(rom), touched
