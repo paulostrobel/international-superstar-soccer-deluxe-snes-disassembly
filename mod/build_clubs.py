@@ -27,6 +27,7 @@ def build(base):
     if g.get("crowd_flag"): M.crowd_flag(rom)
     if g.get("ad_boards"): M.ad_boards(rom)
     clubs.squads(rom, M, {}); clubart.art(rom, M)
+    if g.get("scorer_view"): M.scorer_view(rom)                    # last: uses space the boards free up
     rom[0x7FDC:0x7FE0] = b"\xFF\xFF\0\0"; c = sum(rom) & 0xFFFF   # header checksum
     rom[0x7FDC:0x7FE0] = (c ^ 0xFFFF).to_bytes(2, "little")+c.to_bytes(2, "little")
     return bytes(rom)

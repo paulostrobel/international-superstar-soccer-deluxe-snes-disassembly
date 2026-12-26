@@ -156,6 +156,15 @@ def ad_boards(rom):
     import boards
     return boards.apply(rom)
 
+def scorer_view(rom):
+    """After a goal replay, show the shot again through the scorer's eyes (code in scorer_view/)."""
+    patch = {pc(int(a, 16)): bytes.fromhex(d) for a, d in json.loads((H/"scorer_view"/"scorer_view.json").read_text()).items()}
+    hooks = {pc(0x80B2BD): "22b5a8a4", pc(0x80B2C2): "2242ab8b"}
+    for o, d in patch.items():
+        old = bytes.fromhex(hooks[o]) if o in hooks else b"\xFF"*len(d)
+        if rom[o:o+len(d)] != old: raise SystemExit(f"scorer_view: unexpected contents at {o:06X}")
+    for o, d in patch.items(): rom[o:o+len(d)] = d
+
 def ips(a, b, force=()):
     out, i = bytearray(b"PATCH"), 0
     a = bytearray(a)
