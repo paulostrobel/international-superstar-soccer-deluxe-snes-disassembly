@@ -138,6 +138,18 @@ def dox_intro(rom):
     rom[o:o+len(code)] = code
     rom[h:h+4] = b"\x22" + DOX_AT.to_bytes(3, "little")
 
+FLAG_HOOKS = ((0x83B16F, "2298c283", "load"), (0x8B862A, "29ff000a", "block"))
+def crowd_flag(rom):
+    """Hang a big DOX flag in the crowd before every match (code in flag/crowd_flag.asm)."""
+    f = json.loads((H/"flag"/"crowd_flag.json").read_text())
+    for a, d in f["data"].items():
+        o, d = pc(int(a, 16)), bytes.fromhex(d)
+        if set(rom[o:o+len(d)]) != {0xFF}: raise SystemExit("crowd_flag: no free space at $"+a)
+        rom[o:o+len(d)] = d
+    for a, old, new in FLAG_HOOKS:
+        if rom[pc(a):pc(a)+4] != bytes.fromhex(old): raise SystemExit(f"crowd_flag: unexpected code at ${a:06X}")
+        rom[pc(a):pc(a)+4] = b"\x22" + f[new].to_bytes(3, "little")
+
 def ips(a, b, force=()):
     out, i = bytearray(b"PATCH"), 0
     a = bytearray(a)
@@ -156,6 +168,7 @@ def build(base):
     rom = bytearray(base); g = json.loads((H/"gameplay.json").read_text())
     squads(rom, g["stat_bonus"]); halves(rom, g["half_minutes"]); ai_level(rom, g.get("ai_level_boost", 0)); touched = kits(rom)
     if g.get("dox_intro"): dox_intro(rom)
+    if g.get("crowd_flag"): crowd_flag(rom)
     c = (CHECKSUM + sum(rom) - sum(base)) & 0xFFFF             # keep the header checksum right
     rom[0x7FDC:0x7FE0] = (c ^ 0xFFFF).to_bytes(2, "little") + c.to_bytes(2, "little")
     return bytes(rom), touched
