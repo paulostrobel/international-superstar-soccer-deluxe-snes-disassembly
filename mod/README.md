@@ -31,13 +31,13 @@ The ad boards need Python with `numpy` and `Pillow`. Edit the data files, then r
 
 Building from the clean ROM also gives a correct header checksum. The ready-made v0.5 patch leaves the checksum wrong, which emulators may warn about.
 
-## Club version: Série A and Série B 2026 (v0.7)
+## Club version: Série A and Série B 2026 (v0.8)
 
 `build_clubs.py` puts all 40 clubs of the 2026 Campeonato Brasileiro Série A and Série B into the "Futebol Brasileiro 96" hack, together with the half length, difficulty and DOX changes above. The two spare menu slots become "best of Série A" and "best of Série B".
 
     python3 mod/build_clubs.py <Futebol Brasileiro 96 ROM> -o out.sfc
 
-- `clubs.csv`: 800 players with ratings. Squads and base ratings come from [linha-de-fundo-brasileirao](https://github.com/pentecdw/linha-de-fundo-brasileirao) (Transfermarkt squads of 8 December 2026). The game leaves shirt numbers above 20 blank, so every squad is numbered 1 to 20 and most numbers are not the real ones.
+- `clubs.csv`: 800 players with ratings. Squads and base ratings come from [linha-de-fundo-brasileirao](https://github.com/pentecdw/linha-de-fundo-brasileirao) (Transfermarkt squads of 8 December 2026), updated in v0.8 with the transfers that Brazilian news sites had reported as done by 26 December 2026. Ratings of players signed from outside the 40 clubs are estimates. The game leaves shirt numbers above 20 blank, so every squad is numbered 1 to 20 and most numbers are not the real ones.
 - `club_formations.json`: starting formation of each club.
 - `clubs_look.py`: menu name, badge and kit colours of each club, and the colour groups that decide when the visiting side wears its away kit.
 - `clubs.py` and `clubart.py`: write all of this into the ROM.
