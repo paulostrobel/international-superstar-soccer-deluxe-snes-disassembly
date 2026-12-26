@@ -31,6 +31,21 @@ The ad boards need Python with `numpy` and `Pillow`. Edit the data files, then r
 
 Building from the clean ROM also gives a correct header checksum. The ready-made v0.5 patch leaves the checksum wrong, which emulators may warn about.
 
+## Club version: Série A and Série B 2026 (v0.7)
+
+`build_clubs.py` puts all 40 clubs of the 2026 Campeonato Brasileiro Série A and Série B into the "Futebol Brasileiro 96" hack, together with the half length, difficulty and DOX changes above. The two spare menu slots become "best of Série A" and "best of Série B".
+
+    python3 mod/build_clubs.py <Futebol Brasileiro 96 ROM> -o out.sfc
+
+- `clubs.csv`: 800 players with ratings. Squads and base ratings come from [linha-de-fundo-brasileirao](https://github.com/pentecdw/linha-de-fundo-brasileirao) (Transfermarkt squads of 8 December 2026). The game leaves shirt numbers above 20 blank, so every squad is numbered 1 to 20 and most numbers are not the real ones.
+- `club_formations.json`: starting formation of each club.
+- `clubs_look.py`: menu name, badge and kit colours of each club, and the colour groups that decide when the visiting side wears its away kit.
+- `clubs.py` and `clubart.py`: write all of this into the ROM.
+
+Tested in Snes9x: every club at home and away (names, badges and kits), all menu pages and game modes, and complete matches with extra time and shoot-outs. Skin and hair were not changed, and the texts of the "Escenario" mode still name older players.
+
+No ready-made patch is included, because it would contain game graphics.
+
 ## Testing status
 
 The mod's changes were tested in Snes9x on the Futebol Brasileiro 96 hack: the DOX opening, the crowd flag (all eight stadiums, and every mix of snow, clear and rain with day, dusk and night), the ad boards (long matches in all eight stadiums, the coin toss and the shoot-out), start-up, menus, names, kits, shirt numbers and a full match with 9-minute halves. The clean-ROM patch has **not** been run on a clean USA ROM yet.
