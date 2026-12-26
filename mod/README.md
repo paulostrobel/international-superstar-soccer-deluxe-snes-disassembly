@@ -1,10 +1,13 @@
-# ISS Deluxe 2026 mod (v0.3)
+# ISS Deluxe 2026 mod (v0.6)
 
 Updated squads, gameplay changes and new kits for International Superstar Soccer Deluxe (USA).
 
 - **Squads:** 36 national teams, 720 players (`squads.csv`).
 - **Gameplay:** +1 speed for outfield players, a 9-minute half option, and computer teams that play one level above the chosen one (`gameplay.json`).
 - **Kits:** home, away and goalkeeper colours for Brazil, Argentina, England, France, Germany and Spain (`kits.json`).
+- **DOX opening:** a big "DOX" flashing black and white for five seconds at power-on, before the first logo. Any button skips it. Set `dox_intro` to `false` in `gameplay.json` to leave it out; the code is in `dox/`.
+- **DOX crowd flag:** a big black "DOX" flag in the crowd of the scene before every match, in all eight stadiums. Set `crowd_flag` to `false` in `gameplay.json` to leave it out; the code is in `flag/`.
+- **DOX ad boards:** every advertising board is black with "DOX" in white: around the pitch in all eight stadiums, in the coin-toss scene and in the penalty shoot-out. Set `ad_boards` to `false` in `gameplay.json` to leave them out; the code is in `boards/`.
 
 ![Kits](kits-preview.png)
 
@@ -12,22 +15,24 @@ Updated squads, gameplay changes and new kits for International Superstar Soccer
 
 | Patch | Apply it to |
 |---|---|
-| `patches/iss-deluxe-2026-v0.3.ips` | Clean USA ROM, 2 MB, no header, MD5 `345ddedcd63412b9373dabb67c11fc05` |
+| `patches/iss-deluxe-2026-v0.5.ips` | Clean USA ROM, 2 MB, no header, MD5 `345ddedcd63412b9373dabb67c11fc05` |
 | `patches/futebol-brasileiro-96-test.ips` | The "Futebol Brasileiro 96" hack with its 512-byte header (test build) |
 
 The patches are not interchangeable. No ROM is included; use a dump of your own game.
 
+The ready-made patches are v0.5, without the ad boards. The boards are made by repainting the stadium graphics in your ROM, so a v0.6 patch would contain game graphics; build it yourself instead.
+
 ## Build it yourself
 
-Edit the data files, then run:
+The ad boards need Python with `numpy` and `Pillow`. Edit the data files, then run:
 
     python3 mod/issd_mod.py <clean USA ROM>            # writes mod/issd_mod.ips
     python3 mod/issd_mod.py <clean USA ROM> -o out.sfc # also writes a patched ROM
 
-Building from the clean ROM also gives a correct header checksum. The ready-made v0.3 patch leaves the checksum wrong, which emulators may warn about.
+Building from the clean ROM also gives a correct header checksum. The ready-made v0.5 patch leaves the checksum wrong, which emulators may warn about.
 
 ## Testing status
 
-The mod's changes were tested in Snes9x on the Futebol Brasileiro 96 hack: start-up, menus, names, kits, shirt numbers and a full match with 9-minute halves. The clean-ROM patch has **not** been run on a clean USA ROM yet.
+The mod's changes were tested in Snes9x on the Futebol Brasileiro 96 hack: the DOX opening, the crowd flag (all eight stadiums, and every mix of snow, clear and rain with day, dusk and night), the ad boards (long matches in all eight stadiums, the coin toss and the shoot-out), start-up, menus, names, kits, shirt numbers and a full match with 9-minute halves. The clean-ROM patch has **not** been run on a clean USA ROM yet.
 
 `issd.py` in the repo root is a cross-platform extract/build/patch tool for the disassembly itself. Run it without arguments for usage.
