@@ -95,6 +95,8 @@ CODE_8080A3:
 	LDA.w #!RAM_ISSD_Global_PaletteMirror
 	STA.b $42
 	JSL.l CODE_808217
+	LDA.w #!Define_ISSD_GameMode1ID_DOXLogoScreen
+	STA.b !RAM_ISSD_Global_CurrentGameMode1
 	CLI
 CODE_8080D4:
 	LDA.w #$0000
@@ -550,6 +552,7 @@ DATA_80846C:							; Info: Current game mode?
 	dw CODE_808584						; $07 - ???
 	dw CODE_80858B						; $08 - ???
 	dw CODE_80858C						; $09 - Intro cutscene
+	dw CODE_DOXLogoScreen				; $0A - DOX flash logo screen
 
 CODE_808480:
 	LDX.b $34
@@ -17070,7 +17073,191 @@ CODE_80F80B:
 	RTL
 
 	%FREE_BYTES($80F817, 17, $00)
-	%FREE_BYTES($80F828, 1896, $FF)
+
+org $80F828
+
+; ============================================================
+; Mode $0A: DOX Flash Logo Screen
+; Displays flashing "DOX" at startup before the Konami logo.
+; $34 = phase: 0=init_A, 1=init_B, 2+=flash
+; $36-$37 = 16-bit frame counter (word, DP-relative)
+; ============================================================
+
+CODE_DOXLogoScreen:
+	REP.b #$30
+	LDA.b $34
+	BEQ.b CODE_DOXPhaseA
+	DEC
+	BEQ.b CODE_DOXPhaseB
+	JMP.w CODE_DOXPhaseC
+
+; ============================================================
+; Phase A (frame 1): DMA tile data to VRAM + clear tilemap
+;   words 0-447. Spread across 2 frames to fit in VBlank.
+; ============================================================
+CODE_DOXPhaseA:
+	; VRAM increment mode: word-write, increment after hi-byte write
+	SEP.b #$20
+	LDA.b #$80
+	STA.w !REGISTER_VRAMAddressIncrementValue
+
+	; DMA channel 0: tile data from ROM → VRAM word $1000 (byte $2000)
+	LDA.b #$01						; 2-register alternating mode ($2118/$2119)
+	STA.w $4300
+	LDA.b #$18						; destination: $2118 (VRAM data lo)
+	STA.w $4301
+	REP.b #$20
+	LDA.w #DATA_DOX_Tiles
+	STA.w $4302						; source address lo+hi
+	SEP.b #$20
+	LDA.b #DATA_DOX_Tiles>>16		; source bank = $80
+	STA.w $4304
+	REP.b #$20
+	LDA.w #$0080					; transfer size: 128 bytes (4 tiles)
+	STA.w $4305
+	LDA.w #$1000
+	STA.w !REGISTER_VRAMAddressLo	; VRAM destination word $1000
+	SEP.b #$20
+	LDA.b #$01
+	STA.w !REGISTER_DMAEnable		; start DMA channel 0
+
+	; Clear tilemap words 0-447
+	REP.b #$20
+	STZ.w !REGISTER_VRAMAddressLo	; VRAM addr = word $0000 (tilemap base)
+	LDX.w #$01BF					; 448 iterations (count $1BF down to $0000)
+CODE_DOXClearLoopA:
+	STZ.w !REGISTER_WriteToVRAMPortLo	; write $0000 to current word, addr++
+	DEX
+	BPL.b CODE_DOXClearLoopA
+
+	INC.b $34						; advance to phase 1
+	RTL
+
+; ============================================================
+; Phase B (frame 2): Clear tilemap words 448-1023, place "DOX"
+;   tile entries, configure BG mode and palette.
+; ============================================================
+CODE_DOXPhaseB:
+	; Clear tilemap words 448-1023
+	REP.b #$20
+	LDA.w #$01C0
+	STA.w !REGISTER_VRAMAddressLo
+	LDX.w #$023F					; 576 iterations (count $23F down to $0000)
+CODE_DOXClearLoopB:
+	STZ.w !REGISTER_WriteToVRAMPortLo
+	DEX
+	BPL.b CODE_DOXClearLoopB
+
+	; Write "D" at tilemap position (col 13, row 13): word = 13*32+13 = $01AD
+	LDA.w #$01AD
+	STA.w !REGISTER_VRAMAddressLo
+	LDA.w #$0001					; tile index 1 = "D", palette 0
+	STA.w !REGISTER_WriteToVRAMPortLo
+
+	; Write "O" at (col 15, row 13): word = $01AF
+	LDA.w #$01AF
+	STA.w !REGISTER_VRAMAddressLo
+	LDA.w #$0002					; tile index 2 = "O"
+	STA.w !REGISTER_WriteToVRAMPortLo
+
+	; Write "X" at (col 17, row 13): word = $01B1
+	LDA.w #$01B1
+	STA.w !REGISTER_VRAMAddressLo
+	LDA.w #$0003					; tile index 3 = "X"
+	STA.w !REGISTER_WriteToVRAMPortLo
+
+	; Set palette color 1 = white ($7FFF) in palette mirror
+	LDA.w #$7FFF
+	STA.l !RAM_ISSD_Global_PaletteMirror+$02
+
+	; Trigger palette DMA on next NMI (set bit 15 of $40)
+	LDA.b $40
+	ORA.w #$8000
+	STA.b $40
+
+	; Configure RAM-mirrored BG registers (written to hardware next NMI via CODE_808232)
+	LDA.w #$0001					; BG mode 1, all 8x8 tiles
+	STA.w !RAM_ISSD_Global_BGModeAndTileSizeSetting
+	STZ.w !RAM_ISSD_Global_BG1AddressAndSize	; BG1 tilemap at word $0000, 32x32
+	LDA.w #$0001
+	STA.w !RAM_ISSD_Global_MainScreenLayers		; BG1 enabled on main screen
+	STZ.w !RAM_ISSD_Global_SubScreenLayers
+
+	; BG1 tile data at byte $2000 (not in RAM mirror, write directly)
+	SEP.b #$20
+	LDA.b #$01
+	STA.w !REGISTER_BG1And2TileDataDesignation
+
+	; Reset frame counter and advance to flash phase
+	REP.b #$20
+	STZ.w $0036
+	LDA.w #$0002
+	STA.b $34						; phase 2 = flash loop
+	RTL
+
+; ============================================================
+; Phase C (frames 3+): Flash "DOX", wait for timeout or input.
+; Flash: toggle palette color 1 between white and black every
+;        16 frames. Total duration: 240 frames (~4 s at 60fps).
+; ============================================================
+CODE_DOXPhaseC:
+	REP.b #$30
+	INC.b $36						; increment 16-bit frame counter at $0036
+	LDA.b $36
+	CMP.w #$00F0					; reached 240 frames?
+	BEQ.b CODE_DOXDone
+
+	AND.w #$000F					; is this a flash-toggle frame? (every 16)
+	BNE.b CODE_DOXInputChk
+
+	; Toggle color 1 between white ($7FFF) and black ($0000)
+	LDA.l !RAM_ISSD_Global_PaletteMirror+$02
+	EOR.w #$7FFF
+	STA.l !RAM_ISSD_Global_PaletteMirror+$02
+	LDA.b $40
+	ORA.w #$8000
+	STA.b $40						; queue palette DMA for next NMI
+
+CODE_DOXInputChk:
+	LDA.b !RAM_ISSD_Global_PressedButtonsLo
+	AND.w #$F0F0					; any face/shoulder button pressed
+	BEQ.b CODE_DOXReturn
+
+CODE_DOXDone:
+	; Restore full-white color 1 so Konami logo palette starts clean
+	REP.b #$20
+	LDA.w #$7FFF
+	STA.l !RAM_ISSD_Global_PaletteMirror+$02
+	LDA.b $40
+	ORA.w #$8000
+	STA.b $40
+
+	STZ.w $0036						; clear frame counter
+	STZ.b $34						; reset for Konami logo ($34 == 0 expected)
+	STZ.b !RAM_ISSD_Global_CurrentGameMode1		; mode $00 = Konami logo
+
+CODE_DOXReturn:
+	RTL
+
+; ============================================================
+; Tile graphics: 4 tiles × 32 bytes = 128 bytes total
+; Format: SNES 4bpp interleaved (bp0/bp1 rows 0-7, bp2/bp3 rows 0-7)
+; Loaded to VRAM word $1000 (byte $2000) by Phase A DMA.
+; BG12NBA = $01 → BG1 tiles at byte $2000.
+; ============================================================
+DATA_DOX_Tiles:
+	; Tile 0: blank (all zeros)
+	db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+	db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+	; Tile 1: "D" — bp0/bp1 interleaved rows 0-7, then bp2/bp3 all zero
+	db $7C,$00,$42,$00,$41,$00,$41,$00,$41,$00,$41,$00,$42,$00,$7C,$00
+	db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+	; Tile 2: "O"
+	db $3C,$00,$42,$00,$81,$00,$81,$00,$81,$00,$81,$00,$42,$00,$3C,$00
+	db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+	; Tile 3: "X"
+	db $81,$00,$42,$00,$24,$00,$18,$00,$18,$00,$24,$00,$42,$00,$81,$00
+	db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
 
 CODE_80FF90:
 	CLC
