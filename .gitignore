@@ -1,0 +1,8 @@
+# ROMs and build output must stay out of the repo
+*.sfc
+*.smc
+/build/
+/Global/
+/mod/issd_mod.ips
+/International_Superstar_Soccer_Deluxe/AsarScripts/AssetsExtracted.txt
+__pycache__/

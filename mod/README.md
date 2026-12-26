@@ -1,0 +1,33 @@
+# ISS Deluxe 2026 mod (v0.3)
+
+Updated squads, gameplay changes and new kits for International Superstar Soccer Deluxe (USA).
+
+- **Squads:** 36 national teams, 720 players (`squads.csv`).
+- **Gameplay:** +1 speed for outfield players, a 9-minute half option, and computer teams that play one level above the chosen one (`gameplay.json`).
+- **Kits:** home, away and goalkeeper colours for Brazil, Argentina, England, France, Germany and Spain (`kits.json`).
+
+![Kits](kits-preview.png)
+
+## Use a patch
+
+| Patch | Apply it to |
+|---|---|
+| `patches/iss-deluxe-2026-v0.3.ips` | Clean USA ROM, 2 MB, no header, MD5 `345ddedcd63412b9373dabb67c11fc05` |
+| `patches/futebol-brasileiro-96-test.ips` | The "Futebol Brasileiro 96" hack with its 512-byte header (test build) |
+
+The patches are not interchangeable. No ROM is included; use a dump of your own game.
+
+## Build it yourself
+
+Edit the data files, then run:
+
+    python3 mod/issd_mod.py <clean USA ROM>            # writes mod/issd_mod.ips
+    python3 mod/issd_mod.py <clean USA ROM> -o out.sfc # also writes a patched ROM
+
+Building from the clean ROM also gives a correct header checksum. The ready-made v0.3 patch leaves the checksum wrong, which emulators may warn about.
+
+## Testing status
+
+The mod's changes were tested in Snes9x on the Futebol Brasileiro 96 hack: start-up, menus, names, kits, shirt numbers and a full match with 9-minute halves. The clean-ROM patch has **not** been run on a clean USA ROM yet.
+
+`issd.py` in the repo root is a cross-platform extract/build/patch tool for the disassembly itself. Run it without arguments for usage.
