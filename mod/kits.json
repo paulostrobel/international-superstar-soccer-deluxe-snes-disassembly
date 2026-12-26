@@ -1,0 +1,9 @@
+{
+  "_help": "Each kit is [shirt, shorts, socks, number, optional stripe]. Colours are RRGGBB and the tool shades them. Number: white, blue, orange, black, red, gold, crimson or green. Delete a team to keep its original kit.",
+  "Brazil": {"home": ["FFDC00", "1C4CC8", "FFFFFF", "green"], "away": ["1838B0", "1838B0", "1838B0", "white"], "gk": "20B060"},
+  "Argentina": {"home": ["70BCF0", "FFFFFF", "FFFFFF", "black", "FFFFFF"], "away": ["303848", "282828", "282828", "white"], "gk": "38C048"},
+  "England": {"home": ["FFFFFF", "FFFFFF", "FFFFFF", "blue"], "away": ["E01828", "182850", "E01828", "white"], "gk": "F0D020"},
+  "France": {"home": ["2038A0", "FFFFFF", "D82030", "white"], "away": ["80D0B8", "80D0B8", "80D0B8", "blue"], "gk": "F0C020"},
+  "Germany": {"home": ["FFFFFF", "202020", "FFFFFF", "black"], "away": ["202C58", "30B0B0", "30B0B0", "white"], "gk": "F07828"},
+  "Spain": {"home": ["D81828", "1C2C60", "1C2C60", "gold"], "away": ["F8F0D8", "F8F0D8", "F8F0D8", "crimson"], "gk": "40C870"}
+}

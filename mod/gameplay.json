@@ -1,0 +1,6 @@
+{
+  "_help": "Edit and rebuild. Stat bonuses are added to every outfield player and capped at 9.",
+  "half_minutes": [3, 5, 9],
+  "ai_level_boost": 1,
+  "stat_bonus": {"speed": 1, "accel": 0, "power": 0, "accuracy": 0, "strength": 0, "jump": 0, "stamina": 0}
+}
