@@ -41,7 +41,6 @@ Building from the clean ROM also gives a correct header checksum. The ready-made
 - `club_formations.json`: starting formation of each club.
 - `clubs_look.py`: menu name, badge and kit colours of each club, and the colour groups that decide when the visiting side wears its away kit.
 - `clubs.py` and `clubart.py`: write all of this into the ROM.
-- `scorer_view/`: after the replay of a goal, the shot is shown again through the scorer's eyes, with only the goalkeeper, the ball and the goal. The ball goes in where it really crossed the line and the goalkeeper wears the right colours; the flight itself is simplified, and rain and snow are not shown. Any button skips it. Set `scorer_view` to `false` in `gameplay.json` to leave it out. `build.sh` rebuilds `scorer_view.json` with asar after a change to the code. Club version only.
 
 Tested in Snes9x: every club at home and away (names, badges and kits), all menu pages and game modes, and complete matches with extra time and shoot-outs. Skin and hair were not changed, and the texts of the "Escenario" mode still name older players.
 
