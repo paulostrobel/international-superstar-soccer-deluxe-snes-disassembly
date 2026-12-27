@@ -12,6 +12,7 @@ PlayerD:  skip 36           ; same, minus the place where the old formula looks
 LabelAt:  skip 36           ; small label in work RAM (bank $7F)
 Pages:    skip 61           ; team of every menu cell
 Rates:    skip 18           ; strength in matches between computer teams
+Clubs:    skip 18           ; men's team whose close-up pictures are used
 
 Names1:                     ; team 1 names to $7ED478
     LDX.w $0DA0
@@ -420,6 +421,20 @@ PageFirst:
     STZ.b $44
 .done
     RTL
+
+CloseUp:                    ; A = team: hair, skin and shirt of the close-ups (own goal, trophy)
+    CMP.w #!First
+    BCC .men
+    PHX
+    LSR
+    TAX
+    LDA.l Clubs-(!First/2),x
+    AND.w #$00FF
+    PLX
+.men
+    STA.b $18
+    STY.b $1A
+    RTL
 CodeEnd:
 
 org $83FA10
@@ -597,3 +612,11 @@ org $83F9BB                 ; passwords of the knock-out stages
     CMP.b #$7A
 org $83F9E1
     CMP.b #$7A
+org $8B9010
+    JSL CloseUp
+org $8B904A
+    JSL CloseUp
+org $8B9052
+    JSL CloseUp
+org $8B9078
+    JSL CloseUp

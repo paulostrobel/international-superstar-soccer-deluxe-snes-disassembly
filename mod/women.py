@@ -73,7 +73,7 @@ def players(rom, M, entry, free, w16, le):
     free(NAMES_AT, names)
     labels = [LABEL_RAM+list(BADGES).index(c)*64 if c in BADGES else m*64 for c, m in ORDER]
     cells = bytes(rom[pc(0x81DA3F):pc(0x81DA3F)+42])+bytes((FIRST+k)*2 for k in range(18))
-    free(TABLES_AT, b"".join(b"".join(map(le, w)) for w in (*words, labels))+cells+b"\xFF"+bytes(strengths(team, M.STATS)))
+    free(TABLES_AT, b"".join(b"".join(map(le, w)) for w in (*words, labels))+cells+b"\xFF"+bytes(strengths(team, M.STATS))+bytes(m*2 for _, m in ORDER))
     free(FIXTURES_AT, fixtures())
 
 def strengths(team, stats):

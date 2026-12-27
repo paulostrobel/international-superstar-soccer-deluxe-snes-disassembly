@@ -61,7 +61,7 @@ Women's teams can be picked in every mode. The team photo is the same drawing as
 - The men's championship and cup keep their 36 clubs and their format. The team menu passes over page 7 there, because those clubs do not take part.
 - Results between computer teams use the clubs' ratings in `women.csv`.
 
-Two older faults are fixed as well: the badges of the last ten men's slots (and of América-MG's women) were wrong in the group tables, and a password from a knock-out stage lost the women's teams.
+Older faults are fixed as well: the badges of the last ten men's slots (and of América-MG's women) were wrong in the group tables, a password from a knock-out stage lost the women's teams, and close-ups of women's teams had wrong skin and hair colours.
 
 Tested in Snes9x: all 18 teams in a match (names, numbers and kits), the men's clubs again, the edit screens, both short competitions, matches played to the shoot-out, a whole half season of the cup, the way through both halves to the special match, championships from the group stage to the final, and passwords of the league, the tournament, the championship and the cup.
 
