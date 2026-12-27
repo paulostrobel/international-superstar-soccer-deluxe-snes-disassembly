@@ -7,6 +7,7 @@
   "team_picture": true,
   "crowd_flag": true,
   "club_crowds": true,
+  "player_looks": true,
   "ad_boards": true,
   "stat_bonus": {"speed": 1, "accel": 0, "power": 0, "accuracy": 0, "strength": 0, "jump": 0, "stamina": 0}
 }

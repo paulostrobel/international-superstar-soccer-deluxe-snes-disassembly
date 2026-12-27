@@ -36,15 +36,15 @@ def squads(rom, M, bonus):
             raise SystemExit(f"{n}: needs 20 players numbered 1-20, once each")
         a = M.pc(FORMATION)+t*2; p = M.pc(0x8B0000 | int.from_bytes(rom[a:a+2], "little"))
         rom[p:p+31] = lay[lineups[n]]
-    best_of(rom, M, rows, lay)
-    return club
+    return best_of(rom, M, rows, lay)
 
 def name_block(rom, M, t):
     a = M.pc(NAME_PTR)+t*2
     return M.pc(0x870000 | int.from_bytes(rom[a:a+2], "little"))
 
 def best_of(rom, M, rows, lay):
-    """The last two menu slots: the best players of each division, copied from their clubs."""
+    """The last two menu slots: the best players of each division, copied from their clubs. Returns {(slot, player): (club, player)}."""
+    picks = {}
     want = ["GK", "RB", "CB", "CB", "LB", "CM", "DM", "AM", "RW", "CF", "LW", "GK", "CB", "LB", "DM", "CM", "AM", "RW", "LW", "CF"]
     numbers = [1, 2, 3, 4, 6, 8, 5, 10, 7, 9, 11]+list(range(12, 21))
     for t, div in ((40, "A"), (41, "B")):
@@ -53,9 +53,10 @@ def best_of(rom, M, rows, lay):
         for s, pos in enumerate(want):
             r = next(r for r in pool if r["pos"] == pos and r["name"] not in seen); seen.add(r["name"])
             c, k = int(r["menu_slot"])-1, int(r["slot"])-1
-            a = name_block(rom, M, c)+k*8; rom[names+s*8:names+s*8+8] = rom[a:a+8]
+            picks[t, s] = c, k; a = name_block(rom, M, c)+k*8; rom[names+s*8:names+s*8+8] = rom[a:a+8]
             rom[M.rec(t, s):M.rec(t, s)+7] = rom[M.rec(c, k):M.rec(c, k)+7]; rom[M.rec(t, s)+5] = numbers[s]-1
         a = M.pc(FORMATION)+t*2; p = M.pc(0x8B0000 | int.from_bytes(rom[a:a+2], "little")); rom[p:p+31] = lay["4-3-3"]
+    return picks
 
 def art(rom, M):
     import clubart

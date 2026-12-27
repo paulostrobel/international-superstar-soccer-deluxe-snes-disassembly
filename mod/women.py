@@ -1,7 +1,7 @@
 """Women's Série A1 2026: 18 more teams on three more menu pages of the Futebol Brasileiro 96 hack (code in women/women.asm)."""
 import csv, json
 from pathlib import Path
-import clubart, clubs
+import clubart, clubs, looks as player_looks
 import konami as Z
 from women_look import BADGES, KITS, ORDER, TITLE
 H = Path(__file__).parent
@@ -19,7 +19,7 @@ LIMITS = (0x85A5F3, 0x85A605, 0x85BEBE, 0x85BF1E, 0x85BFB7, 0x85D63F, 0x85D7D6, 
 AWAY_STEPS = (0x8BCFCC, 0x8BD024)
 FIXTURES_AT = 0x8CDF6A                                  # 17 rounds of 9 matches for the women's cup; women.asm reaches it from the men's fixtures
 
-def add(rom, M):
+def add(rom, M, own=None):
     pc = M.pc; w16 = lambda a: int.from_bytes(rom[pc(a):pc(a)+2], "little"); le = lambda v: (v & 0xFFFF).to_bytes(2, "little")
     def free(a, d):
         if set(rom[pc(a):pc(a)+len(d)]) - {255}: raise SystemExit("women: no free space at $%06X" % a)
@@ -47,8 +47,9 @@ def add(rom, M):
     for a in LIMITS:
         if rom[pc(a):pc(a)+3] != b"\xC9\x56\x00": raise SystemExit("women: unexpected program at $%06X" % a)
         rom[pc(a)+1] = TEAMS*2
-    players(rom, M, entry, free, w16, le)
+    records = players(rom, M, entry, free, w16, le)
     looks(rom, M, entry, free, w16, le, new)
+    if own: player_looks.women(rom, M, *own, new, records)
 
 def players(rom, M, entry, free, w16, le):
     pc = M.pc; cs = M.charset(); rows = list(csv.DictReader(open(H/"women.csv", newline=""))); lineups = json.loads((H/"women_formations.json").read_text())
@@ -75,6 +76,7 @@ def players(rom, M, entry, free, w16, le):
     cells = bytes(rom[pc(0x81DA3F):pc(0x81DA3F)+42])+bytes((FIRST+k)*2 for k in range(18))
     free(TABLES_AT, b"".join(b"".join(map(le, w)) for w in (*words, labels))+cells+b"\xFF"+bytes(strengths(team, M.STATS))+bytes(m*2 for _, m in ORDER))
     free(FIXTURES_AT, fixtures())
+    return at
 
 def strengths(team, stats):
     """Hidden strength (60-170, the men's scale) of each club in matches the computer only calculates: mean rating of its first eleven."""
