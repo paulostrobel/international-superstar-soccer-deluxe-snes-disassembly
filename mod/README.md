@@ -54,9 +54,16 @@ The same build adds the 18 clubs of the 2026 Campeonato Brasileiro Feminino Sér
 - `women_look.py`: menu order, plus badges and kits for Ferroviária and Mixto. The other clubs use the badge and kits of their men's team.
 - `women.py`: moves the game's team tables to free space and extends them from 43 to 61 entries. `women/women.asm` holds the added code; `women/build.sh` rebuilds `women.json` from it with asar.
 
-Women's teams can be picked in friendlies, penalties, training, the short league and the short tournament. The championship and the cup still offer the first 36 men's clubs only, as before. The team photo is the same drawing as for the men's teams.
+Women's teams can be picked in every mode. The team photo is the same drawing as for the men's teams.
 
-Tested in Snes9x: all 18 teams in a match (names, numbers and kits), the men's clubs again, the edit screens, both short competitions, a league password, and matches played to the shoot-out.
+- **Cup:** pick a women's team and the cup becomes an 18-team league of 17 rounds (each half of the season), instead of 36 teams and 35 rounds. The special match for the winner of both halves is against São Paulo, or against Corinthians if you play as São Paulo.
+- **Championship:** six groups of three, then the game's own knock-out of 16 (the top two of each group and the four best third places).
+- The men's championship and cup keep their 36 clubs and their format. The team menu passes over page 7 there, because those clubs do not take part.
+- Results between computer teams use the clubs' ratings in `women.csv`.
+
+Two older faults are fixed as well: the badges of the last ten men's slots (and of América-MG's women) were wrong in the group tables, and a password from a knock-out stage lost the women's teams.
+
+Tested in Snes9x: all 18 teams in a match (names, numbers and kits), the men's clubs again, the edit screens, both short competitions, matches played to the shoot-out, a whole half season of the cup, the way through both halves to the special match, championships from the group stage to the final, and passwords of the league, the tournament, the championship and the cup.
 
 ## Testing status
 
