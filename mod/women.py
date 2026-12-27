@@ -10,12 +10,14 @@ TABLES_AT = 0x998978                                    # name, player, differen
 ROOM = [(0xA2CECD, 1505), (0x9AEC08, 991), (0x9FDC66, 929)]   # unused space for the longer tables
 NAMES_AT, PLAYER_ROOM = 0xA2B4C5, [(0xA7891B, 13), (0xA79247, 5)]
 PALETTES_AT, BADGES_AT, LABEL_RAM, BADGE_RAM = 0x89FFAE, 0x86F6B9, 0x4000, 0x4080
+BADGE_LIST, LAST_TEN, LAST_BADGES = 0x80FB62, 32, [0x4200+i*192 for i in range(8)]+[0x3E80, 0x3F40]
 # every table with one entry per team: address -> bytes per team
 TABLES = {0x878138: 2, 0x8BEF48: 2, 0x82F59A: 2, 0x81E6C1: 2, 0x81E730: 4, 0x81E7D8: 2, 0x82827A: 2, 0x8282D0: 2, 0x828326: 2, 0x82837C: 2, 0x8283D2: 2,
           0x82842E: 1, 0x828459: 2, 0x82F829: 2, 0x82F89D: 2, 0x82F95F: 2, 0x82F9B3: 2, 0x82FA5F: 2, 0x82F61C: 2, 0x82F8F1: 1, 0x82F91B: 1, 0x82FA07: 1, 0x82FA35: 1, 0x82FAB3: 1}
 FORM, TITLES, LABEL, BADGE, BADGE_PAL, HOME, AWAY, PHOTO, GROUP, NUMBER, BADGE_POS = 0x8BEF48, 0x82F59A, 0x81E6C1, 0x81E730, 0x81E7D8, 0x82827A, 0x8282D0, 0x82FA5F, 0x82842E, 0x828459, 0x82F829
 LIMITS = (0x85A5F3, 0x85A605, 0x85BEBE, 0x85BF1E, 0x85BFB7, 0x85D63F, 0x85D7D6, 0x85D814, 0x85DC64, 0x85E922, 0x85E96F, 0x85EAAD, 0x86E485, 0xA4D2B1)
 AWAY_STEPS = (0x8BCFCC, 0x8BD024)
+FIXTURES_AT = 0x8CDF6A                                  # 17 rounds of 9 matches for the women's cup; women.asm reaches it from the men's fixtures
 
 def add(rom, M):
     pc = M.pc; w16 = lambda a: int.from_bytes(rom[pc(a):pc(a)+2], "little"); le = lambda v: (v & 0xFFFF).to_bytes(2, "little")
@@ -71,7 +73,23 @@ def players(rom, M, entry, free, w16, le):
     free(NAMES_AT, names)
     labels = [LABEL_RAM+list(BADGES).index(c)*64 if c in BADGES else m*64 for c, m in ORDER]
     cells = bytes(rom[pc(0x81DA3F):pc(0x81DA3F)+42])+bytes((FIRST+k)*2 for k in range(18))
-    free(TABLES_AT, b"".join(b"".join(map(le, w)) for w in (*words, labels))+cells+b"\xFF")
+    free(TABLES_AT, b"".join(b"".join(map(le, w)) for w in (*words, labels))+cells+b"\xFF"+bytes(strengths(team, M.STATS))+bytes(m*2 for _, m in ORDER))
+    free(FIXTURES_AT, fixtures())
+
+def strengths(team, stats):
+    """Hidden strength (60-170, the men's scale) of each club in matches the computer only calculates: mean rating of its first eleven."""
+    m = [sum(int(r[s]) for r in team[k] if int(r["slot"]) <= 11 for s in stats) for k in range(18)]
+    return [60+(v-min(m))*110//(max(m)-min(m)) for v in m]
+
+def fixtures():
+    """Everybody meets everybody once: 17 rounds, first and second team by turns."""
+    d = b""
+    for r in range(17):
+        ring = [(r+i) % 17 for i in range(17)]; pairs = [(17, ring[0])]+[(ring[i], ring[17-i]) for i in range(1, 9)]
+        for i, (a, b) in enumerate(pairs):
+            if (i or r) % 2: a, b = b, a
+            d += bytes(((FIRST+a)*2, (FIRST+b)*2))
+    return d
 
 def looks(rom, M, entry, free, w16, le, new):
     pc = M.pc; own = {c: k for k, (c, _) in enumerate(ORDER) if c in BADGES}
@@ -90,6 +108,14 @@ def looks(rom, M, entry, free, w16, le, new):
             d = clubart.smallest(b"".join(clubart.tile([r[i*8:i*8+8] for r in px[h*8:h*8+8]]) for i in range(3)))
             free(b, d); entry(BADGE, k, le(b), h*2); more += (0x7F0000+BADGE_RAM+n*192+h*96).to_bytes(3, "little")+b.to_bytes(3, "little"); b += len(d)
         entry(TITLES, k, le(clubart.EXTRA_TITLES[title]))
+    # group tables and match previews overwrite the badges of the last ten men's slots in work RAM: unpack a second copy out of their way
+    src = pc(BADGE_LIST)+LAST_TEN*12; copy = {}
+    for m in range(LAST_TEN, SPECIAL):
+        copy[m] = LAST_BADGES[m-LAST_TEN]
+        for h in (0, 1): more += (0x7F0000+copy[m]+h*96).to_bytes(3, "little")+bytes(rom[src+3:src+6]); src += 6
+        rom[pc(new[BADGE_POS])+m*2:pc(new[BADGE_POS])+m*2+2] = le(copy[m])
+    for k, (c, m) in enumerate(ORDER):
+        if c not in BADGES and m in copy: entry(BADGE_POS, k, le(copy[m]))
     o = pc(0x828F23)+42*6                               # the list goes on where the hack left its old, unused badge list
     if rom[o:o+4] != b"\xFF\xFF\x01\x00" and rom[o:o+3] != b"\xFF\xFF\xFF": raise SystemExit("women: unexpected label list")
     rom[o:o+len(more)+3] = more+b"\xFF\xFF\xFF"
