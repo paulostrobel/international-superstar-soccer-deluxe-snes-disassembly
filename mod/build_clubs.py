@@ -5,8 +5,8 @@
 import hashlib, json, sys
 from pathlib import Path
 H = Path(__file__).parent
-sys.path.insert(0, str(H))
-import clubart, clubs, issd_mod as M, women
+sys.path[:0] = [str(H), str(H/"opening")]
+import clubart, clubs, issd_mod as M, team, women
 HACK_MD5 = "61178475a7cbea2d257f25c22e66a911"                 # without the 512-byte header
 AI_LEVEL = 0x83C439                                             # LDX $1E54: loads the chosen difficulty
 HALF_TEXT, HALF_SHIFT = 0x87DE2F, 4                             # the hack keeps the half-length text 4 bytes earlier
@@ -28,6 +28,7 @@ def build(base):
     if g.get("ad_boards"): M.ad_boards(rom)
     clubs.squads(rom, M, {}); clubart.art(rom, M)
     if g.get("womens_teams"): women.add(rom, M)
+    if g.get("team_picture"): team.add(rom, M)
     rom[0x7FDC:0x7FE0] = b"\xFF\xFF\0\0"; c = sum(rom) & 0xFFFF   # header checksum
     rom[0x7FDC:0x7FE0] = (c ^ 0xFFFF).to_bytes(2, "little")+c.to_bytes(2, "little")
     return bytes(rom)
@@ -36,6 +37,6 @@ if __name__ == "__main__":
     base = Path(sys.argv[1]).read_bytes()
     if len(base) % 1024 == 512: base = base[512:]
     if hashlib.md5(base).hexdigest() != HACK_MD5: raise SystemExit("This is not the Futebol Brasileiro 96 ROM the club data was made for.")
-    new = build(base); p = M.ips(base, new); (H/"clubs.ips").write_bytes(p)
+    new = build(base); p = M.ips(base.ljust(len(new), b"\0"), new, [len(new)-1]); (H/"clubs.ips").write_bytes(p)
     print(f"clubs.ips: {len(p)} bytes")
     if "-o" in sys.argv: Path(sys.argv[sys.argv.index("-o")+1]).write_bytes(new)

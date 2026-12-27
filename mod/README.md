@@ -46,6 +46,14 @@ Tested in Snes9x: every club at home and away (names, badges and kits), all menu
 
 No ready-made patch is included, because it would contain game graphics.
 
+### Team picture in the opening (v0.12)
+
+After the DOX screen, Marta stands with Formiga, Cristiane, Kerolin and Lorena in the stadium of the game's own opening for about four seconds. Any button skips it. Set `team_picture` to `false` in `gameplay.json` to leave it out.
+
+- `opening/players.py`, `figures.py` and `make_team.py`: draw the players and turn them into SNES tiles. The drawings are original; Kerolin's number 21 is a placeholder. The stadium is taken from your ROM when you build.
+- `opening/team_screen.asm` and `build.sh`: the code that shows the picture (needs asar only to rebuild it). `team.py` puts everything into the ROM.
+- The 2 MB game has no room left, so this makes the ROM 4 MB. The original half of the game still runs as before.
+
 ### Women's teams (v0.11)
 
 The same build adds the 18 clubs of the 2026 Campeonato Brasileiro Feminino Série A1 on three more menu pages, after the men's clubs. Set `womens_teams` to `false` in `gameplay.json` to leave them out.
