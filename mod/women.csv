@@ -1,0 +1,361 @@
+order,club,slot,pos,name,number,speed,accel,power,accuracy,strength,stat6,dribble,jump,stamina,hair,skin,full_name,minutes,goals
+1,Sao Paulo,1,GK,Carlinha,1,7,7,6,4,7,5,6,7,7,0,1,Carlinha,2070,0
+1,Sao Paulo,2,RB,Calderan,2,8,7,8,6,8,6,6,8,8,0,0,Bruna Calderan,1391,3
+1,Sao Paulo,3,CB,Tayla,3,7,6,8,6,8,6,6,8,7,4,0,Tayla,1974,1
+1,Sao Paulo,4,CB,C.Gil,4,8,7,8,6,8,6,6,8,8,0,1,Carol Gil,1426,1
+1,Sao Paulo,5,LB,B.Menez.,6,8,7,8,6,7,6,6,8,8,0,0,Bia Menezes,1120,2
+1,Sao Paulo,6,DM,K.Alves,5,8,7,7,7,7,8,7,7,8,8,0,Karla Alves,1204,1
+1,Sao Paulo,7,CM,Aline,8,7,7,7,8,7,8,8,7,8,0,1,Aline Milene,1684,2
+1,Sao Paulo,8,CM,Robinha,7,7,7,7,8,7,8,8,7,8,0,0,Robinha,1601,2
+1,Sao Paulo,9,AM,Serrana,10,8,8,7,8,8,9,8,7,9,0,0,Duda Serrana,1730,5
+1,Sao Paulo,10,CF,Crivela.,9,8,8,8,9,8,8,8,8,8,12,1,Giovanna Crivelari,1646,7
+1,Sao Paulo,11,CF,Isa,11,9,9,8,9,8,8,8,8,8,0,1,Isabelle Guimaraes,1626,6
+1,Sao Paulo,12,GK,A.Beatr.,12,7,7,6,4,7,5,5,7,7,0,0,Anna Beatriz,0,0
+1,Sao Paulo,13,CB,R.Soares,13,7,7,7,5,8,6,6,8,8,0,0,Rafa Soares,1160,0
+1,Sao Paulo,14,CB,Clara,14,8,7,7,5,8,6,6,8,8,0,1,Ana Clara,681,0
+1,Sao Paulo,15,CM,Preinin.,15,7,7,6,7,7,7,7,7,8,3,0,Vanina Preininger,535,0
+1,Sao Paulo,16,CM,M.Perey.,16,7,7,6,7,7,7,7,6,8,0,0,Maricel Pereyra,405,0
+1,Sao Paulo,17,CM,V.Amaral,17,8,8,7,8,7,8,8,7,8,0,1,Vitoria Amaral,289,2
+1,Sao Paulo,18,CF,Mylena,18,8,8,8,9,8,7,8,7,8,4,0,Mylena Carioca,534,3
+1,Sao Paulo,19,CF,Gadu,19,8,8,7,8,7,7,8,7,7,0,0,Gadu,472,1
+1,Sao Paulo,20,CF,Vitorin.,20,8,8,7,7,7,7,7,7,7,0,1,Vitorinha,264,0
+2,Corinthians,1,GK,Nicole,1,7,7,6,4,7,5,5,7,7,0,1,Nicole Ramos,1530,0
+2,Corinthians,2,RB,G.Fernan,2,8,8,7,5,7,6,6,7,8,0,1,Gi Fernandes,1108,0
+2,Corinthians,3,CB,T.Ferre.,3,7,7,8,6,8,6,6,8,8,8,0,Thais Ferreira,1846,3
+2,Corinthians,4,CB,Erika,4,6,5,7,5,8,6,6,8,7,0,0,Erika,1040,1
+2,Corinthians,5,LB,Tamires,6,7,6,7,5,7,6,6,8,7,0,1,Tamires,1305,1
+2,Corinthians,6,CM,Zanotti,8,7,7,8,9,8,8,8,7,7,12,0,Gabi Zanotti,1758,7
+2,Corinthians,7,DM,D.Sampai,5,8,8,7,8,7,8,8,7,8,0,0,Duda Sampaio,1621,4
+2,Corinthians,8,CM,V.Albuq.,10,8,8,7,9,8,8,8,7,8,0,1,Victoria Albuquerque,1200,6
+2,Corinthians,9,RW,Jaque,7,9,9,8,9,7,7,8,7,8,0,0,Jaqueline Ribeiro,1280,6
+2,Corinthians,10,CF,Jhonson,9,9,9,8,9,8,8,8,8,9,3,0,Jhonson,1003,7
+2,Corinthians,11,LW,B.Aquino,11,9,9,7,8,7,7,8,7,8,0,1,Belen Aquino,1206,3
+2,Corinthians,12,GK,Lele,12,6,6,6,4,7,5,5,7,6,0,1,Lele,540,0
+2,Corinthians,13,CB,T.Regina,13,7,6,7,5,8,6,6,8,7,0,0,Thais Regina,900,0
+2,Corinthians,14,CB,Juliete,14,6,6,7,5,8,6,6,8,7,0,0,Juliete,799,1
+2,Corinthians,15,CM,And.Alve,15,7,7,7,8,7,8,8,7,8,4,1,Andressa Alves,937,4
+2,Corinthians,16,CM,Leticia,16,7,7,7,7,7,7,7,7,8,0,0,Leticia Monteiro,775,1
+2,Corinthians,17,CM,D.Rodri.,17,7,7,6,7,7,7,7,6,8,0,0,Dayana Rodriguez,535,0
+2,Corinthians,18,CM,A.Vitor.,18,7,7,6,7,7,7,7,6,8,8,1,Ana Vitoria,534,0
+2,Corinthians,19,CF,I.Fuso,19,8,8,7,8,7,7,8,7,8,0,0,Ivana Fuso,773,1
+2,Corinthians,20,CF,G.Roble.,20,8,8,7,9,7,7,8,7,8,0,0,Gisela Robledo,474,2
+3,Palmeiras,1,GK,K. Tapia,1,6,6,6,4,7,5,5,7,7,0,0,Kate Tapia,1350,0
+3,Palmeiras,2,RB,Palermo,2,8,7,7,5,7,6,6,7,7,0,1,Fernanda Palermo,750,1
+3,Palmeiras,3,CB,A.Guzman,3,8,7,7,5,8,6,6,8,8,12,1,Ana Guzman,1024,0
+3,Palmeiras,4,CB,P.Malda.,4,7,7,7,5,8,6,6,8,7,0,0,Patricia Maldaner,992,0
+3,Palmeiras,5,LB,Raissa,6,8,8,8,6,7,6,6,8,8,0,0,Raissa Bahia,1208,2
+3,Palmeiras,6,CM,Ingryd,8,7,7,6,7,7,7,7,6,8,3,1,Ingryd Lima,893,0
+3,Palmeiras,7,DM,Andress.,5,7,7,6,7,7,7,7,7,7,0,0,Andressinha,1061,0
+3,Palmeiras,8,CM,Brena,10,8,8,8,9,8,8,8,7,8,0,0,Brena,1052,7
+3,Palmeiras,9,RW,T.Maran.,7,9,9,8,9,7,7,8,7,8,0,1,Taina Maranhao,1559,6
+3,Palmeiras,10,CF,Zanerat.,9,8,8,8,9,8,8,8,8,8,4,0,Bia Zaneratto,1486,9
+3,Palmeiras,11,LW,E.Assis,11,9,8,7,7,7,7,7,7,7,0,0,Emily Assis,858,0
+3,Palmeiras,12,GK,Ravena,12,7,7,5,3,6,4,5,6,7,0,1,Ravena,180,0
+3,Palmeiras,13,CB,Poliana,13,6,6,7,5,8,6,6,8,7,0,1,Poliana,964,0
+3,Palmeiras,14,CB,Giovanna,14,7,6,7,5,7,6,6,8,7,0,0,Giovanna Campiolo,723,0
+3,Palmeiras,15,CM,L.Benit.,15,7,7,7,8,7,8,7,7,8,8,0,Lorena Benitez,823,2
+3,Palmeiras,16,CM,Rhayanna,16,7,6,6,7,7,7,7,6,7,0,1,Rhay Coutinho,731,0
+3,Palmeiras,17,CM,Duda,17,7,7,7,7,7,7,7,7,7,0,0,Duda Santos,549,1
+3,Palmeiras,18,CM,D.Marti.,18,6,6,6,7,7,7,7,6,7,12,0,Diany,210,0
+3,Palmeiras,19,CF,Glaucia,19,7,7,7,8,7,7,8,7,7,0,1,Glaucia,819,2
+3,Palmeiras,20,CF,G.Landa.,20,8,8,7,8,7,7,7,7,8,0,0,Greicy Landazury,348,1
+4,Ferroviaria,1,GK,Luciana,1,6,6,6,4,7,5,5,7,6,0,0,Luciana,1620,0
+4,Ferroviaria,2,RB,Kati,2,7,7,7,6,7,6,6,7,7,0,0,Kati,1228,3
+4,Ferroviaria,3,CB,Camila,3,7,6,7,5,8,6,6,8,7,3,1,Camila Soares,1710,0
+4,Ferroviaria,4,CB,Andressa,4,7,6,7,5,8,6,6,8,7,0,1,Andressa Rosa,1598,1
+4,Ferroviaria,5,LB,F.Dutra,6,8,7,7,5,7,5,5,7,7,0,0,Fatima Dutra,1019,0
+4,Ferroviaria,6,CM,Brenda,8,7,7,6,7,7,7,7,6,7,4,0,Brenda Pinheiro,780,0
+4,Ferroviaria,7,DM,Nicoly,5,7,7,6,7,7,7,7,6,7,0,1,Nicoly Aprigio,1126,0
+4,Ferroviaria,8,CM,Maressa,10,7,7,7,8,7,8,7,7,8,0,0,Maressa,1585,4
+4,Ferroviaria,9,RW,Sissi,7,8,8,7,7,6,7,7,7,7,0,0,Sissi,1024,1
+4,Ferroviaria,10,CF,D.Santos,9,8,8,7,8,7,7,7,7,7,8,1,Dos Santos,1200,2
+4,Ferroviaria,11,LW,Vendito,11,9,8,6,7,6,6,7,6,7,0,0,Natalia Vendito,1186,0
+4,Ferroviaria,12,GK,Amanda,12,6,6,5,3,6,4,5,6,6,0,0,Amanda Coimbra,90,0
+4,Ferroviaria,13,CB,Grazy,13,8,7,7,5,8,6,6,8,7,0,1,Grazy,1087,2
+4,Ferroviaria,14,CB,Monique,14,7,6,7,5,7,5,5,7,7,0,1,Monique,132,1
+4,Ferroviaria,15,CM,Micaelly,15,8,7,7,8,7,8,7,7,8,12,0,Micaelly,493,3
+4,Ferroviaria,16,CM,D.Benit.,16,7,7,6,6,6,7,6,6,7,0,0,Diana Benitez,136,0
+4,Ferroviaria,17,CF,M.Santos,17,8,7,7,8,7,7,7,7,7,0,1,Mariana Santos,768,2
+4,Ferroviaria,18,CF,Thaysla.,18,8,8,7,8,7,7,8,7,7,3,0,Thayslane,690,3
+4,Ferroviaria,19,CF,J.Beatr.,19,8,8,7,8,7,7,7,7,7,0,0,Julia Beatriz,575,2
+4,Ferroviaria,20,CF,P.Seteco,20,7,6,6,7,6,6,7,6,6,0,1,Patricia Seteco,309,0
+5,Flamengo,1,GK,V.Holzel,1,6,6,6,4,7,5,5,7,6,0,1,Vivi Holzel,1800,0
+5,Flamengo,2,RB,Monalisa,2,8,7,7,5,7,6,6,7,7,0,0,Monalisa Belem,1529,0
+5,Flamengo,3,CB,Nubia,3,8,7,7,6,8,6,6,8,8,4,0,Nubia,1729,3
+5,Flamengo,4,CB,Flavia,4,7,6,7,5,7,5,5,7,7,0,1,Flavia Mota,1193,0
+5,Flamengo,5,LB,Jucinara,6,7,6,7,6,7,6,6,7,7,0,1,Jucinara Paz,1771,3
+5,Flamengo,6,CM,Djeni,8,7,7,7,7,7,7,7,7,7,8,0,Djeni,1666,3
+5,Flamengo,7,DM,J.Ferre.,5,6,6,6,7,7,7,7,6,7,0,0,Ju Ferreira,1417,0
+5,Flamengo,8,CM,Mariana,10,8,8,7,8,7,7,7,7,8,0,1,Mariana Fernandes,1121,4
+5,Flamengo,9,RW,Cristia.,7,7,7,7,8,7,7,8,7,6,0,0,Cristiane,1612,5
+5,Flamengo,10,CF,Fernanda,9,7,7,7,8,7,7,8,7,7,12,0,Fernanda,1657,5
+5,Flamengo,11,LW,Laysa,11,9,9,7,8,7,7,7,7,7,0,1,Laysa,1063,3
+5,Flamengo,12,GK,Condore.,12,7,7,5,3,6,4,4,6,6,0,0,Condorelli,0,0
+5,Flamengo,13,CB,Layza,13,7,7,7,5,7,6,6,8,7,0,0,Layza,974,2
+5,Flamengo,14,CB,F.Simoes,14,6,5,7,6,8,6,6,8,6,0,1,Fabi Simoes,568,2
+5,Flamengo,15,CB,Maisa,15,7,6,6,4,7,5,5,7,7,3,1,Maisa Caverzan,177,0
+5,Flamengo,16,CM,Leticia,16,7,7,6,7,6,7,7,6,7,0,0,Leticia Oliveira,790,0
+5,Flamengo,17,CM,Kaylane,17,7,7,6,8,7,7,7,6,8,0,0,Kaylane Melo,638,2
+5,Flamengo,18,CM,Thaisa,18,6,6,6,6,6,7,7,6,6,4,1,Thaisa Moreno,434,0
+5,Flamengo,19,CF,Brendha,19,8,8,6,7,6,6,7,6,7,0,0,Brendha,129,0
+5,Flamengo,20,CF,M.Ferna.,20,8,7,6,7,6,6,7,6,7,0,0,Maria Fernanda,119,0
+6,Bahia,1,GK,Yanne,1,7,7,6,4,7,5,5,7,7,0,0,Yanne Lopes,1890,0
+6,Bahia,2,RB,R.Deveza,2,7,6,6,4,6,5,5,7,7,0,1,Rute Deveza,358,0
+6,Bahia,3,CB,M.Santos,3,7,6,7,5,7,5,5,7,7,8,0,Mila Santos,1325,0
+6,Bahia,4,CB,Aila,4,7,6,7,5,7,5,5,7,7,0,0,Aila Santana,984,1
+6,Bahia,5,LB,N. Nalon,6,8,7,7,5,7,5,5,7,7,0,1,Natalie Nalon,381,1
+6,Bahia,6,CM,A. Gomez,8,7,7,6,7,7,7,7,6,8,12,1,Angela Gomez,1536,1
+6,Bahia,7,DM,Tchula,5,7,7,6,7,7,7,7,6,7,0,0,Tchula,1706,0
+6,Bahia,8,CM,Raquel,10,8,8,7,8,7,8,8,7,8,0,0,Raquel,1795,8
+6,Bahia,9,RW,W. Rosa,7,9,9,7,8,7,7,8,7,8,0,1,Wendy Rosa,1508,5
+6,Bahia,10,CF,Cassia,9,7,7,7,8,7,7,8,7,7,3,0,Cassia,1890,5
+6,Bahia,11,LW,Roquel.,11,8,8,7,8,7,7,7,7,7,0,0,Roqueline,1528,3
+6,Bahia,12,GK,M.Helena,12,7,7,5,3,6,4,4,6,6,0,1,Maysa Helena,0,0
+6,Bahia,13,CB,I.Ferna.,13,6,5,6,4,7,5,5,7,6,0,0,Isa Fernandes,331,0
+6,Bahia,14,CB,A.Julia,14,7,6,6,4,7,5,5,7,7,0,0,Ana Julia,125,0
+6,Bahia,15,CM,C.Marti.,15,7,7,6,7,7,7,7,6,8,4,1,Carol Martins,1147,1
+6,Bahia,16,CM,Suelen,16,7,7,6,7,6,7,7,6,7,0,1,Suelen Silva,993,0
+6,Bahia,17,CF,Dan,17,7,7,7,7,7,6,7,6,7,0,0,Dan Nunes,1384,1
+6,Bahia,18,CF,T.Sena,18,7,7,6,7,6,6,7,6,6,8,0,Taty Sena,397,0
+6,Bahia,19,CF,Gica,19,8,7,7,7,7,6,7,6,7,0,1,Gica,354,1
+6,Bahia,20,CF,Dani,20,7,7,7,9,7,7,8,7,7,0,0,Dany Silva,345,3
+7,Cruzeiro,1,GK,Claudia,1,7,7,5,3,6,4,5,6,7,0,0,Claudia Oliveira,1080,0
+7,Cruzeiro,2,RB,Gisseli,2,8,7,7,5,7,6,6,7,7,0,0,Gisseli,1547,2
+7,Cruzeiro,3,CB,Calhau,3,7,6,7,5,7,5,5,7,7,12,1,Vitoria Calhau,1333,0
+7,Cruzeiro,4,CB,Paloma,4,7,6,7,5,7,5,5,7,7,0,0,Paloma Maciel,947,1
+7,Cruzeiro,5,LB,Tainara,6,7,7,7,5,7,5,5,7,7,0,0,Tainara,816,1
+7,Cruzeiro,6,CM,Capelin.,8,7,7,6,7,7,7,7,6,8,3,1,Isabela Capelinha,1371,1
+7,Cruzeiro,7,DM,L.Bedoya,5,6,6,6,6,6,7,7,6,7,0,1,Lorena Bedoya,664,0
+7,Cruzeiro,8,CM,Pri Back,10,6,6,6,7,7,7,7,6,7,0,0,Pri Back,781,1
+7,Cruzeiro,9,RW,Byanca,7,8,8,7,8,7,7,8,7,7,0,0,Byanca Brasil,1236,5
+7,Cruzeiro,10,CF,Marilia,9,9,9,8,9,8,8,8,8,8,4,1,Marilia Furiel,1379,11
+7,Cruzeiro,11,LW,L.Ferre.,11,9,8,7,8,7,7,7,7,7,0,0,Leticia Ferreira,979,3
+7,Cruzeiro,12,GK,C.Rodri.,12,6,6,5,3,6,4,5,6,6,0,0,Camila Rodrigues,630,0
+7,Cruzeiro,13,CB,L.Alves,13,7,6,7,5,7,5,5,7,7,0,1,Leticia Alves,584,0
+7,Cruzeiro,14,CB,Y.Gimen.,14,6,5,6,4,7,5,5,7,6,0,0,Yenifer Gimenez,503,0
+7,Cruzeiro,15,CM,G.Soares,15,7,6,6,7,7,7,7,6,7,8,0,Gaby Soares,635,2
+7,Cruzeiro,16,CM,R.Levis,16,7,7,6,7,7,7,7,6,8,0,1,Rafa Levis,446,1
+7,Cruzeiro,17,CM,A.Flavia,17,7,7,6,6,6,7,6,6,7,0,1,Ana Flavia,405,0
+7,Cruzeiro,18,CF,Vaness.,18,7,7,6,7,6,6,7,6,7,12,0,Vanessinha,826,0
+7,Cruzeiro,19,CF,Ravenna,19,8,8,7,7,7,6,7,6,7,0,0,Ravenna,508,1
+7,Cruzeiro,20,CF,M.Ferre.,20,8,7,6,7,6,6,7,6,7,0,1,Milena,496,0
+8,Gremio,1,GK,Raissa,1,5,5,5,3,6,4,5,6,6,0,1,Raissa Tayna,770,0
+8,Gremio,2,RB,Allyne,2,8,7,7,5,7,5,5,7,7,0,0,Allyne,1104,2
+8,Gremio,3,CB,M.Rodri.,3,7,6,7,5,8,6,6,8,7,3,0,Mayerli Rodriguez,1590,2
+8,Gremio,4,CB,M. Ramos,4,7,6,7,5,7,5,5,7,7,0,1,Monica Ramos,1504,1
+8,Gremio,5,LB,D.Barao,6,7,7,7,5,7,5,5,7,7,0,0,Dani Barao,1478,0
+8,Gremio,6,DM,R.Marqu.,5,6,6,6,7,6,7,7,6,7,4,0,Rafa Marques,1130,0
+8,Gremio,7,CM,Leidiane,8,7,7,6,7,7,7,7,6,7,0,1,Leidiane,1254,2
+8,Gremio,8,AM,Brenda,10,7,7,7,8,7,8,8,6,8,0,1,Brenda Woch,598,3
+8,Gremio,9,CM,Giovani.,7,7,7,6,7,7,7,7,6,8,0,0,Giovaninha,1537,3
+8,Gremio,10,CM,Pini,11,6,6,7,8,7,7,7,7,7,8,0,Camila Pini,1479,4
+8,Gremio,11,CF,Gisele,9,8,8,6,7,7,6,7,6,7,0,1,Gisele Silva,1225,1
+8,Gremio,12,GK,Sol,12,6,6,5,3,6,4,5,6,6,0,0,Sol,682,0
+8,Gremio,13,CB,D.Silva,13,6,5,7,5,7,5,5,7,6,0,0,Day Silva,1054,1
+8,Gremio,14,CB,C.Arrie.,14,7,6,6,4,7,5,5,7,7,0,1,Camila Arrieta,635,0
+8,Gremio,15,CB,Brito,15,7,6,6,4,7,5,5,7,7,12,0,Brito,466,0
+8,Gremio,16,CM,Iara,16,7,7,6,7,6,7,7,6,7,0,0,Iara,500,1
+8,Gremio,17,CM,D.Monto.,17,6,5,6,6,6,7,6,6,6,0,1,Daniela Montoya,408,0
+8,Gremio,18,CM,Amanda,18,6,6,6,6,6,7,6,6,6,3,1,Amanda Brunner,238,0
+8,Gremio,19,CF,Y.Rodri.,19,7,7,6,7,6,6,7,6,7,0,0,Yami Rodriguez,216,1
+8,Gremio,20,CF,Maria,20,7,6,6,6,6,6,7,6,6,0,0,Maria Dias,154,0
+9,Internacional,1,GK,Barbieri,1,7,7,5,3,6,4,5,6,7,0,0,Gabi Barbieri,1530,0
+9,Internacional,2,RB,Paulinha,2,6,5,7,5,6,5,5,7,6,0,1,Paulinha,682,0
+9,Internacional,3,CB,Sorriso,3,7,6,7,5,7,5,5,7,7,4,0,Sorriso,1440,1
+9,Internacional,4,CB,Debora,4,7,6,7,6,8,6,6,8,7,0,0,Debora,1333,4
+9,Internacional,5,LB,B.Marti.,6,8,7,7,5,6,5,5,7,7,0,1,Bianca Martins,834,0
+9,Internacional,6,CM,P.Llanos,8,6,6,6,6,6,7,7,6,7,8,0,Paty Llanos,918,0
+9,Internacional,7,DM,Lele,5,6,6,6,7,7,7,7,6,7,0,0,Lele,1264,0
+9,Internacional,8,CM,Myka,10,7,7,6,6,6,7,6,6,7,0,1,Myka,468,0
+9,Internacional,9,RW,S.Jaimes,7,8,7,7,8,7,7,8,7,7,0,1,Sole Jaimes,1207,5
+9,Internacional,10,CF,Cantuar.,9,8,8,7,8,7,7,8,7,7,12,0,Valeria Cantuario,1490,5
+9,Internacional,11,LW,Darlene,11,8,7,7,8,7,7,8,7,7,0,0,Darlene Reguera,1177,5
+9,Internacional,12,GK,Barbara,12,5,5,5,3,6,4,4,6,5,0,1,Barbara,0,0
+9,Internacional,13,CB,Eskerdi.,13,6,6,6,4,7,5,5,7,6,0,0,Eskerdinha,246,0
+9,Internacional,14,CB,Alice,14,7,6,6,4,7,5,5,7,7,0,0,Alice Santos,55,0
+9,Internacional,15,CM,Jordana,15,6,6,6,6,6,7,6,6,7,3,1,Jordana,442,0
+9,Internacional,16,CM,J.Bianc.,16,6,6,6,6,6,7,6,6,7,0,0,Julia Bianchi,349,0
+9,Internacional,17,CF,Aninha,17,8,8,6,7,7,6,7,6,7,0,0,Aninha Regio,1009,1
+9,Internacional,18,CF,Soll,18,7,7,6,7,6,6,7,6,7,4,1,Soll,926,0
+9,Internacional,19,CF,Catyell.,19,7,7,6,7,6,6,7,6,6,0,1,Caty,516,0
+9,Internacional,20,CF,P.Perei.,20,7,7,6,7,6,6,7,6,7,0,0,Paola,298,0
+10,Bragantino,1,GK,Thalya,1,6,6,5,3,6,4,5,6,6,0,0,Thalya Nobre,810,0
+10,Bragantino,2,RB,J.Soares,2,7,6,7,5,7,5,5,7,6,0,0,Jessica Soares,1034,1
+10,Bragantino,3,CB,Gessica,3,6,6,7,6,8,6,6,8,7,8,1,Gessica,1347,4
+10,Bragantino,4,CB,Catarina,4,7,6,7,5,7,5,5,7,7,0,0,Catarina,1136,1
+10,Bragantino,5,LB,Tamires,6,8,7,7,5,7,5,5,7,7,0,0,Tamires,1067,0
+10,Bragantino,6,DM,Marzia,5,7,7,6,7,6,7,7,6,7,12,1,Marzia,1193,0
+10,Bragantino,7,CM,Camila,8,7,6,6,7,7,7,7,6,7,0,0,Camila Ambrozio,1404,1
+10,Bragantino,8,CM,A.Carla,7,7,6,7,8,7,7,7,6,7,0,0,Ana Carla,810,3
+10,Bragantino,9,AM,R.Minei.,10,7,7,7,8,7,8,8,7,8,0,1,Rafa Mineira,1368,7
+10,Bragantino,10,CF,Miria,9,8,8,7,8,7,7,7,7,7,3,1,Miria Santos,1493,4
+10,Bragantino,11,CF,Lurdinha,11,8,7,7,7,7,6,7,6,7,0,0,Lurdinha,1197,2
+10,Bragantino,12,GK,Leticia,12,6,6,5,3,6,4,4,6,6,0,0,Leticia Rodrigues,540,0
+10,Bragantino,13,CB,C.Tavar.,13,6,5,7,5,7,5,5,7,6,0,1,Carol Tavares,929,0
+10,Bragantino,14,CB,Ilana,14,6,5,6,4,7,5,5,7,6,0,0,Ilana Mendonca,316,0
+10,Bragantino,15,CM,D.Rodri.,15,7,7,7,8,7,7,7,6,8,4,0,Duda Rodrigues,679,3
+10,Bragantino,16,CM,Valverde,16,7,7,6,6,6,7,6,6,7,0,1,Laura Valverde,338,0
+10,Bragantino,17,CM,K.Bermu.,17,7,7,6,7,6,7,7,6,7,0,0,Karol Bermudez,268,1
+10,Bragantino,18,CF,Mylena,18,7,7,6,7,6,6,7,6,7,8,0,Mylena Pedroso,778,0
+10,Bragantino,19,CF,DelTrecc,19,8,8,8,9,7,7,8,7,8,0,1,Martina Del Trecco,736,5
+10,Bragantino,20,CF,Ester,20,7,7,6,6,6,6,7,6,7,0,1,Ester,146,0
+11,Fluminense,1,GK,Kemelli,1,6,6,5,3,6,4,5,6,7,0,1,Kemelli Trugilho,1530,0
+11,Fluminense,2,RB,N.Rodri.,2,7,6,6,4,6,5,5,7,6,0,0,Nath Rodrigues,723,0
+11,Fluminense,3,CB,Cotrim,3,7,6,7,5,7,5,5,7,7,12,0,Bruna Cotrim,1528,1
+11,Fluminense,4,CB,Anny,4,6,6,7,5,7,5,5,7,7,0,1,Anny,1203,0
+11,Fluminense,5,LB,Debora,6,7,6,7,5,7,5,5,7,6,0,0,Sorriso,1068,0
+11,Fluminense,6,CM,Karina,8,6,6,6,6,6,7,7,6,7,3,0,Karina Silva,959,0
+11,Fluminense,7,DM,Driely,5,6,6,6,7,6,7,7,6,6,0,1,Driely,1120,0
+11,Fluminense,8,CM,Louvain,10,7,7,6,6,6,7,6,6,7,0,0,Louvain,362,0
+11,Fluminense,9,RW,Keke,7,8,8,7,7,6,7,7,7,7,0,0,Keke,1520,2
+11,Fluminense,10,CF,Raquel,9,7,7,7,8,7,7,7,7,7,4,1,Raquel Fernandes,1361,3
+11,Fluminense,11,LW,Kamilla,11,8,7,6,7,6,6,7,6,6,0,1,Kamilla Morais,1251,0
+11,Fluminense,12,GK,Leticia,12,5,5,5,3,6,4,4,6,6,0,0,Leticia Bussatto,0,0
+11,Fluminense,13,CB,Gislaine,13,6,5,7,5,7,5,5,7,6,0,0,Gislaine,465,1
+11,Fluminense,14,CB,Tata,14,6,5,6,4,7,5,5,7,6,0,1,Tata,19,0
+11,Fluminense,15,CM,Claudin.,15,6,6,5,6,6,6,6,6,7,8,0,Claudinha,229,0
+11,Fluminense,16,CM,Adrielly,16,7,7,5,6,6,6,6,6,7,0,0,Adrielly Bruna,42,0
+11,Fluminense,17,CF,Sochor,17,7,7,7,8,7,7,8,7,7,0,1,Sochor,1173,6
+11,Fluminense,18,CF,Lele,18,7,6,7,8,7,7,7,7,6,12,0,Lele,1058,3
+11,Fluminense,19,CF,B.Pele,19,7,7,7,8,7,7,7,7,7,0,0,Bruna Pele,558,3
+11,Fluminense,20,CF,Carioca,20,8,7,6,7,6,6,7,6,7,0,1,Carioca,332,0
+12,Santos,1,GK,T.Amaro,1,6,6,5,3,6,4,5,6,6,0,1,Taty Amaro,1530,0
+12,Santos,2,RB,Katrine,2,7,6,7,5,6,5,5,7,7,0,1,Katrine Costa,1139,1
+12,Santos,3,CB,A.Alice,3,6,5,7,5,7,5,5,7,6,3,0,Ana Alice,1530,1
+12,Santos,4,CB,Isabela,4,6,6,7,5,7,5,5,7,7,0,0,Isa Cardoso,801,1
+12,Santos,5,LB,R.Marti.,6,7,6,6,4,6,5,5,7,6,0,1,Rafa Martins,737,0
+12,Santos,6,CM,Y.Rincon,8,6,6,5,6,6,6,6,6,6,4,0,Yoreli Rincon,692,0
+12,Santos,7,DM,Larissa,5,7,7,6,6,6,7,6,6,7,0,0,Larissa Vasconcelos,1015,0
+12,Santos,8,CM,S. Pires,10,6,6,6,7,7,7,7,6,7,0,1,Suzane Pires,1203,2
+12,Santos,9,RW,Baiana,7,8,7,7,8,6,6,7,6,7,0,0,Carol Baiana,1009,3
+12,Santos,10,CF,Laryh,9,7,6,7,8,7,7,7,7,6,8,0,Laryh,878,5
+12,Santos,11,LW,E.Bonif.,11,9,8,6,7,6,6,7,6,7,0,1,Evelin Bonifacio,1001,2
+12,Santos,12,GK,Michelle,12,6,6,5,3,6,4,4,6,6,0,1,Michelle Stildes,0,0
+12,Santos,13,CB,L.Santos,13,6,5,6,4,7,5,5,7,6,0,0,Leticia Santos,578,0
+12,Santos,14,CB,Evellyn,14,6,5,6,4,7,5,5,7,6,0,0,Evellyn Marques,570,0
+12,Santos,15,CM,Vivian,15,6,6,5,6,6,6,6,6,7,12,1,Vivian,529,0
+12,Santos,16,CM,N.Pitbu.,16,6,6,5,6,6,6,6,6,6,0,0,Nath Pitbull,523,0
+12,Santos,17,CM,Analuyza,17,7,7,5,6,6,6,6,6,7,0,0,Analuyza,494,0
+12,Santos,18,CM,R.Andra.,18,6,6,5,6,6,6,6,6,7,3,1,Rafa Andrade,386,0
+12,Santos,19,CF,M.Larro.,19,7,7,7,8,7,6,7,6,7,0,0,Mariana Larroquette,646,3
+12,Santos,20,CF,Eudimil.,20,7,7,6,6,6,6,7,6,7,0,0,Eudimilla,543,0
+13,Atletico-MG,1,GK,Maike,1,5,5,5,3,6,4,4,6,6,0,0,Maike Weber,1350,0
+13,Atletico-MG,2,RB,Nine,2,7,6,6,4,6,5,5,6,7,0,1,Nine,1025,1
+13,Atletico-MG,3,CB,Diovanna,3,7,6,6,4,7,5,5,7,7,4,1,Diovanna,1320,0
+13,Atletico-MG,4,CB,Hingredy,4,6,5,6,4,7,5,5,7,6,0,0,Hingredy,1080,0
+13,Atletico-MG,5,LB,Barraca,6,8,7,6,4,6,5,5,7,7,0,0,Giovanna Barraca,1425,1
+13,Atletico-MG,6,CM,J.Pache.,8,6,6,5,6,6,6,6,5,7,8,1,Juliana Pacheco,584,0
+13,Atletico-MG,7,DM,Laura M.,5,6,6,5,6,6,6,6,6,7,0,0,Laura Maria,1070,0
+13,Atletico-MG,8,CM,Isadora,10,6,5,6,7,6,7,6,6,6,0,0,Isadora Freitas,750,2
+13,Atletico-MG,9,RW,Thalita,7,8,8,6,7,6,6,7,6,7,0,1,Thalita Lacerda,1204,2
+13,Atletico-MG,10,CF,Pimenta,9,8,8,7,8,7,6,7,6,7,12,0,Pimenta,1331,6
+13,Atletico-MG,11,LW,Amalia,11,8,7,6,7,6,6,6,6,7,0,0,Amalia,958,1
+13,Atletico-MG,12,GK,Iasmin,12,6,6,4,2,5,3,4,5,6,0,1,Iasmin Paixao,180,0
+13,Atletico-MG,13,CB,Karen,13,6,5,6,4,6,4,4,6,6,0,1,Karen,455,0
+13,Atletico-MG,14,CB,K.Bender,14,6,5,6,4,6,4,4,6,6,0,0,Karen Bender,372,0
+13,Atletico-MG,15,CB,K.Dias,15,5,5,6,4,6,4,4,6,6,3,0,Karol Dias,133,0
+13,Atletico-MG,16,CM,Kaiuska,16,6,6,5,6,6,6,6,5,7,0,1,Kaiuska,294,0
+13,Atletico-MG,17,CM,L.Sanch.,17,6,6,5,6,6,6,6,5,7,0,0,Lari Sanchez,155,0
+13,Atletico-MG,18,CF,A.Maraba,18,7,7,6,7,6,6,6,6,7,4,0,Anny Maraba,818,1
+13,Atletico-MG,19,CF,C. Ramos,19,7,7,6,7,6,6,6,6,7,0,1,Cindy Ramos,568,1
+13,Atletico-MG,20,CF,Kelen,20,6,6,6,7,6,6,6,6,6,0,0,Kelen Bender,160,1
+14,Mixto,1,GK,Nagila,1,5,5,5,3,6,4,4,6,5,0,0,Nagila Frutuoso,1323,0
+14,Mixto,2,RB,N.Lopes,2,7,6,6,4,6,5,5,6,6,0,0,Natalia Lopes,1192,0
+14,Mixto,3,CB,Isabela,3,6,5,6,4,7,5,5,7,6,8,1,Isabela Mello,1479,0
+14,Mixto,4,CB,L.Mathi.,4,6,6,6,4,7,5,5,7,6,0,1,Livia Mathias,1390,0
+14,Mixto,5,LB,Nayara,6,7,6,6,4,6,5,5,6,6,0,0,Nayara,1202,0
+14,Mixto,6,DM,Sassa,5,5,5,5,6,6,6,6,5,6,12,0,Sassa,1183,0
+14,Mixto,7,CM,S.Piveta,8,6,6,5,6,6,6,6,5,7,0,1,Sara Piveta,1084,0
+14,Mixto,8,CM,K.Alves,7,6,6,5,6,6,6,6,5,6,0,0,Karolina Alves,1074,0
+14,Mixto,9,AM,F. Gauto,10,5,5,5,6,6,7,6,5,6,0,0,Fany Gauto,483,1
+14,Mixto,10,CF,Joyce,9,7,7,6,7,6,6,7,6,6,3,1,Joycinha,1279,3
+14,Mixto,11,CF,L.India,11,6,6,6,6,6,6,6,6,5,0,0,Luana India,1112,1
+14,Mixto,12,GK,Thais,12,4,4,4,2,5,3,4,5,4,0,0,Thais Helena,207,0
+14,Mixto,13,CB,T.Prado,13,5,4,6,4,6,4,4,6,5,0,1,Thais Prado,393,0
+14,Mixto,14,CB,Silvana,14,5,5,6,4,6,4,4,6,6,0,1,Silvana Bispo,352,0
+14,Mixto,15,CB,Suyane,15,5,5,5,3,6,4,4,6,6,4,0,Suyane,136,0
+14,Mixto,16,CM,Andressa,16,6,6,5,6,5,6,6,5,6,0,0,Andressa Anjos,481,0
+14,Mixto,17,CM,Priscila,17,5,5,5,5,5,6,6,5,6,0,1,Priscila Andrade,307,0
+14,Mixto,18,CM,Debora,18,6,6,5,6,6,6,6,5,7,8,0,Debinha,259,1
+14,Mixto,19,CF,I.Rangel,19,7,6,5,6,5,5,6,5,6,0,0,Isa Rangel,434,0
+14,Mixto,20,CF,Thayna,20,6,6,5,6,5,5,6,5,6,0,1,Thayna,175,0
+15,Juventude,1,GK,T.Amorim,1,5,5,4,2,5,3,4,5,6,0,1,Thais Amorim,1080,0
+15,Juventude,2,RB,C.Ladaga,2,6,5,6,4,6,4,4,6,5,0,0,Carol Ladaga,922,0
+15,Juventude,3,CB,L.Fretes,3,6,5,6,4,7,5,5,7,6,12,0,Limpia Fretes,1440,0
+15,Juventude,4,CB,B.Silva,4,6,6,6,4,7,5,5,7,6,0,1,Bell Silva,1229,1
+15,Juventude,5,LB,J.Scato.,6,7,6,6,4,6,4,4,6,6,0,1,Joice Scatola,993,0
+15,Juventude,6,DM,Baiao,5,5,5,5,6,6,6,6,5,6,3,0,Luciene Baiao,1090,0
+15,Juventude,7,CM,Tefinha,8,5,5,5,6,5,6,6,5,6,0,0,Tefinha,618,0
+15,Juventude,8,CM,Marussi,7,6,6,5,6,6,6,6,5,7,0,1,Nicole Marussi,1072,1
+15,Juventude,9,AM,L.Pigat.,10,6,6,5,6,6,7,6,5,7,0,0,Laura Pigatin,670,1
+15,Juventude,10,CF,Tete,9,7,7,6,7,6,6,6,6,7,4,0,Tete,1270,2
+15,Juventude,11,CF,Kamile,11,7,7,6,6,6,5,6,5,6,0,1,Kamile Loirao,581,1
+15,Juventude,12,GK,Renata,12,5,5,4,2,5,3,4,5,5,0,0,Renata May,360,0
+15,Juventude,13,CB,M.Piove.,13,6,5,6,4,6,4,4,6,6,0,0,Maiza Piovesan,421,0
+15,Juventude,14,CB,Apoliana,14,6,5,5,3,6,4,4,6,6,0,1,Apoliana,80,0
+15,Juventude,15,CM,J.Manfio,15,6,6,5,5,5,6,6,5,6,8,1,Joyce Manfio,408,0
+15,Juventude,16,CM,Leka,16,5,5,5,5,5,6,6,5,6,0,0,Leka,385,0
+15,Juventude,17,CM,B.Emilia,17,5,5,5,5,5,6,6,5,6,0,0,Bruna Emilia,370,0
+15,Juventude,18,CF,M.Figue.,18,7,7,6,7,6,6,6,6,6,12,1,Martha Figueredo,505,2
+15,Juventude,19,CF,D.Calaz.,19,7,6,5,6,5,5,6,5,6,0,0,Duda Calazans,395,0
+15,Juventude,20,CF,Paloma,20,6,6,6,6,6,5,6,5,6,0,0,Paloma Lemos,223,1
+16,America-MG,1,GK,Sandy,1,5,5,4,2,5,3,4,5,5,0,0,Sandy Monteiro,1080,0
+16,America-MG,2,RB,D.Nasci.,2,7,6,6,4,6,4,4,6,6,0,1,Duda Nascimento,1235,0
+16,America-MG,3,CB,Lais,3,6,6,6,4,7,5,5,7,6,3,0,Lais Giacomel,1530,3
+16,America-MG,4,CB,A.Clara,4,6,6,6,4,6,4,4,6,6,0,0,Ana Clara,1464,1
+16,America-MG,5,LB,Lorranny,6,7,6,6,4,6,4,4,6,6,0,1,Lorranny,1392,0
+16,America-MG,6,DM,Rafinha,5,5,5,5,5,5,6,5,5,6,4,1,Rafinha,771,0
+16,America-MG,7,CM,Kaylaine,8,6,6,5,5,5,6,5,5,6,0,0,Kaylaine Souza,737,0
+16,America-MG,8,AM,Clarinha,10,6,6,4,5,5,6,6,5,6,0,0,Clarinha,209,0
+16,America-MG,9,CM,E.Dubai,7,6,6,5,5,5,6,5,5,6,0,1,Emily Dubai,574,0
+16,America-MG,10,CM,D.Teixe.,11,6,6,5,5,5,6,5,5,6,8,0,Duda Teixeira,406,0
+16,America-MG,11,CF,D.Ortol.,9,7,6,6,7,6,6,6,6,6,0,0,Dani Ortolan,1125,4
+16,America-MG,12,GK,Taluane,12,5,5,4,2,5,3,3,5,5,0,1,Taluane,450,0
+16,America-MG,13,CB,P.Crist.,13,6,5,5,3,6,4,4,6,6,0,0,Pamella,562,0
+16,America-MG,14,CB,Ana Lana,14,6,5,5,3,6,4,4,6,6,0,0,Ana Lana,553,0
+16,America-MG,15,CB,Thaini,15,5,4,5,3,6,4,4,6,5,12,1,Thaini,488,0
+16,America-MG,16,CB,Julinha,16,6,5,5,3,6,4,4,6,6,0,1,Julinha,269,0
+16,America-MG,17,CM,A.Julia,17,6,6,4,5,5,5,5,5,6,0,0,Ana Julia,194,0
+16,America-MG,18,CM,T. Sousa,18,6,6,4,5,5,5,5,5,6,3,0,Thais Sousa,38,0
+16,America-MG,19,CF,Stefanie,19,7,6,5,6,5,5,6,5,6,0,1,Stefanie,313,0
+16,America-MG,20,CF,Thayla,20,6,6,5,5,5,5,5,5,6,0,0,Thayla,0,0
+17,Vitoria,1,GK,Lorrana,1,6,6,4,2,5,3,4,5,6,0,0,Lorrana Crispim,1216,0
+17,Vitoria,2,RB,Monik,2,7,6,5,3,5,4,4,6,6,0,0,Monik Hevillin,630,0
+17,Vitoria,3,CB,Raiani,3,6,5,6,4,6,4,4,6,6,4,1,Raiani Cruz,1064,0
+17,Vitoria,4,CB,Larisse,4,6,5,6,4,6,4,4,6,6,0,0,Larisse,901,0
+17,Vitoria,5,LB,Yasmin,6,7,6,5,3,5,4,4,6,6,0,0,Yasmin Cristini,491,0
+17,Vitoria,6,CM,Kamila,8,5,5,5,5,5,6,6,5,6,8,1,Kamila,661,0
+17,Vitoria,7,DM,V. Moura,5,6,6,5,6,6,6,6,5,7,0,1,Vick Moura,1067,0
+17,Vitoria,8,CM,Barbara,10,6,6,5,6,6,6,6,5,7,0,0,Barbara,1165,2
+17,Vitoria,9,RW,Sheila,7,7,7,5,6,5,5,6,5,6,0,0,Sheila,926,1
+17,Vitoria,10,CF,Milena,9,7,7,6,7,6,6,6,6,6,12,1,Milena Monteiro,938,3
+17,Vitoria,11,LW,Joicy,11,8,7,5,6,5,5,6,5,6,0,0,Joicy Garcez,682,1
+17,Vitoria,12,GK,Ingrid,12,5,5,4,2,5,3,3,5,5,0,0,Ingrid,314,0
+17,Vitoria,13,CB,D.Anjos,13,6,5,6,4,6,4,4,6,6,0,1,Duda Anjos,597,1
+17,Vitoria,14,CB,Pipoca,14,6,5,6,5,6,5,5,7,6,0,0,Vanessa Pipoca,508,2
+17,Vitoria,15,CB,Liriel,15,6,5,5,3,6,4,4,6,6,3,0,Liriel,465,0
+17,Vitoria,16,CB,Sassa,16,6,5,5,3,6,4,4,6,6,0,1,Sassa Martins,285,0
+17,Vitoria,17,CM,M.Bispo,17,5,5,5,5,5,6,5,5,6,0,1,Milena Bispo,606,0
+17,Vitoria,18,CM,M.Pires,18,5,5,5,5,5,6,5,5,5,4,0,Mariana Pires,491,0
+17,Vitoria,19,CF,K.Lins,19,5,5,5,6,5,5,6,5,5,0,0,Karol Lins,260,0
+17,Vitoria,20,CF,Katyelle,20,6,6,5,6,5,5,6,5,5,0,1,Katy,206,1
+18,Botafogo,1,GK,Michelle,1,4,4,4,2,5,3,4,5,5,0,1,Michelle Lopes,1440,0
+18,Botafogo,2,RB,Kaila,2,6,5,5,3,5,4,4,6,6,0,0,Kaila,829,0
+18,Botafogo,3,CB,Thaiane,3,6,5,6,4,6,4,4,6,6,8,0,Thaiane Camurca,1098,0
+18,Botafogo,4,CB,Natane,4,5,4,6,4,6,4,4,6,5,0,1,Natane,988,1
+18,Botafogo,5,LB,Yasmin,6,7,6,6,4,6,4,4,6,6,0,0,Yasmin Cosmann,1394,1
+18,Botafogo,6,CM,D.Bebe,8,6,6,5,6,5,6,6,5,6,12,0,Debora Bebe,747,1
+18,Botafogo,7,DM,Tauane,5,5,5,5,5,5,6,5,5,6,0,1,Zoio,817,0
+18,Botafogo,8,CM,E.Crist.,10,6,6,5,6,5,6,6,5,6,0,1,Ellen Cristine,663,1
+18,Botafogo,9,RW,Tailane,7,7,7,5,6,5,5,6,5,6,0,0,Tailane,985,0
+18,Botafogo,10,CF,Fernanda,9,6,6,5,6,5,5,6,5,5,3,0,Fernanda Tipa,971,1
+18,Botafogo,11,LW,Shasha,11,6,6,5,6,5,5,6,5,5,0,1,Shasha,942,0
+18,Botafogo,12,GK,Y.Perei.,12,4,4,4,2,5,3,3,5,5,0,0,Yasmim Pereira,0,0
+18,Botafogo,13,CB,F.Bonfa.,13,5,4,5,3,6,4,4,6,5,0,0,Fran Bonfanti,746,0
+18,Botafogo,14,CB,Thaynara,14,6,5,5,3,6,4,4,6,6,0,1,Thaynara Cristina,532,0
+18,Botafogo,15,CB,Sinara,15,5,4,5,3,6,4,4,6,5,4,0,Sinara,376,0
+18,Botafogo,16,CM,R.Bova,16,5,5,5,6,5,6,6,5,5,0,0,Rita Bove,652,1
+18,Botafogo,17,CM,A.Carol.,17,6,6,5,6,5,6,6,5,6,0,1,Ana Caroline,593,1
+18,Botafogo,18,CM,S.Nayara,18,6,6,4,5,5,5,5,5,6,8,1,Nayara,133,0
+18,Botafogo,19,CF,Rebeca,19,7,7,6,6,6,5,6,5,6,0,0,Rebeca,834,2
+18,Botafogo,20,CF,J.Morei.,20,6,6,5,5,5,5,6,5,6,0,0,Jullia Moreira,453,0

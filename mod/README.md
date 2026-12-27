@@ -46,6 +46,25 @@ Tested in Snes9x: every club at home and away (names, badges and kits), all menu
 
 No ready-made patch is included, because it would contain game graphics.
 
+### Women's teams (v0.11)
+
+The same build adds the 18 clubs of the 2026 Campeonato Brasileiro Feminino Série A1 on three more menu pages, after the men's clubs. Set `womens_teams` to `false` in `gameplay.json` to leave them out.
+
+- `women.csv` and `women_formations.json`: 360 players with ratings, and the formations. `women/mkwomen.py` makes them from two public sources: squads of 18 October 2026 from [match-simulator](https://github.com/Jefferson227/match-simulator), and minutes and goals of the 2026 season from [brasileirao-feminino](https://github.com/1921riuler/brasileirao-feminino). Ratings are relative to the women's league. Shirt numbers, hair and skin are placeholders, some positions are estimates, and the transfers of December 2026 are not included.
+- `women_look.py`: menu order, plus badges and kits for Ferroviária and Mixto. The other clubs use the badge and kits of their men's team.
+- `women.py`: moves the game's team tables to free space and extends them from 43 to 61 entries. `women/women.asm` holds the added code; `women/build.sh` rebuilds `women.json` from it with asar.
+
+Women's teams can be picked in every mode. The team photo is the same drawing as for the men's teams.
+
+- **Cup:** pick a women's team and the cup becomes an 18-team league of 17 rounds (each half of the season), instead of 36 teams and 35 rounds. The special match for the winner of both halves is against São Paulo, or against Corinthians if you play as São Paulo.
+- **Championship:** six groups of three, then the game's own knock-out of 16 (the top two of each group and the four best third places).
+- The men's championship and cup keep their 36 clubs and their format. The team menu passes over page 7 there, because those clubs do not take part.
+- Results between computer teams use the clubs' ratings in `women.csv`.
+
+Older faults are fixed as well: the badges of the last ten men's slots (and of América-MG's women) were wrong in the group tables, a password from a knock-out stage lost the women's teams, and close-ups of women's teams had wrong skin and hair colours.
+
+Tested in Snes9x: all 18 teams in a match (names, numbers and kits), the men's clubs again, the edit screens, both short competitions, matches played to the shoot-out, a whole half season of the cup, the way through both halves to the special match, championships from the group stage to the final, and passwords of the league, the tournament, the championship and the cup.
+
 ## Testing status
 
 The mod's changes were tested in Snes9x on the Futebol Brasileiro 96 hack: the DOX opening, the crowd flag (all eight stadiums, and every mix of snow, clear and rain with day, dusk and night), the ad boards (long matches in all eight stadiums, the coin toss and the shoot-out), start-up, menus, names, kits, shirt numbers and a full match with 9-minute halves. The clean-ROM patch has **not** been run on a clean USA ROM yet.

@@ -4,6 +4,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent/"boards"))
 import konami as Z
 from clubs_look import CLUBS, GROUPS, TRIM
+from women_look import BADGES as MORE
+EXTRA_TITLES = {}                       # titles of clubs that have only a women's team -> pointer, set by art()
 FONT = 0xAAC6F4
 TITLES, TITLE_PTR = 0xAFDB80, 0x82F59A
 LABEL_LIST, BADGE_PTR, BADGE_PAL, BADGE_BANK = 0x828F23, 0x81E730, 0x81E7D8, 0x860000
@@ -11,7 +13,7 @@ BADGE_LISTS = (0x80FB65, 0x82FB65)
 LABEL_MATCH = 0x81E6C1                  # second list of the labels, used when a match loads
 KIT_GROUP = 0x82842E                    # one colour-group byte per club
 MERGE = {12: (3, 1), 20: (0, 2), 40: (2, 1), 41: (2, 1)}       # badge colours given up: club -> (colour, drawn as)
-LETTERS = "ABCDEFGHIJLMNOPRSTUVZ."
+LETTERS = "ABCDEFGHIJLMNOPRSTUVXZ."
 
 # ---- pixels
 def tile(px): # 8x8 list of rows -> 4 planes
@@ -24,7 +26,7 @@ SMALL = {k: v.split() for k, v in {
 "F": "111 100 110 100 100", "G": "111 100 101 101 111", "H": "101 101 111 101 101", "I": "111 010 010 010 111", "J": "001 001 001 101 111",
 "L": "100 100 100 100 111", "M": "101 111 111 101 101", "N": "111 101 101 101 101", "O": "111 101 101 101 111", "P": "111 101 111 100 100",
 "R": "110 101 110 101 101", "S": "111 100 111 001 111", "T": "111 010 010 010 010", "U": "101 101 101 101 111", "V": "101 101 101 101 010",
-"Z": "111 001 010 100 111", ".": "000 000 000 000 010", " ": "000 000 000 000 000"}.items()}
+"X": "101 101 010 101 101", "Z": "111 001 010 100 111", ".": "000 000 000 000 010", " ": "000 000 000 000 000"}.items()}
 
 def label(text):
     """64 x 8 dots of small white letters with a dark edge, as four 2-colour-plane tiles"""
@@ -114,16 +116,17 @@ def layout(name, cell, pair, gap=7):
         i += step[i]
     return o
 
+def smallest(d): return min(Z.pack(d), Z.pack(d, 1), key=len)
+
 def art(rom, M):
     pc = M.pc                                    # packed files must stay in banks 80-BF: the loader uses bank bit 6 as a flag
     def put(a, d, room, what):
         if len(d) > room: raise SystemExit(f"clubs: {what} needs {len(d)} bytes, {room} fit")
         rom[pc(a):pc(a)+len(d)] = d
-    def smallest(d): return min(Z.pack(d), Z.pack(d, 1), key=len)
     def ptr24(a, v): rom[pc(a):pc(a)+3] = v.to_bytes(3, "little")
     def w16(a): return int.from_bytes(rom[pc(a):pc(a)+2], "little")
     # letters: 22 single cells, then as many two-letter blocks as fit
-    old = Z.unpack(rom, FONT)[0]; names = [CLUBS[t][0] for t in range(42)]
+    old = Z.unpack(rom, FONT)[0]; names = [CLUBS[t][0] for t in range(42)]+[m[0] for m in MORE.values()]
     T = lambda i: untile(old[(i-0x80)*32:(i-0x80)*32+32])
     glyph = {}
     for c in LETTERS:
@@ -131,7 +134,7 @@ def art(rom, M):
         glyph[c] = T(i)+T(i+16)
     cells = [0x80+i for i in range(16)]+[0xA0+i for i in range(16)]
     cell = {c: cells[i] for i, c in enumerate(LETTERS)}
-    spots = [0xA0+i for i in range(len(LETTERS)-16, 16, 2)]+list(range(0xC0, 0xD0, 2))+list(range(0xE0, 0xEC, 2))
+    spots = [0xA0+i for i in range((len(LETTERS)-15)//2*2, 16, 2)]+list(range(0xC0, 0xD0, 2))+list(range(0xE0, 0xEC, 2))
     pair = dict(zip(pick_pairs(names, len(spots)), spots))
     new = bytearray(old)
     def draw(t, px): new[(t-0x80)*32:(t-0x80)*32+32] = tile(px)
@@ -147,9 +150,12 @@ def art(rom, M):
     sets = [layout(n, cell, pair) for n in names]; tot = sum(map(len, sets))
     if tot > 411: raise SystemExit(f"clubs: titles need {tot} sprites, 411 fit")
     y = 0x4F02
-    for t, s in enumerate(sets): rom[pc(TITLE_PTR)+t*2:pc(TITLE_PTR)+t*2+2] = y.to_bytes(2, "little"); y += 2*len(s)
+    for t, s in enumerate(sets):
+        if t < 42: rom[pc(TITLE_PTR)+t*2:pc(TITLE_PTR)+t*2+2] = y.to_bytes(2, "little")
+        else: EXTRA_TITLES[names[t]] = y
+        y += 2*len(s)
     al = [s for q in sets for s in q]
-    d = bytes([42])+tot.to_bytes(2, "little")+bytes(map(len, sets))+bytes(s[1] & 255 for s in al)+bytes(s[2] for s in al)+bytes(s[3] for s in al)+bytes(0x1A if s[0] else 0x0A for s in al)
+    d = bytes([len(sets)])+tot.to_bytes(2, "little")+bytes(map(len, sets))+bytes(s[1] & 255 for s in al)+bytes(s[2] for s in al)+bytes(s[3] for s in al)+bytes(0x1A if s[0] else 0x0A for s in al)
     put(TITLES, Z.pack(d), Z.unpack(rom, TITLES)[1], "titles")
     # labels
     first, last = (int.from_bytes(rom[pc(LABEL_LIST+t*6+3):pc(LABEL_LIST+t*6+6)], "little") for t in (0, 41))
