@@ -1,4 +1,5 @@
 {
+  "womens_teams": true,
   "_help": "Edit and rebuild. Stat bonuses are added to every outfield player and capped at 9.",
   "half_minutes": [3, 5, 9],
   "ai_level_boost": 1,

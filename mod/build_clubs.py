@@ -6,7 +6,7 @@ import hashlib, json, sys
 from pathlib import Path
 H = Path(__file__).parent
 sys.path.insert(0, str(H))
-import clubart, clubs, issd_mod as M
+import clubart, clubs, issd_mod as M, women
 HACK_MD5 = "61178475a7cbea2d257f25c22e66a911"                 # without the 512-byte header
 AI_LEVEL = 0x83C439                                             # LDX $1E54: loads the chosen difficulty
 HALF_TEXT, HALF_SHIFT = 0x87DE2F, 4                             # the hack keeps the half-length text 4 bytes earlier
@@ -27,6 +27,7 @@ def build(base):
     if g.get("crowd_flag"): M.crowd_flag(rom)
     if g.get("ad_boards"): M.ad_boards(rom)
     clubs.squads(rom, M, {}); clubart.art(rom, M)
+    if g.get("womens_teams"): women.add(rom, M)
     rom[0x7FDC:0x7FE0] = b"\xFF\xFF\0\0"; c = sum(rom) & 0xFFFF   # header checksum
     rom[0x7FDC:0x7FE0] = (c ^ 0xFFFF).to_bytes(2, "little")+c.to_bytes(2, "little")
     return bytes(rom)
