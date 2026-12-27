@@ -42,9 +42,15 @@ Building from the clean ROM also gives a correct header checksum. The ready-made
 - `clubs_look.py`: menu name, badge and kit colours of each club, and the colour groups that decide when the visiting side wears its away kit.
 - `clubs.py` and `clubart.py`: write all of this into the ROM.
 
-Tested in Snes9x: every club at home and away (names, badges and kits), all menu pages and game modes, and complete matches with extra time and shoot-outs. Skin and hair were not changed, and the texts of the "Escenario" mode still name older players.
+Tested in Snes9x: every club at home and away (names, badges and kits), all menu pages and game modes, and complete matches with extra time and shoot-outs. The texts of the "Escenario" mode still name older players.
 
 No ready-made patch is included, because it would contain game graphics.
+
+## Player looks and club crowds
+
+Players have their own skin tone and hairstyle (`looks.py`). `clubs.csv` holds both: `skin` is 1 light, 2 medium, 3 dark or 0 not known (drawn as medium), and `hair` is one of the game's special styles (1 to 13) or 0. They were chosen by eye from public photos, which are not part of this project; 76 of the 800 players had no reliable photo. The game allows two complexions per club and three special hairstyles per side, so each club gets the two tones that suit its squad best. Set `player_looks` to `false` in `gameplay.json` to leave this out.
+
+The supporters before the match wear and wave the home club's colours (`fans.py`). Set `club_crowds` to `false` to leave this out.
 
 ### Team picture in the opening (v0.12)
 
