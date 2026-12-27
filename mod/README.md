@@ -60,6 +60,16 @@ After the DOX screen, Marta stands with Formiga, Cristiane, Kerolin and Lorena i
 - `opening/team_screen.asm` and `build.sh`: the code that shows the picture (needs asar only to rebuild it). `team.py` puts everything into the ROM.
 - The 2 MB game has no room left, so this makes the ROM 4 MB. The original half of the game still runs as before.
 
+### A photo of your own in the opening (v0.15)
+
+    python3 mod/build_clubs.py <Futebol Brasileiro 96 ROM> -o out.sfc --photo photo.jpg
+
+The photo shakes on a black screen for about four seconds, between the DOX screen and the team picture. Any button skips it. Without `--photo` the build is the same as before.
+
+- `opening/photo.py`: crops the photo to 168 x 216 pixels, reduces it to at most 255 colours and puts it into the ROM.
+- `opening/photo_screen.asm` and `build_photo.sh`: the code that shows it (needs asar only to rebuild it). The movement is smooth and the brightness steady, so nothing flashes.
+- Photos do not belong in this repository, and neither does a ROM or patch built with one.
+
 ### Women's teams (v0.11)
 
 The same build adds the 18 clubs of the 2026 Campeonato Brasileiro Feminino Série A1 on three more menu pages, after the men's clubs. Set `womens_teams` to `false` in `gameplay.json` to leave them out.
